@@ -18542,7 +18542,7 @@
         }
       ],
       "firstSeen": "2026-06-12",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -32796,9 +32796,9 @@
       "year": 1957,
       "country": "USA",
       "runtimeMinutes": 128,
-      "synopsis": "Runner-up in the 2022 Sight & Sound poll of the Greatest Films of All Time (and #1 in 2012), this is Hitchcock’s most personal and revealing film, a movie about male neurosis, fetishism and power, with James Stewart as the private detective who becomes obsessed with the married woman (Kim Novak) he’s been hired to follow. Sunday, February 19 screening will be introduced by William Brown, Assistant Professor of Film, University of British Columbia.",
+      "synopsis": "Michael van den Bos throws a spotlight on Hitchcock’s most personal, and polarizing, masterpiece. \n Reviled by many in 1958 — “Another Hitchcock-and-bull story,” complained  Time  — it’s regularly voted one of the best films ever made. Dream-like and deceptive, this is a movie you have to watch at least twice, once from the man’s point of view, and once from the woman’s. But no matter how aware you are of the revelation to come, there’s no escaping the supernatural aura which envelopes the first fateful hour as Scotty (James Stewart) is hired to follow the beautiful Madeleine (Kim Novak), who believes herself to be (a) reincarnated and (b) doomed to an early grave. In a way, she’s right on both counts. \n  Monday’s presentation in our  FRAMEWORK  Film Studies series includes a 30-minute introduction and talkback.  \n  One of the landmarks — not merely of the movies, but of 20th-century art. \n  Dave Kehr,  Chicago Reader    \n  The lure of death, the power of the past, the guilty complicity of a clean-cut hero, the near-fetishistic use of symbol and color: these Hitchcock hallmarks are all mesmerizingly on view. \n  Janet Maslin,  New York Times",
       "posterURL": "https://images.viff.org/uploads/2022/12/Vertigo.jpg?resize=960%2C600&gravity",
-      "detailURL": "https://viff.org/whats-on/pantheon-the-greatest-films-of-all-time-vertigo/",
+      "detailURL": "https://viff.org/whats-on/vertigo/",
       "callouts": [],
       "format": null,
       "screenings": [
@@ -32809,10 +32809,20 @@
         {
           "start": "2023-02-21T20:15:00",
           "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-01-25T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-01-27T17:50:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-06-15"
+      "lastSeen": "2026-11-28",
+      "formatChecked": true,
+      "runtimeFromPage": true
     },
     {
       "id": "viff-broker",
@@ -46718,7 +46728,7 @@
       "year": 2024,
       "country": "Latvia/France/Belgium",
       "runtimeMinutes": 84,
-      "synopsis": "4:30PM, 6:30PM 4:45PM, 6:45PM DEC 4-15 ADDITIONAL SCREENINGS Open to Youth",
+      "synopsis": "In a future without humans, a solitary black cat survives a tsunami and finds refuge on a sailboat with a ragtag crew of animals: an excitable Labrador, a drowsy capybara, a materialistic lemur, and a gallant secretary bird. As he navigates a mystical, flooded world with his new companions, the cat must overcome both his fear of water and his wariness of others. Having made a splash at Cannes 2024, this atmospheric animated feature, complete with an orchestral score, provides an enthralling, emotional adventure for all ages. \n Grounded with the use of animal sound recordings in lieu of any dialogue, Latvian director Gints Zibalodis’ sophomore feature deploys a dynamic virtual camera and gorgeously rendered environmental detail to bring to life a mysterious post-apocalyptic setting in which only artifacts of humanity’s influence remain. An entertaining allegory about the challenges and virtues of teamwork plays out through  Flow’ s delightful cast of critters. \n We’re also playing Gints Zilbalodis’ animated feature,   Away  , premiering for the first time in Canada. \n  One of the most moving animated films in recent memory, and, beyond that, groundbreaking too…It’s rare you feel like you’re watching something entirely new. \n  Christian Blauvelt,  Indiewire    \n  A joy to experience but also a deeply affecting story, the work of a unique talent who deserves to be ranked among the world’s great animation artists. \n  David Rooney,  Hollywood Reporter    \n  Simply Stunning. It’s a little like watching the most thrilling nature documentary ever sketched. \n   David Fear,  Rolling Stone",
       "posterURL": "https://images.viff.org/uploads/2024/08/Flow.jpg?resize=960%2C600&gravity",
       "detailURL": "https://viff.org/whats-on/flow/",
       "callouts": [],
@@ -46811,10 +46821,36 @@
         {
           "start": "2025-03-27T16:15:00",
           "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2026-12-18T15:30:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-19T15:30:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-20T13:50:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-21T16:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-23T15:15:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-31T15:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-06-15"
+      "lastSeen": "2026-11-28",
+      "formatChecked": true,
+      "runtimeFromPage": true
     },
     {
       "id": "viff-food-bank-benefit-screening-hundreds-of-beavers",
@@ -60336,7 +60372,7 @@
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -102529,7 +102565,7 @@
         }
       ],
       "firstSeen": "2026-08-07",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -104677,7 +104713,7 @@
         }
       ],
       "firstSeen": "2026-08-28",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-julio-avila-cuban-band-mambo-kings-live",
@@ -111010,7 +111046,7 @@
         }
       ],
       "firstSeen": "2026-09-23",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -111216,7 +111252,7 @@
         }
       ],
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -111471,6 +111507,10 @@
           "venue": "VIFF Centre - VIFF Cinema"
         },
         {
+          "start": "2026-12-15T19:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
           "start": "2026-12-28T20:40:00",
           "venue": "VIFF Centre - Lochmaddy Studio Theatre"
         },
@@ -111480,7 +111520,7 @@
         }
       ],
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -111960,7 +112000,7 @@
         }
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -112660,7 +112700,7 @@
         }
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-family-time",
@@ -112684,7 +112724,7 @@
         }
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-kilograms-happiness",
@@ -112708,7 +112748,7 @@
         }
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-escape-net",
@@ -112732,7 +112772,7 @@
         }
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-secret-pin-up-island",
@@ -112756,7 +112796,7 @@
         }
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-portuguese",
@@ -112780,7 +112820,7 @@
         }
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-drazen",
@@ -112804,7 +112844,7 @@
         }
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-the-great-mcginty",
@@ -113042,7 +113082,7 @@
         }
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-impatience-heart",
@@ -113066,7 +113106,7 @@
         }
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-dormant-account",
@@ -113090,7 +113130,7 @@
         }
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-hidden-people",
@@ -113114,7 +113154,7 @@
         }
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-traces",
@@ -113138,7 +113178,7 @@
         }
       ],
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-cairo-station",
@@ -113166,7 +113206,7 @@
         }
       ],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-moving-histories-davra",
@@ -113190,7 +113230,7 @@
         }
       ],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-host",
@@ -113222,7 +113262,7 @@
         }
       ],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-dawn-new-day",
@@ -113248,7 +113288,7 @@
         }
       ],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-gunvor-nelson-program-one",
@@ -113272,7 +113312,7 @@
         }
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-land",
@@ -113298,7 +113338,7 @@
         }
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-double-life-veronique",
@@ -113328,7 +113368,7 @@
         }
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-akashi",
@@ -113383,7 +113423,7 @@
         }
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "runtimeFromPage": true
     },
     {
@@ -113406,7 +113446,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-ashes-and-diamonds",
@@ -113551,7 +113591,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "runtimeFromPage": true
     },
     {
@@ -113579,7 +113619,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "runtimeFromPage": true
     },
     {
@@ -113607,7 +113647,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "runtimeFromPage": true
     },
     {
@@ -113635,7 +113675,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "runtimeFromPage": true
     },
     {
@@ -113663,7 +113703,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "runtimeFromPage": true
     },
     {
@@ -113691,7 +113731,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "runtimeFromPage": true
     },
     {
@@ -113719,7 +113759,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "runtimeFromPage": true
     },
     {
@@ -113747,7 +113787,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "runtimeFromPage": true
     },
     {
@@ -113775,7 +113815,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "runtimeFromPage": true
     },
     {
@@ -113799,7 +113839,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "runtimeFromPage": true
     },
     {
@@ -113827,7 +113867,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "runtimeFromPage": true
     },
     {
@@ -113855,7 +113895,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "runtimeFromPage": true
     },
     {
@@ -113879,7 +113919,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-25",
+      "lastSeen": "2026-11-28",
       "runtimeFromPage": true
     },
     {
@@ -114067,10 +114107,14 @@
         {
           "start": "2026-12-08T14:45:00",
           "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2026-12-18T17:45:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
         }
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-the-musical",
@@ -114191,10 +114235,14 @@
         {
           "start": "2026-12-09T14:00:00",
           "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-14T19:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
         }
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-together",
@@ -114218,7 +114266,7 @@
         }
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-kubo-and-the-two-strings",
@@ -114264,7 +114312,7 @@
         }
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-gangsterism",
@@ -114288,7 +114336,7 @@
         }
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-another-round",
@@ -114312,7 +114360,7 @@
         }
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-christmas-moose-factory-remaining-native",
@@ -114334,7 +114382,7 @@
         }
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-hen",
@@ -114390,7 +114438,7 @@
         }
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-put-your-soul-hand-walk",
@@ -114412,7 +114460,7 @@
         }
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-orfeo",
@@ -114506,7 +114554,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-kieslowski-documentaries",
@@ -114528,7 +114576,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-camera-buff",
@@ -114554,7 +114602,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-gunvor-nelson-program-two",
@@ -114578,7 +114626,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-i-swear",
@@ -114600,7 +114648,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-day-beach",
@@ -114632,7 +114680,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-misfits",
@@ -114664,7 +114712,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-blind-chance",
@@ -114690,7 +114738,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-three-colours-blue",
@@ -114716,7 +114764,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-tales-hoffmann",
@@ -114748,7 +114796,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-rex-dinosaurs-story",
@@ -114772,7 +114820,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-no-end",
@@ -114794,7 +114842,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-three-colours-white",
@@ -114820,7 +114868,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-piano",
@@ -114852,7 +114900,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-short-film-about-love",
@@ -114878,7 +114926,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-the-yellow-tie",
@@ -114902,7 +114950,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-the-law-school-gang",
@@ -114926,7 +114974,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-the-world-is-my-arena",
@@ -114950,7 +114998,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-mihnea",
@@ -114974,7 +115022,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-horia",
@@ -114998,7 +115046,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-virgins-by-choice",
@@ -115022,7 +115070,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-in-waves",
@@ -115082,7 +115130,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-nuisance-bear",
@@ -115119,10 +115167,18 @@
         {
           "start": "2026-12-10T17:20:00",
           "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-01-01T17:10:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-02T18:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-the-cycle-of-love",
@@ -115153,11 +115209,6 @@
           "venue": "VIFF Centre - Lochmaddy Studio Theatre"
         },
         {
-          "start": "2026-12-08T17:20:00",
-          "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-          "missingSince": "2026-11-25T18:43:34"
-        },
-        {
           "start": "2026-12-09T17:20:00",
           "venue": "VIFF Centre - VIFF Cinema"
         },
@@ -115168,10 +115219,14 @@
         {
           "start": "2026-12-13T13:00:00",
           "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-15T16:45:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-racetime",
@@ -115195,7 +115250,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-harvey",
@@ -115219,7 +115274,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-all-of-a-sudden",
@@ -115274,11 +115329,6 @@
           "venue": "VIFF Centre - VIFF Cinema"
         },
         {
-          "start": "2026-12-23T18:00:00",
-          "venue": "VIFF Centre - VIFF Cinema",
-          "missingSince": "2026-11-25T18:43:34"
-        },
-        {
           "start": "2026-12-24T14:20:00",
           "venue": "VIFF Centre - VIFF Cinema"
         },
@@ -115324,7 +115374,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-the-friends-house-is-here",
@@ -115364,7 +115414,7 @@
         }
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-high-ground",
@@ -115408,7 +115458,7 @@
         }
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-short-film-about-killing",
@@ -115434,7 +115484,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-three-colours-red",
@@ -115460,7 +115510,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-morvern-callar",
@@ -115488,7 +115538,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-marketa-lazarova",
@@ -115520,7 +115570,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "cinematheque-2026-dekalog",
@@ -115558,7 +115608,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-blue-heron",
@@ -115586,7 +115636,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-you-can-see-everything",
@@ -115614,7 +115664,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-fatherland",
@@ -115642,7 +115692,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-the-invite",
@@ -115670,7 +115720,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-the-rivals-of-amziah-king",
@@ -115698,7 +115748,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-teenage-sex-death-camp-miasma",
@@ -115726,7 +115776,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
     },
     {
       "id": "viff-obsession",
@@ -115754,8 +115804,348 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-25"
+      "lastSeen": "2026-11-28"
+    },
+    {
+      "id": "viff-5-centimeters-per-second-live",
+      "cinemaId": "viff",
+      "title": "5 Centimeters Per Second (Live Action)",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 123,
+      "runtimeFromPage": true,
+      "synopsis": "The live action remake of Makoto Shinkai’s debut feature (which we’re  also screening over the holidays , along with his blockbuster hit   Your Name.  ), touchingly builds on the scaffolding Shintai erected. Like the beloved original, the film unfolds over three passages in the life of Takaki. As a child, he develops a crush on a classmate, Akari, until her family moves away. This deep but unconsummated connection haunts him as a young adult (played by Hokuto Matsumura), when he prioritizes work over personal relationships. Still, destiny may yet bring about a reunion… \n Clocking in at nearly double the running time of the anime, Okuyama’s film allows for a deeper exploration of character, while retaining the facility with which Shinkai switched between the micro and the macro; mundane office life and contemplation of the cosmos. He also conjures images of delicate poetry, and a new, more thoughtful ending. It’s a beautiful and affecting movie in its own right. \n  Okuyama, working from a deeply intelligent screenplay by Ayako Suzuki, avoids the trap of narrative bloat. Instead of adding filler, they expand the story inward, transforming Mr. Shinkai’s gossamer-thin anime archetypes into characters with real, heavy psychological friction. \n  Martin Tsai,  Critic’s Notebook    \n   Five Centimeters Per Second  is easily the most visually stunning Japanese film of the year. \n  Alicia Haddick,  scrambl    \n  A heartbreaking love letter to our past selves… Visually and sonically stunning. \n  Alisha Mughal,  In Review Online",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/5-centimeters-per-second-live/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2026-12-15T19:30:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2026-12-16T16:55:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2026-12-17T19:30:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-19T13:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-19T17:45:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-20T20:20:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-21T19:45:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-22T20:45:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-23T19:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-24T14:45:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        }
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28"
+    },
+    {
+      "id": "viff-5-centimeters-per-second-anime",
+      "cinemaId": "viff",
+      "title": "5 Centimeters Per Second (Anime)",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 63,
+      "runtimeFromPage": true,
+      "synopsis": "On the occasion of the release of the live action remake ( screening at VIFF Centre through the holidays ), another chance to bask in the anime original. Young love, missed connections, and unrequited feelings collide in this rarely screened early romance from Makoto Shinkai, the visionary director of global box office hits  Suzume ,  Weathering With You  and  Your Name . Told in three vignettes,  5 Centimeters Per Second: A Chain of Short Stories About Their Distance , explores the joys and heartache of falling in love set against the backdrop of the breathtaking visuals that define Shinkai’s work. \n Takaki yearns to spill his heart out for childhood crush Akari, but their families move away before any feelings can fully blossom. They stay in touch, but eventually drift apart with school and new friends to distract them. As the seasons pass, Takaki navigates his relationships while haunted by all the things he left unsaid with Akari, his first love. \n  Sensitive and achingly beautiful tale of youthful love, loss and longing. \n   Seattle Times    \n  Shinkai has been hailed as the next Miyazaki, and his dreamy mindscapes often equal or surpass the anime maestro in breadth of detail and depth of emotion. Shinkai extends the innate possibilities of the anime dynamic, reapplying its principles of lush effects, inflated background detail and sometimes undernourished character animation to mirror the interiority of the characters in every nuance of their surroundings. \n  Ronnie Scheib,  Variety",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/5-centimeters-per-second-anime/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2026-12-18T14:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-18T20:30:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-21T18:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-22T17:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-27T18:45:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-02T14:10:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        }
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28"
+    },
+    {
+      "id": "viff-away",
+      "cinemaId": "viff",
+      "title": "Away",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 75,
+      "runtimeFromPage": true,
+      "synopsis": "Never before released in Canada (partly down to the pandemic), this entrancing animated feature from the director of   Flow   is simply dazzling — all the more so when you learn that director Gint Zibalodi created the entire movie solo, in his home studio, right down to the trippy ambient score. Like   Flow  , it’s a wordless odyssey, a quest film in which the mysterious, exotic environment plays an outsize role. A young man parachutes down to what appears to be a deserted tropical island. As he gets his bearings, he encounters strange beasts (well, ok, birds and cats), and he’s stalked by a giant shadowy figure who represents death. \n Dreamy and propulsive, Zibalodi’s movie works simultaneously as an action film and as a spiritual allegory — you will be transported. \n  Wondrous and original. \n  Leslie Felperin,  The Guardian    \n  Away has the mild rush of a coming-of-age dream, the sort that lodges in your memory as symbolic and significant as you pass from one stage of life to the next. \n  Dave Calhoun, Time Out",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/away/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2026-12-18T17:30:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2026-12-19T17:30:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2026-12-20T12:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-21T14:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-23T17:15:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-26T12:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2026-12-27T11:30:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-01-01T13:30:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-02T12:20:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-03T16:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28"
+    },
+    {
+      "id": "viff-your-name",
+      "cinemaId": "viff",
+      "title": "Your Name.",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 107,
+      "runtimeFromPage": true,
+      "synopsis": "The day the stars fell, two lives changed forever. High schoolers Mitsuha and Taki are complete strangers living separate lives. But one night, they suddenly switch places. Mitsuha wakes up in Taki’s body, and he in hers. This bizarre occurrence continues to happen randomly, and the two must adjust their lives around each other. Yet, somehow, it works. They build a connection and communicate by leaving notes, messages, and more importantly, an imprint. When a dazzling comet lights up the night’s sky, something shifts, and they seek each other out wanting something more-a chance to finally meet. But try as they might, something more daunting than distance prevents them. Is the string of fate between Mitsuha and Taki strong enough to bring them together, or will forces outside their control leave them forever separated? \n From director Makoto Shinkai, the innovative mind behind  Suzume  and  5 Centimeters Per Second , comes a beautiful masterpiece about time, the thread of fate, and the hearts of two young souls. \n Note: Both Shinkai’s  anime  5 Centimeters Per Second   and the  new live action remake  are screening at VIFF Centre over the holidays. \n  This vividly realized and emotionally satisfying feature ought to make Shinkai a household name. \n  Peter Debruge,  Variety    \n  The movie’s spirit is by turns energetic and serene, impetuous and wise, its wild shifts from comedy to tragedy to romance revealing themselves not as tonal swings so much as variations in a larger cosmic pattern. \n  Justin Chang,  LA Times    \n  What a thing of beauty this film is. \n  Cath Clarke,  Time Out",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/your-name/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2026-12-19T20:20:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-20T18:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-22T18:30:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-27T16:20:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-29T14:20:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-31T19:30:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        }
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28"
+    },
+    {
+      "id": "viff-to-hold-a-mountain",
+      "cinemaId": "viff",
+      "title": "To Hold a Mountain",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 105,
+      "runtimeFromPage": true,
+      "synopsis": "Winner of the World Cinema Documentary Prize at Sundance, this at first seems like a parody of a festival film: Remote but spectacular location? Check. Earthy peasant farmers living off the grid and facing down unwarranted incursions from the modern world? Check. Slow, langourous cinematography? Also check. And yet —  To Hold a Mountain  unobtrusively builds up the kind of emotional catharsis you might expect from an Oscar-winning drama. \n A lot of this derives from the vastly impressive, charismatic presence of the middle-aged woman at its centre, Gara, who ekes out a living farming a few goats, sheep, chickens and a scene-stealing cow, and who leads the dispersed locals in resisting a government plan to turn their backyard into a NATO shooting range at the same time as she cares for 13-year-old Nada. Put simply, Gara kicks ass. But it’s also down to carefully constructed storytelling. Years in the making, it’s a movie that demands and repays close attention, a paean to feminist resolve and freedom. It might also have you checking out flights to Montenegro sometime soon. \n  A quietly powerful feminist fable. \n  Pat Mullen,   POV    \n  Filmmakers Biljana Tutorov and Petar Glomazić pull off a miraculous trick with  To Hold a Mountain . What begins as a slow-burn observational documentary gradually reveals itself as an emotionally shattering meditation on grief and perseverance. Gorgeously shot with a quiet, deliberate rhythm, it’s the kind of film that entrances its audience without them noticing. \n  Murtada Elfadl,  Variety    \n  Stunning images… a paean to female strength and resistance. \n  Derek Smith,  Slant magazine",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/to-hold-a-mountain/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2026-12-26T12:30:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-27T20:30:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-28T13:45:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-28T18:20:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-29T19:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-30T15:30:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-02T16:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28"
+    },
+    {
+      "id": "viff-rope",
+      "cinemaId": "viff",
+      "title": "Rope",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 81,
+      "runtimeFromPage": true,
+      "synopsis": "Michael van den Bos is back with a second series of  FRAMEWORK  at 11:00 am on Monday mornings. In a follow-up to last fall’s popular inaugural series, Michael revisits the cinema of Alfred Hitchcock, this time in glorious Technicolor, with masterworks from the late 1940s, 50s, 60s and culminating in the maestro’s final (53rd!) film,  Family Plot  (1976). Michael’s illustrated introductions will last approximately 30 minutes and there will be a talkback after the screening. The film will also get a repeat show in the Lochmaddy Studio without the talk. \n We begin in 1948 with Hitchcock’s first colour film:  Rope . \n One evening in New York, two young homosexuals enact an amusing demonstration of their intellectual superiority: they strangle a college friend for kicks, then stash the body in a trunk that is placed in the middle of their apartment, a makeshift table for the cocktail party they are throwing for the dead man that very night, and to which his fiancee and parents are invited. Like that run-on sentence, the conceit of  Rope  is that is filmed in one continuous, single, flowing camera move, apparently in “real time”, without a cut. (In fact, because 35mm cameras at the time could only shoot a single reel of film Hitchcock had to camouflage cuts every ten minutes.) The choreographic interplay of camera and actors is rarely so dramatically front and center in Hollywood cinema. \n  The most underrated of all Hitchcock flicks. \n  Matt Brunson,  Film Frenzy    \n  Rope isn’t Hitchcock’s best film, but it’s one of his most audacious. With this movie, the master of suspense turns a nail-biting setpiece into a full-length feature, and shows us the ugly flipside of the violent thrillers that made his name. \n  Pamela Hutchinson,  The Guardian    \n  A perverse, provocative entertainment. \n  Geoff Andrew,  Time Out",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/rope/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-01-18T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-01-19T18:10:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        }
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28"
+    },
+    {
+      "id": "viff-the-birds",
+      "cinemaId": "viff",
+      "title": "The Birds",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 120,
+      "runtimeFromPage": true,
+      "synopsis": "It’s not called a murder of crows for nothing. Our little feathered friends decide they have had enough of smug, complacent humans and band together to do something about it. Bodega Bay, California bears the first wave of attack, and dilettante Melanie Daniels (Tippi Hedron) seems to bring out the worst in them. Although it was his third film based on a story by Daphne Du Maurier,  The Birds  is unlike anything Hitchcock had tried before, and stands as a singular masterpiece. It was by some measure his most fx driven movie, and also the only one without a convention score (his regular composer Bernard Herrmann orchestrated the electronic squawks). A prototype for what became the disaster movie, it was released just five months after the Cuban Missile Crisis. \n Truffaut: “Birds attack people! I am convinced that cinema was invented so that such a film could be made. This is an artist’s dream… Hitchcock is never forgiven for making us afraid, deliberately scaring us. I believe, however, that fear is a ’noble emotion’, and that it can also be ’noble’ to cause fear. It is ’noble’ to admit one has been afraid and has taken pleasure in it. One day, only children will possess this nobility.” (1963) \n  Monday’s presentation in our  FRAMEWORK  Film Studies series includes a 30-minute introduction and talkback with Michael van den Bos  \n   The Birds  is generally regarded as the last great Hitchcock movie (it was shot in 1963, when the director’s reputation was at its peak). Might it also stand as the essential Hitchcock movie, the purest and most confident, a brilliant distillation of the themes that had fuelled him ever since he sent the lodger creeping to his upstairs room? Every time I watch it, I find myself more impressed with its daring, audacity and command of its material. \n   Xan Brooks,  The Guardian",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/the-birds/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-02-01T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-02-02T17:50:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        }
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28"
+    },
+    {
+      "id": "viff-family-plot",
+      "cinemaId": "viff",
+      "title": "Family Plot",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 121,
+      "runtimeFromPage": true,
+      "synopsis": "It’s mysterious how Hitchcock’s final film (his 53rd) has languished in obscurity. It’s a lovely lark, a devilish black comedy which shows the master of suspense never lost his sense of humour. A fake psychic, Blanche Tyler (Barbara Harris), and her boyfriend, George Lumley (Bruce Dern), attempt to locate the nephew of a wealthy and guilt-ridden elderly woman, Julia Rainbird. Julia’s recently deceased sister gave the baby boy up for adoption, but Julia now wants to make him her heir, and will pay Blanche $10,000 if the man, Edward Shoebridge, can be found. But George discovers Shoebridge is already dead. Or is he? \n  Monday’s presentation in our  FRAMEWORK  Film Studies series includes a 30-minute introduction and talkback with Michael van den Bos.  \n  The best movie Hitchcock has made since North by Northwest. \n  Michael Wood,  New York Review of Books    \n  A small masterpiece, one of Hitchcock’s most adventurous and expressive experiments in narrative form. \n  Dave Kehr,  Chicago Reader    \n  A marvellously fluid light comedy with scarcely a slack moment. \n  Jonathan Rosenbaum,  Sight & Sound",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/family-plot/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-02-08T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-02-09T17:50:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        }
+      ],
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28"
     }
   ],
-  "updatedAt": "2026-11-26T02:43:34+00:00"
+  "updatedAt": "2026-11-29T00:48:18+00:00"
 }
