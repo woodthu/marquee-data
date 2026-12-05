@@ -2199,7 +2199,9 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true,
+          "fetch_failed_definitive": true
         },
         {
           "slug": "masculinity-80s-film-studies",
@@ -2208,7 +2210,7 @@
           "poster": "https://images.viff.org/uploads/2023/06/Talks_Ripped.jpg?resize=960%2C600&gravity",
           "synopsis": "\u201cOn your feet, soldier!\u201d Machismo came roaring back in the 80s: Sylvester Stallone (Rambo), Arnold Schwarzenegger (The Terminator), Mel Gibson (Mad Max), Harrison Ford (Indiana Jones), Eddie Murphy (Beverly Hills Cop) and a young man by the name of Tom Cruise (Top Gun) were the biggest box office stars in the world. UBC Film Prof Ernest Mathijs examines what it meant to be a real, dutiful man in American movies in the Reagan era, and to check manhood in the mirror. This mid-length lecture (25 mins) will include film clips, some of which may be violent, and potentially also some polysyllabic words, though these will be used sparingly. Media Partner",
           "runtime_min": 25,
-          "wayback_ts": "20230714091357",
+          "wayback_ts": "20230706094620",
           "screenings": [
             {
               "start": "2023-07-26T18:00:00",
@@ -2265,7 +2267,7 @@
           "title": "Who Framed Roger Rabbit? and the American Animation Renaissance",
           "poster": "https://images.viff.org/uploads/2023/06/Who-Framed-Roger-Rabbit.png?resize=960%2C600&gravity",
           "synopsis": "After decades of postwar decline, the early 1980s seemed to spell the end of feature-length animation in the United States, and Walt Disney Studios considered shuttering its animation division. Yet by the end of the decade, Who Framed Roger Rabbit? was released to immense box office success and wide critical acclaim, marking the beginning of an American animation renaissance. Why did a studio synonymous with wholesome family entertainment take a risk on a technically daring film crammed with slapstick comedy and sexual innuendo? Following the film\u2019s detective protagonist, Dr. Gadassik (Emily Carr University) investigates the mystery of how Hollywood animation went from the brink of collapse to one of the world\u2019s top theatrical attractions. Her talk uncovers shifting alliances and rivalries, the return of adult-oriented animation after decades of repression, and the rise of digital effects that would forever blur the line between animation and live-action. Toontown will never be the same. Media Partner",
-          "wayback_ts": "20230714091342",
+          "wayback_ts": "20230706094638",
           "screenings": [
             {
               "start": "2023-08-18T17:40:00",
@@ -2295,9 +2297,7 @@
               "start": "2023-08-01T19:00:00",
               "venue": "VIFF Centre - Vancity Theatre"
             }
-          ],
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          ]
         },
         {
           "slug": "movie-poster-design-film-studies",
@@ -3280,7 +3280,9 @@
           "poster": "https://images.viff.org/uploads/2026/05/MamboKings.jpg?resize=960%2C600&gravity",
           "synopsis": "Feel the heat! Tonight is a night to shake your booty in the best seats in town as we combine a live set of exhilarating Cuban music with a rediscovered 90s barnstormer of a movie starring Latin heartthrobs Armand Assante and Antonio Banderas alongside the likes of Tito Puente and Celia Cruz. The Julio Avila Cuban Band is a powerhouse ensemble bringing the infectious rhythms and rich traditions of Cuban music to the West Coast. Led by bassist, vocalist, and composer Julio Avila, the group combines musical excellence with deep cultural authenticity. Each member, most of whom hail from Cuba, contributes world-class talent on vocals, horns, percussion, and keys, creating a vibrant, rich sound. Together, they perform a dynamic mix of salsa, son, merengue, cumbia, and bachata, captivating audiences with irresistible energy and rhythm. Formed in Vancouver in 2015, the band quickly became a local favourite, celebrated for electrifying live performances and a strong commitment to preserving and sharing Cuban musical heritage. Whether performing at festivals, concerts, or community events, the Julio Avila Cuban Band delivers an unforgettable experience that gets people dancing and fills hearts with joy. This is Cuban music at its finest \u2013 alive, passionate, and deeply soulful. About the film: The Mambo Kings (Arne Glimcher, 1992, 104 min) Armand Assante and Antonio Banderas (in his American movie debut) play brothers, Cuban musicians exiled in the 1950s New York City, trying to get their lives back on track. Based on the Pulitzer prize winning novel, The Mambo Kings Play Songs of Love, by Oscar Hijuelos. Band Members Julio Avila \u2013 bass, vocals Ernesto Benitez \u2013 keyboards Hector Ramos \u2013 congas Julio Orlando Avila \u2013 saxophone, clarinet, flute Isidora Basanovic \u2013 vocals, minor percussion Hamilton Feraud \u2013 vocals, minor percussion Reinaldo Burgues \u2013 vocals, minor percussion",
           "runtime_min": 234,
-          "featured_film": "The Mambo Kings"
+          "featured_film": "The Mambo Kings",
+          "fetch_failed": true,
+          "fetch_failed_definitive": true
         },
         {
           "slug": "the-silence-of-the-lambs",
@@ -3723,7 +3725,9 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true,
+          "fetch_failed_definitive": true
         },
         {
           "slug": "the-last-seduction",
@@ -4032,7 +4036,7 @@
               "venue": "VIFF Centre - VIFF Cinema"
             }
           ],
-          "wayback_ts": "20260825220219",
+          "wayback_ts": "20260606134023",
           "correction_swept": true,
           "title": "Andrea Superstein Sings Burt Bacharach",
           "poster": "https://images.viff.org/uploads/2026/05/AustinPowers_Live.jpg?resize=960%2C600&gravity",
@@ -4366,7 +4370,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "la-confidential",
@@ -5758,7 +5763,7 @@
       "date_range": null,
       "meta_resolved": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261202",
+      "last_seen_live": "20261205",
       "backfill_walked": "20261116"
     },
     {
@@ -6763,7 +6768,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "a-generation",
@@ -6782,7 +6788,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "kanal",
@@ -6839,7 +6846,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "everything-for-sale",
@@ -6858,7 +6866,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "landscape-after-the-battle",
@@ -6877,7 +6886,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "the-birch-wood",
@@ -6896,7 +6906,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "the-wedding",
@@ -6915,7 +6926,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "the-promised-land",
@@ -6934,7 +6946,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "correction_swept": true
         },
         {
           "slug": "man-of-marble",
@@ -6953,7 +6966,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "correction_swept": true
         },
         {
           "slug": "rough-treatment",
@@ -6972,7 +6986,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "correction_swept": true
         },
         {
           "slug": "man-of-iron",
@@ -6991,7 +7006,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "correction_swept": true
         },
         {
           "slug": "the-maids-of-wilko",
@@ -7006,7 +7022,9 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "correction_swept": true,
+          "fetch_failed": true
         },
         {
           "slug": "danton",
@@ -7025,7 +7043,9 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "correction_swept": true,
+          "fetch_failed": true
         },
         {
           "slug": "korczak",
@@ -7044,7 +7064,9 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "correction_swept": true,
+          "fetch_failed": true
         },
         {
           "slug": "katyn",
@@ -7059,12 +7081,13 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "correction_swept": true
         }
       ],
       "description": "Born in Poland in 1926, Andrzej Wajda was 13 when his country was overrun by Germany at the outbreak of the Second World War. Stalin\u2019s Red Army massacred thousands of Polish prisoners of war at Katyn in 1940 \u2014 including Andrzej\u2019s father. He joined the resistance at 16 in 1942 and witnessed the transportation of Jews to the death camps built on Polish soil. After the war he saw his country fall under totalitarian communist control, a Soviet satellite for the next four decades, and he was on the frontlines when dissidents stood up to demand democracy in the 1980s. Wajda reflected all these events in his work: more than 40 films between 1955 and 2016, many of them wrestling with the dominant narratives of the 20th Century: the push and pull between fascism and communism; freedom and totalitarianism; war and peace.",
       "meta_resolved": true,
-      "last_seen_live": "20261202",
+      "last_seen_live": "20261205",
       "showtimes_resolved": true
     },
     {
@@ -7096,7 +7119,7 @@
           "date_range": "Oct 2 \u2013 12 2025",
           "title": "Raagaverse Plays Bollywood",
           "poster": "https://images.viff.org/uploads/2024/03/RaagaversePlaysBollywood.jpg?resize=960%2C600&gravity",
-          "wayback_ts": "20250122134428",
+          "wayback_ts": "20240502084821",
           "synopsis": "Get your tickets before April 26 at the early bird price of $25 (regular $30). Raagaverse is an exciting Indo-Jazz fusion project spearheaded by Shruti Ramani (voice) in a collaboration with the award-winning Jodi Proznick (bass), the supremely talented Noah Franche-Nolan (piano, Nord), and the fiery Nicholas Bracewell (drums). Raagaverse\u2019s music melds ancient and rich Hindustani melodies with dense and dynamic Jazz harmonies. For this special show, Raagaverse will be delving into the vibrant world of Bollywood, from Lata Mangeshkar classics to A.R. Rahman\u2019s magic. Shruti will share clips from the legendary Bollywood musicals which inspire her, counter-pointing them with the band\u2019s unique take on these songs, in Raagaverse\u2019s iconic jazz quartet sound. The show will also feature other extraordinary musical guests; Kiarah O\u2019Kane on backing vocals, Thad Bailey-Mai on Trumpet and Curtis Andrews on percussion alongside Raagaverse. Thanks to",
           "runtime_min": 90,
           "screenings_resolved": true,
@@ -7970,7 +7993,7 @@
           "date_range": "Sep 28 \u2013 Oct 8 2023",
           "title": "Robby M\u00fcller's America",
           "poster": "https://images.viff.org/uploads/2023/06/Talks_FlourescentDesert.jpg?resize=960%2C600&gravity",
-          "wayback_ts": "20230619052655",
+          "wayback_ts": "20230706074156",
           "synopsis": "Nobody has more evocatively documented the red deserts, fluorescent green dive bars, and gray urban landscapes of America than Dutch cinematographer Robby M\u00fcller. In this presentation, cinematographer and professor Devan Scott will delve into the ways in which M\u00fcller, in collaboration with directors such as Wim Wenders (Paris, Texas), William Friedkin (To Live and Die in L.A.), and Jim Jarmusch (Down by Law), spent the 1980s rendering visual poetry out of the dark, forgotten corners of the American experiment. Media Partner",
           "screenings": [
             {
@@ -8150,7 +8173,7 @@
             }
           ],
           "screenings_resolved": true,
-          "wayback_ts": "20230705215951",
+          "wayback_ts": "20230706094620",
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true
@@ -8790,7 +8813,7 @@
               "venue": "VIFF Centre - Vancity Theatre"
             }
           ],
-          "wayback_ts": "20230714091342",
+          "wayback_ts": "20230706094638",
           "synopsis": "After decades of postwar decline, the early 1980s seemed to spell the end of feature-length animation in the United States, and Walt Disney Studios considered shuttering its animation division. Yet by the end of the decade, Who Framed Roger Rabbit? was released to immense box office success and wide critical acclaim, marking the beginning of an American animation renaissance. Why did a studio synonymous with wholesome family entertainment take a risk on a technically daring film crammed with slapstick comedy and sexual innuendo? Following the film\u2019s detective protagonist, Dr. Gadassik (Emily Carr University) investigates the mystery of how Hollywood animation went from the brink of collapse to one of the world\u2019s top theatrical attractions. Her talk uncovers shifting alliances and rivalries, the return of adult-oriented animation after decades of repression, and the rise of digital effects that would forever blur the line between animation and live-action. Toontown will never be the same. Media Partner",
           "runtime_min": 60,
           "screenings_resolved": true,
@@ -9126,7 +9149,7 @@
           "date_range": "Sep 28 \u2013 Oct 8 2023",
           "title": "Synth Scores",
           "poster": "https://images.viff.org/uploads/2023/07/Synth-Scores-Film-Studies.png?resize=960%2C600&gravity",
-          "wayback_ts": "20230713235647",
+          "wayback_ts": "20230714101301",
           "synopsis": "Giant sweeping layers of sine wave melodies in Vangelis\u2019 Blade Runner, performed on the Yamaha CS-80. Metallic crushing bliss in Brad Fiedel\u2019s The Terminator, performed on the Prophet 5. The vibrant twisting emotions and dark urgent textures in Tangerine Dream\u2019s Near Dark, combining synthetic drums with orchestration. The 80\u2019s provided the film world with an instrument that would change soundtracks forever: the synthesizer. But what is a synthesizer? What makes a synthesizer score different? Join composer Cayne McKenzie in discussion: how synthesizers shaped the soundtracks of the 80s and beyond. Cayne McKenzie composed soundtracks for Violent and Ash, and with the bands We Are the City and Big Kill Media Partner",
           "runtime_min": 40,
           "screenings": [
@@ -9157,7 +9180,9 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true,
+          "fetch_failed_definitive": true
         },
         {
           "slug": "80s-fan-choice",
@@ -9219,6 +9244,7 @@
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true,
+          "fetch_attempts": 1,
           "fetch_failed": true,
           "fetch_failed_definitive": true
         }
@@ -10588,7 +10614,7 @@
         {
           "slug": "bhm-shorts-program",
           "date_range": "Oct 2 \u2013 12 2025",
-          "wayback_ts": "20240205203817",
+          "wayback_ts": "20240205203719",
           "title": "Short Film Showcase",
           "poster": "https://images.viff.org/uploads/2024/01/BHMShorts_Collage.jpg?resize=960%2C600&gravity",
           "director": "Various",
@@ -11396,7 +11422,7 @@
         {
           "slug": "intimate-moments",
           "date_range": null,
-          "wayback_ts": "20260416103959",
+          "wayback_ts": "20260328040217",
           "title": "Short Films by Brendan Prost",
           "poster": "https://images.viff.org/uploads/2026/03/IntimateMoments.jpg?resize=960%2C600&gravity",
           "synopsis": "This National Canadian Film Day, you can immerse yourself in the bittersweet, emotionally-charged short films of Brendan Prost, and maybe participate in his next feature film at the same time. A former child actor and graduate of SFU (with a masters from UBC), Brendan has written and directed four no-budget features and a dozen shorts, six of which we will be sharing in this program. Besides introducing the films and taking questions from the audience, Brendan will also be filming proceedings for his next feature, a self-reflexive hybrid documentary titled The Performance of a Lifetime.\u2014 Brendan\u2019s short films reflect the yearning and instability of contemporary life. They are vignettes of loneliness, desire and fleeting human connection. German Error Message \u2013 Hopelessness (2019, 3 min) Intro Loretta\u2019s Flowers (2018, 16 min) Bellingham (2019, 12 min) Main Squeeze (2019, 17 min) Q&A/Intermission jordaan mason: no wires (2018, 3mins) The Morning After (2018, 6mins) Heavy Petting (2021, 17 min) Fadeaway (2025, 13 min) Q&A",
@@ -11407,7 +11433,13 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "screenings": [
+            {
+              "start": "2026-04-15T17:00:00",
+              "venue": "VIFF Centre - VIFF Cinema"
+            }
+          ]
         },
         {
           "slug": "last-wedding",
@@ -11632,7 +11664,9 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true,
+          "fetch_failed_definitive": true
         },
         {
           "slug": "boxcutter",
@@ -12684,7 +12718,7 @@
           "poster": "https://images.viff.org/uploads/2024/07/CreatingColour1.jpg?resize=960%2C600&gravity",
           "director": "Various",
           "country": "Various",
-          "wayback_ts": "20240731092533",
+          "wayback_ts": "20240803133432",
           "synopsis": "Across five Monday afternoons, cinematographer, film colourist and educator Devan Scott will illuminate the distinctive ways in which filmmakers have created mood and meaning through the manipulation of colour. Each 40-minute talk will examine a different colour process \u2013 including lighting, tinting, production design \u2013 within its historical context, and exploring its aesthetic, artistic and storytelling attributes. This introductory talk will incorporate a curated program of colour-tinted silent and experimental short films. Color in cinema did not begin with color film stock but with techniques such as dye-bath tinting and toning and the hand-painting of individual film frames: tools which allowed filmmakers to impart color palettes onto monochromatic images. We\u2019ll investigate how filmmakers such as Georges M\u00e9li\u00e8s and F.W. Murnau used these techniques to develop codes of representation, and how later filmmakers like Stan Brakhage leveraged them for experimental purposes. Devan Scott is a graduate of Simon Fraser University\u2019s film program and has worked as a cinematographer, colourist, and director for ten years. As a cinematographer, his work has screened around the world at the Toronto International Film Festival, Locarno Film Festival, Clermont Short Film Festival, and Busan International Film Festival among many others. As a colourist, his clients have included Google, Film Boldly, the Vancouver Canucks, the NFB, Wondershare, and Global Media. Devan is also an experienced educator, at UBC and other institutions, and has lectured regularly at the VIFF Centre. His podcast, How Would Lubitsch Do It? has found international acclaim.",
           "runtime_min": 100,
           "screenings_resolved": true,
@@ -12823,7 +12857,7 @@
           "title": "Mystery Movie",
           "poster": "https://images.viff.org/uploads/2022/06/VIFFDefault.jpg?resize=150%2C150",
           "country": "USA",
-          "wayback_ts": "20220828212242",
+          "wayback_ts": "20220720194547",
           "synopsis": "Thursdays through July and August, as a sidebar to our Ragged Glory: Summer in the 70s series, we\u2019re casting a (private) eye on crime thrillers, detectives, mystery and suspense. And we\u2019re setting the scene with a mystery of our own: a secret screening of a 1970s film of this type. We\u2019re not going to tell you what it is, but if you like playing detective, then you will certainly enjoy this fiendishly clever murder yarn, featuring several big 70s stars, and which deserves to be much better known than it is. Other films lined up for Thursday night Crime Scenes: Thurs July 28: Elliott Gould as Philip Marlowe in Robert Altman\u2019s The Long Goodbye and Jack Nicholson as JJ Gittes in Chinatown Thurs Aug 4: Gene Hackman in Arthur Penn\u2019s Night Moves and Robert Mitchum in The Yakuza, directed by Sidney Pollack Thurs Aug 11: Warren Beatty in The Parallax View; John Cassavetes and Peter Falk in Mikey and Nicky; Robert De Niro in Taxi Driver Thurs Aug 18: Art Carney and Lily Tomlin in The Late Show, directed by Robert Benton Thurs Aug 25: Ben Gazzara in John Cassavetes\u2019 The Killing of a Chinese Bookie and in Peter Bogdanovich\u2019s Saint Jack",
           "runtime_min": 120,
           "screenings_resolved": true,
@@ -13038,7 +13072,7 @@
         {
           "slug": "james-baldwin-abroad",
           "date_range": "Sep 28 \u2013 Oct 8 2023",
-          "wayback_ts": "20230204230457",
+          "wayback_ts": "20230216070858",
           "title": "Istanbul - Paris - London",
           "poster": "https://images.viff.org/uploads/2023/01/JamesBaldwinAbroad.jpg?resize=150%2C150",
           "language": "English",
@@ -13446,7 +13480,7 @@
         {
           "slug": "viff24-ar-rahman",
           "date_range": null,
-          "wayback_ts": "20240909011511",
+          "wayback_ts": "20240828205440",
           "title": "Stories and Music from His Career",
           "poster": "https://images.viff.org/uploads/2024/08/Live_ARRahman_Promo-14.jpg?resize=960%2C600&gravity",
           "synopsis": "For one night only on October 5, two-time Oscar-winning composer and songwriter A.R. Rahman will join the Vancouver Symphony Orchestra and the Vancouver International Film Festival for An Evening with A.R. Rahman: Stories and Music from His Career. The international superstar will provide a keynote and performance with the VSO at the Orpheum, with music spanning his legendary career composing for some of Hollywood and Bollywood\u2019s biggest hits. This special concert presented by the VSO and VIFF is part of an exciting new collaboration between the two organizations that celebrates the connection between music and film. Reaching international acclaim in 2008 with his score for Slumdog Millionaire, A.R. Rahman\u2019s live performance will be a celebration of sound and emotion. His works are notable for their seamless cultural integration of Eastern classical music with electronic music sounds, world music genres, and traditional orchestral arrangements. A marquee event of VIFF and a highlight of the VSO season, An Evening with A.R. Rahman will share his life\u2019s journey with fans through a new and custom-made presentation that blends storytelling and song. The legendary artist will invite audiences behind the scenes of his greatest works, sharing insights into his process and stories from his remarkable career. He will also perform segments of his scores live with the VSO, with clips from the fan-favourite films projected on the Orpheum\u2019s big screen. Concert repertoire to be announced soon.",
@@ -16596,7 +16630,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "the-blue-caftan",
@@ -17016,7 +17051,9 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true,
+          "fetch_failed_definitive": true
         },
         {
           "slug": "naza",
@@ -17239,7 +17276,7 @@
             }
           ],
           "date_range": null,
-          "wayback_ts": "20261011173430",
+          "wayback_ts": "20261119181708",
           "correction_swept": true,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -17300,7 +17337,9 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true,
+          "fetch_failed_definitive": true
         },
         {
           "slug": "yellow-letters",
@@ -17329,6 +17368,7 @@
           "date_range": null,
           "wayback_ts": "20261011173430",
           "correction_swept": true,
+          "fetch_attempts": 1,
           "fetch_failed": true,
           "fetch_failed_definitive": true
         },
@@ -17341,7 +17381,7 @@
             }
           ],
           "date_range": null,
-          "wayback_ts": "20261011173430",
+          "wayback_ts": "20261119181706",
           "correction_swept": true,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -17413,7 +17453,7 @@
             }
           ],
           "date_range": null,
-          "wayback_ts": "20261011173430",
+          "wayback_ts": "20261119181706",
           "correction_swept": true,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -17515,6 +17555,7 @@
           "date_range": null,
           "wayback_ts": "20261011173430",
           "correction_swept": true,
+          "fetch_attempts": 1,
           "fetch_failed": true,
           "fetch_failed_definitive": true
         },
@@ -17551,10 +17592,12 @@
             }
           ],
           "date_range": null,
-          "wayback_ts": "20261011173430",
+          "wayback_ts": "20261119181706",
           "correction_swept": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "screenings_resolved": true,
+          "runtime_resolved": true,
+          "director_resolved": true,
+          "featured_film_resolved": true
         },
         {
           "slug": "nuisance-bear-reframe",
@@ -17585,11 +17628,39 @@
           "wayback_ts": "20261011173430",
           "correction_swept": true,
           "fetch_failed": true
+        },
+        {
+          "slug": "james-mcneill-whistler",
+          "screenings": [
+            {
+              "start": "2026-12-26T15:00:00",
+              "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+            },
+            {
+              "start": "2026-12-27T12:00:00",
+              "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+            },
+            {
+              "start": "2026-12-30T13:15:00",
+              "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+            },
+            {
+              "start": "2027-01-02T15:45:00",
+              "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+            },
+            {
+              "start": "2027-01-03T15:15:00",
+              "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+            }
+          ],
+          "date_range": null,
+          "wayback_ts": "20261011173430",
+          "fetch_failed": true
         }
       ],
       "description": "Whether you missed a movie at VIFF, or want to give a title a second look, here\u2019s your chance. Catch these audience favourites as they return to the big screen.",
       "meta_resolved": true,
-      "last_seen_live": "20261202",
+      "last_seen_live": "20261205",
       "hero_image": null,
       "date_range": null,
       "showtimes_resolved": true,
@@ -18724,7 +18795,7 @@
         {
           "slug": "viff26-ballad-wednesday-thursday",
           "date_range": null,
-          "wayback_ts": "20260930205623",
+          "wayback_ts": "20261001234209",
           "screenings": [
             {
               "start": "2026-10-03T18:30:00",
@@ -19035,7 +19106,7 @@
       ],
       "description": "Michael van den Bos returns with a second four-week series of FRAMEWORK at 11:00 am on Monday mornings from January 18!\n\nIn a follow-up to the popular inaugural series, Michael revisits the cinema of Alfred Hitchcock, this time in glorious Technicolor, with masterworks from the late 1940s, 50s, 60s and culminating in the maestro\u2019s final (53rd!) film, Family Plot (1976). The series begins with Hitch\u2019s first colour film, the one-shot wonder Rope (1948), proceeds to the all-timer, Vertigo (1957), and then soars with his proto-disaster movie, The Birds (1963).\n\nMichael\u2019s illlustrated introductions will last approximately 30 minutes and there will be a talkback after the screening. The films will also get a repeat show in the Lochmaddy Studio without the talk.",
       "meta_resolved": true,
-      "last_seen_live": "20261202",
+      "last_seen_live": "20261205",
       "showtimes_resolved": true,
       "first_seen_wayback": "20261011173521",
       "last_seen_wayback": "20261101165439",
@@ -21186,8 +21257,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         }
       ],
       "hero_image": null,
@@ -22069,9 +22139,7 @@
           ],
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "industry-international-coproduction",
@@ -22682,7 +22750,7 @@
         {
           "slug": "viff24-ar-rahman",
           "date_range": null,
-          "wayback_ts": "20240828205440",
+          "wayback_ts": "20240909011511",
           "title": "Stories and Music from His Career",
           "poster": "https://images.viff.org/uploads/2024/08/Live_ARRahman_Promo-14.jpg?resize=960%2C600&gravity",
           "synopsis": "For one night only on October 5, two-time Oscar-winning composer and songwriter A.R. Rahman will join the Vancouver Symphony Orchestra and the Vancouver International Film Festival for An Evening with A.R. Rahman: Stories and Music from His Career. The international superstar will provide a keynote and performance with the VSO at the Orpheum, with music spanning his legendary career composing for some of Hollywood and Bollywood\u2019s biggest hits. This special concert presented by the VSO and VIFF is part of an exciting new collaboration between the two organizations that celebrates the connection between music and film. Reaching international acclaim in 2008 with his score for Slumdog Millionaire, A.R. Rahman\u2019s live performance will be a celebration of sound and emotion. His works are notable for their seamless cultural integration of Eastern classical music with electronic music sounds, world music genres, and traditional orchestral arrangements. A marquee event of VIFF and a highlight of the VSO season, An Evening with A.R. Rahman will share his life\u2019s journey with fans through a new and custom-made presentation that blends storytelling and song. The legendary artist will invite audiences behind the scenes of his greatest works, sharing insights into his process and stories from his remarkable career. He will also perform segments of his scores live with the VSO, with clips from the fan-favourite films projected on the Orpheum\u2019s big screen. Concert repertoire to be announced soon.",
@@ -23282,7 +23350,7 @@
         {
           "slug": "viff26-whispers-in-may",
           "date_range": null,
-          "wayback_ts": "20260922125540",
+          "wayback_ts": "20260918061945",
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
@@ -23330,7 +23398,7 @@
         {
           "slug": "viff26-heat",
           "date_range": null,
-          "wayback_ts": "20260927115930",
+          "wayback_ts": "20261004020843",
           "screenings": [
             {
               "start": "2026-10-02T15:30:00",
@@ -23374,7 +23442,7 @@
         {
           "slug": "viff26-gabin",
           "date_range": null,
-          "wayback_ts": "20260930190144",
+          "wayback_ts": "20260929230844",
           "screenings": [
             {
               "start": "2026-10-03T11:45:00",
@@ -23452,7 +23520,7 @@
         {
           "slug": "viff26-nitassinan",
           "date_range": null,
-          "wayback_ts": "20260925175836",
+          "wayback_ts": "20260929230844",
           "screenings": [
             {
               "start": "2026-10-08T17:30:00",
@@ -23543,12 +23611,13 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-nuisance-bear",
           "date_range": null,
-          "wayback_ts": "20260927024145",
+          "wayback_ts": "20260927061528",
           "screenings": [
             {
               "start": "2026-10-09T18:15:00",
@@ -24829,7 +24898,7 @@
           "country": "UK",
           "language": "In Russian and English with English subtitles",
           "synopsis": "Canadian Premiere How far would you go to defend the idea of an open press? The Price of Truth is the extraordinary story of a man who risks everything, to preserve freedom of speech in Russia. It is a tale of bravery, defiance, and a simple refusal to give in to Vladimir Putin \u2013 whatever the cost. In December 2021 Dmitry Muratov is awarded the Nobel Peace Prize. He is the editor-in-chief of Russia\u2019s only independent newspaper, Novaya Gazeta. Since he founded Novaya, six of his journalists have been murdered after their reports displeased the state, most famously, reporter Anna Politkovskaya, gunned down in the lift of her Moscow apartment. Another war dominates this film. In February 2022, Russia invades Ukraine. In early March, using the cover of a documentary film festival, Muratov secretly negotiates free passage for 40 journalists with the Latvian government. Then, all too aware of the risk he is running, he returns to Moscow to look after his paper and its remaining staff. In May, he announces that he is going to auction his Nobel medal and give the money to Ukrainian refugees. Days later, he is on a train home to see his mother. Suddenly, a masked attacker bursts into his compartment and pours red paint all over him. The paint is laced with acetone. Dima\u2019s eyesight is permanently damaged. Undaunted, he goes ahead with the auction. And on June 21, Muratov\u2019s medal sells for a record $103 million. To this day, he refuses to leave Moscow, whatever the pressure on him and his team. \u2018Putin stands for death. I stand for life.\u2019 Women journalists in South Africa who expose wrongdoing by those in power are often forced to endure deeply personal, frightening attacks on social media, as the four leading reporters interviewed for Section 16 disclose. Investigative reporters for publications that include The Daily Maverick and Die Beeld discuss the impact on them of targeted social media negativity, including direct threats to their safety. As one explains, when influential politicians with millions of followers, such as Julius Malema, malign them on social media and call for action, the danger they face is very real. But Ferial Haffajee, Marianne Thamm, Pauli van Wyk, Caryn Dolley, and others like them continue to write about corruption, crime in high places, and state collusion. What motivates them to keep going is relevant to us all. Bonus Content \u2013 Free for All Viewers With thanks to our Community Partner, SAFF Canada Video courtesy of the South African Film Festival Filmmaker Emilie Gambade (Co-director, Section 16) and investigative journalist Pauli van Wyk discuss the harassment of female journalists with former South African TV journalist Lindy Mtongana. They explain the motivation behind extreme cyber-bullying, and how these attacks affect them personally and professionally. They share their hopes that this documentary will raise awareness of the dangers facing investigative journalists globally. Watch Interview Tickets to this event include the Closing Night Reception, which includes appetizers and a drink ticket. A panel discussion/Q&A will follow the screening. Keynote Speaker: Katrina vanden Heuvel, Editorial Director and Publisher, The Nation Keynote Speakers: Emilie Gambade, Co-director, Section 16; Editor, The Daily Maverick and Malibongwe Tyilo, Co-director, Section 16; Associate Editor, Maverick Life, The Daily Maverick Panelists: Katrina vanden Heuvel, Editorial Director and Publisher, The Nation Patrick Forbes, Director, The Price of Truth Jeff Cohen, Journalist, Professor, Media Critic, Founder of Fairness and Accuracy in Reporting (FAIR) Christiaan Triebert, Journalist, Visual Investigations Team, The New York Times Martin Lee, Author, Activist, Co-founder of Fairness and Accuracy in Reporting (FAIR) Emilie Gambade, Co-director, Section 16; Editor, The Daily Maverick Moderator: Aaron Goodman, Professor of Journalism and Communication Studies, KPU",
-          "wayback_ts": "20240127022346",
+          "wayback_ts": "20240217113624",
           "runtime_min": 114,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -25166,7 +25235,7 @@
       "meta_resolved": true,
       "desc_rewalked": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261202"
+      "last_seen_live": "20261205"
     },
     {
       "slug": "killer-dolls",
@@ -26370,7 +26439,7 @@
           "poster": "https://images.viff.org/uploads/2025/05/SumoDoSumoDont_Live.jpg?resize=960%2C600&gravity",
           "title": "Chen Baker Play J-Pop",
           "date_range": "Oct 2 \u2013 12 2025",
-          "wayback_ts": "20250519000909",
+          "wayback_ts": "20250815050212",
           "synopsis": "Early bird tickets are available now! There are a limited number of early bird tickets available, so don\u2019t wait! After selling out multiple venues across Vancouver, Jeffery\u2019s Chen Baker band is back (and bigger than ever) to present a set of city pop and jazzy J-pop before the screening of the hilarious underdog comedy Sumo Do, Sumo Don\u2019t (1992). Featuring an ensemble seasoned gigging musicians and rising stars, the septet will be celebrating the music of Miki Matsubara, Taeko Ohnuki, Lamp, and more! Kitty Jia \u2014 vocals Brittany Or \u2014 keyboard Jack Lee \u2014 trumpet Neal Wang \u2014 saxophones Piyotr Kao \u2014 bass Dario Acosta \u2014 drums Jeffery Chen \u2014 guitar + Sumo Do, Sumo Don\u2019t (Masayuki Su\u00f4, Japan, 1992, 103 min) This hilarious sports underdog story from the director of Shall We Dance won 5 Japan Academy Awards including Best Film, and was the inspiration for the recent Disney+ spin off series. Deftly sidestepping the problem that few actors make convincing sumo wrestlers, Suo sets his scenario at the bottom of the ladder, at a college sumo club so low in the standings it only has one member, who has yet to graduate after eight years of trying. Shuhei (Masahiro Motoki) is talked into joining by his wily professor, but decides to stick around when he gets sight of the pretty manager, Natsuko (Misa Shimizu). Humiliated in his first tournament, Shuhei swears to turn things around\u2026",
           "runtime_min": 103,
           "screenings": [
@@ -26571,7 +26640,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "mena-2022-you-resemble-me",
@@ -26664,7 +26734,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "mena-2022-the-stranger",
@@ -26693,8 +26764,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         }
       ],
       "hero_image": null,
@@ -26719,7 +26789,7 @@
           "title": "Opening Ceremony",
           "poster": "https://images.viff.org/uploads/2023/12/Opening-ceremony-Banner-1920-x-1080-1.jpg?resize=960%2C600&gravity",
           "synopsis": "The first 30 tickets sold receive a special MENA tote bag filled with gifts courtesy of our Sponsors! The MENA Film Festival Opening Ceremony is the celebrated kickoff of MENA 5! This much-sought afternoon begins with a reception in the VIFF Centre lobby accompanied by selected regional dishes, tea and schmoozing until we convene inside the Vancity Theatre for the Opening with an introduction from the MENA team; live music by local MENA/SWANA performers; honorary guest speakers; and capped off by the world premier of the 2023 MENA Canada Grant-winning film! Join us on Saturday, January beginning at 3:00 pm to celebrate the community we\u2019ve built together in the last 5 years. Screening: MENA Canada Grant winner HAIR! with introductory words by Writer-Director Sara Jade Alfaro-Dehghani and Producer Rebeca Ortiz. Partners",
-          "wayback_ts": "20240127023126",
+          "wayback_ts": "20240127051813",
           "runtime_min": 90,
           "screenings_resolved": true,
           "screenings": [
@@ -26735,7 +26805,7 @@
         {
           "slug": "mena-rewind-bundle",
           "date_range": "Oct 2 \u2013 12 2025",
-          "wayback_ts": "20240205203835",
+          "wayback_ts": "20240127023113",
           "title": "Rewind Bundle",
           "poster": "https://images.viff.org/uploads/2023/12/RewindBundle_MyGirlfriend.jpg?resize=960%2C600&gravity",
           "director": "Various",
@@ -26858,7 +26928,7 @@
               "venue": "VIFF Centre - Studio Theatre"
             }
           ],
-          "wayback_ts": "20240205203843",
+          "wayback_ts": "20250321160246",
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true
@@ -26906,7 +26976,7 @@
           "country": "Various",
           "language": "Various with English subtitles",
           "screenings_resolved": true,
-          "wayback_ts": "20240127051749",
+          "wayback_ts": "20240127021850",
           "runtime_resolved": true,
           "director_resolved": true,
           "screenings": [
@@ -26923,7 +26993,7 @@
           "title": "Project Funding and Pitch Workshop",
           "poster": "https://images.viff.org/uploads/2024/01/Workshop.jpg?resize=960%2C600&gravity",
           "synopsis": "Following the successful How to Finance Your Film workshop, MENA is hosting representatives from the top regional and national funding organizations for an Industry Rendezvous. This expanded session is a chance to both hear about each funder\u2019s programs and requirements, as well as to share your work and ask specific questions to each body about their programs in an informal one-on-one format. You will have the opportunity to receive feedback about your ideas, learn more about opportunities available, and meet the faces behind the organizations! Food and refreshments provided. Limited seating available. Featuring Presented in Partnership with Catering by",
-          "wayback_ts": "20240127051735",
+          "wayback_ts": "20240205203847",
           "runtime_min": 150,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -26972,7 +27042,9 @@
               "start": "2024-01-30T18:15:00",
               "venue": "VIFF Centre - Studio Theatre"
             }
-          ]
+          ],
+          "fetch_failed": true,
+          "fetch_failed_definitive": true
         },
         {
           "slug": "mena-award-ceremony",
@@ -27240,7 +27312,7 @@
             }
           ],
           "screenings_resolved": true,
-          "wayback_ts": "20260221050714",
+          "wayback_ts": "20260312220917",
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true
@@ -28761,7 +28833,7 @@
           "year": 2022,
           "country": "Canada",
           "language": "English",
-          "wayback_ts": "20220907224149",
+          "wayback_ts": "20220909010534",
           "synopsis": "On the heels of a worldwide festival run that included Venice and Toronto, Graham Foy returns to VIFF with a feature debut that rolls in like a breath of fresh air in its understated, lyrical exploration of teenagers\u2019 inner lives and captures with exquisite softness the emotional reverberations of a generation in mourning. Reminiscent of early Linklater and Korine, the film opens with an evocative sequence of two boys on a casual suburban prowl. But the air of youthful abandon comes to an abrupt halt as a life is tragically claimed. As the initial shock wears off, another world opens, and we are gradually introduced to a web of delicate teenage bonds in a small suburban community. Employing a fragmented structure that unfolds like a series of narrative echoes, Foy\u2019s visually arresting and gentle touch reframes the fickle nature of this particularly vulnerable period in life to reveal an achingly tender side of adolescence. BNL for Cinema of the Future Award, Venice 2022 (Giornate degli Autori) Q&A Oct 1 & Oct 3 Presented by Media Partner",
           "runtime_min": 117,
           "screenings_resolved": true,
@@ -28875,7 +28947,7 @@
           "country": "Canada",
           "language": "In English, French, and Cree with English subtitles",
           "synopsis": "Set in the fringes of 1980s Montr\u00e9al, Rosie is an open-hearted love letter to misfits and an ode to found families. Orphaned and alone, Rosie (Keris Hope Hill), a precocious English-speaking Indigenous girl, is unceremoniously deposited at the doorstep of her Francophone Aunty Fred (M\u00e9lanie Bray) by child services. A foul-mouthed, underemployed outsider artist, Fred is facing eviction and not exactly in the market for added responsibility. However, she\u2019s powerless to resist Rosie\u2019s practically paranormal positivity as the girl sees the upside of sleeping in a scrapyard and warmly embraces Fred\u2019s street-working non-binary best friends (Constant Bernard and Alex Trahan). Much like Fred creates art from other\u2019s trash, this band of sequined outsiders finds beauty and magic amidst their trying circumstances. Drawing from her lived experience as a queer Cree/M\u00e9tis woman, Gail Maurice brings a singular sensibility to her first feature. Her film\u2019s buoyant charm and humour only make its passionate appeal for acceptance all the more persuasive. We\u2019d all do well to take a page from Rosie. Q&A Oct 2 & Oct 4 Presented by Media Partner Community Partner",
-          "wayback_ts": "20220907223809",
+          "wayback_ts": "20220909010531",
           "runtime_min": 90,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -28912,7 +28984,7 @@
               "venue": "International Village 8"
             }
           ],
-          "wayback_ts": "20220909010531",
+          "wayback_ts": "20220907224134",
           "runtime_min": 84,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -28929,7 +29001,7 @@
           "country": "Canada/Switzerland",
           "language": "In English and Italian with English subtitles",
           "synopsis": "Having already suffered the humiliation of losing her job, Ren (Carmen Madonia), an aspiring writer, must now endure a week of summer vacation with her overbearing parents (Ramona Milano and Joey Parro) and extroverted, overachieving younger sister (Paige Evans). A 20-something trans woman eager to prove her self-sufficiency, Ren is instead forced to share a bed with her sister and wile away her time with resort activities intended for children or seniors. In the summer haze, it becomes increasingly difficult to distinguish between rebellion and regression. With its intricate family dynamics, Luis de Filippis\u2019 debut feature is disarmingly intimate and exceedingly well-observed. She empathetically illustrates how familiarity can breed cluelessness, leaving kin to rely on assumptions about one another rather than genuine understanding. The film\u2019s deceptively rigorous structure sees each character transformed by week\u2019s end, with Ren arriving at the realization that adulthood needn\u2019t entail putting away all childish things. Changemaker Award, TIFF 2022; Sebastiane Award, San Sebastian 2022 Q&A Oct 4 & Oct 6 Presented by Media Partner",
-          "wayback_ts": "20220907224839",
+          "wayback_ts": "20220909010532",
           "runtime_min": 96,
           "screenings_resolved": true,
           "screenings": [
@@ -28956,7 +29028,7 @@
           "country": "Canada",
           "language": "In French and Haitian Creole with English subtitles",
           "synopsis": "With its 16mm cinematography lending it an uncanny air, Miryam Charles\u2019 haunting nonfiction work examines the mysterious circumstances surrounding her teenage cousin\u2019s death, while speculating on the life that this young woman might\u2019ve led had she survived. \u201cMy story is both tragic and hopeful,\u201d incants cousin Tessa (brought to life by Schelby Jean-Baptiste). Through the graces of Charles\u2019 direction, her tale is also equal measures puzzle and poetry. Transporting us between New England, Haiti, and Montreal, This House allows a speculative future incarnation of Tessa to commune with her bereaved mother (Florence Blain Mbaye) and retrace her family\u2019s immigration odyssey. \u201cI refuse reality and try to understand it through art,\u201d professes Charles in her director\u2019s statement for her first feature-length work. While abstraction and experimental techniques are undeniably key to this enigmatic piece, there\u2019s also a sense of anguish that serves as its emotional core. It\u2019s a lyrical yet potent reminder of violence\u2019s capacity to rupture reality and shake the foundations of family. Silvestre Award for Best Feature Film, IndieLisboa 2022 Q&A Oct 1 & Oct 5 Presented by Media Partner",
-          "wayback_ts": "20220907224212",
+          "wayback_ts": "20220928085030",
           "runtime_min": 75,
           "screenings": [
             {
@@ -29081,7 +29153,7 @@
         {
           "slug": "viff26-relax-open-your-eyes",
           "date_range": null,
-          "wayback_ts": "20260926093543",
+          "wayback_ts": "20261008122342",
           "screenings": [
             {
               "start": "2026-10-02T18:00:00",
@@ -29116,7 +29188,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-pocket-mirror",
@@ -29168,7 +29241,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-first-comes-love",
@@ -29282,7 +29356,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-strong-son",
@@ -29302,8 +29377,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-the-bryce-lee-story",
@@ -31653,7 +31727,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-flies",
@@ -31677,7 +31752,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-shame-and-money",
@@ -31702,7 +31778,7 @@
         {
           "slug": "viff26-frank-louis",
           "date_range": null,
-          "wayback_ts": "20260922175257",
+          "wayback_ts": "20260903030242",
           "screenings": [
             {
               "start": "2026-10-01T21:00:00",
@@ -31753,12 +31829,13 @@
               "venue": "Fifth Avenue Cinema 19 Only"
             }
           ],
-          "correction_swept": true
+          "correction_swept": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-linka-linka",
           "date_range": null,
-          "wayback_ts": "20260930190107",
+          "wayback_ts": "20261004020851",
           "screenings": [
             {
               "start": "2026-10-02T10:45:00",
@@ -31820,7 +31897,7 @@
         {
           "slug": "viff26-heysel-85",
           "date_range": null,
-          "wayback_ts": "20261004020701",
+          "wayback_ts": "20260930190107",
           "screenings": [
             {
               "start": "2026-10-02T15:30:00",
@@ -31992,7 +32069,7 @@
         {
           "slug": "viff26-we-are-all-strangers",
           "date_range": null,
-          "wayback_ts": "20261003105216",
+          "wayback_ts": "20261004020656",
           "screenings": [
             {
               "start": "2026-10-03T14:30:00",
@@ -32068,7 +32145,7 @@
         {
           "slug": "viff26-nina-roza",
           "date_range": null,
-          "wayback_ts": "20261011155832",
+          "wayback_ts": "20260909024230",
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
@@ -32239,8 +32316,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-afterpiece",
@@ -32292,7 +32368,9 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true,
+          "fetch_failed_definitive": true
         },
         {
           "slug": "viff26-fireflies-in-the-dark",
@@ -32334,7 +32412,7 @@
         {
           "slug": "viff26-fruit-gathering",
           "date_range": null,
-          "wayback_ts": "20260827084527",
+          "wayback_ts": "20261001202155",
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
@@ -32410,9 +32488,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-9-temples-to-heaven",
@@ -34865,7 +34941,7 @@
       ],
       "description": "On the third Sunday of each month, our Pantheon series spotlights the all-timers\u2026 Cinema that has withstood the test of time. The inspiration for this series is the poll compiled by Sight & Sound magazine every ten years since 1952, based on the top ten lists from thousands of film critics, academics and filmmakers across the world. The films in our series placed in the top 100 of that poll.\n\nEach film is presented with a 15-minute introduction by a film scholar, placing the film in its historical context and offering insights and observations for our audience to look out for.\n\nEach film gets a follow up repeat screening on Tuesday evening without the talk.\n\nIndividual Tickets $23",
       "meta_resolved": true,
-      "last_seen_live": "20261202",
+      "last_seen_live": "20261205",
       "hero_image": null,
       "date_range": null,
       "showtimes_resolved": true,
@@ -35227,7 +35303,7 @@
         {
           "slug": "matt-grinke-jazz-quintet-live",
           "date_range": "Oct 1 \u2013 11 2026",
-          "wayback_ts": "20250307040012",
+          "wayback_ts": "20250815050200",
           "title": "Matt Grinke's Happiest Jazz Quintet on Earth Plays Pixar + Monsters Inc",
           "poster": "https://images.viff.org/uploads/2025/02/Pixar-Live.jpg?resize=960%2C600&gravity",
           "director": "Pete Docter",
@@ -35489,7 +35565,7 @@
         {
           "slug": "the-king-of-wuxia",
           "date_range": null,
-          "wayback_ts": "20220912002322",
+          "wayback_ts": "20221209095048",
           "title": "The King of Wuxia",
           "poster": "https://images.viff.org/uploads/2022/08/KingOfWuxia.jpg?resize=960%2C600&gravity",
           "synopsis": "International Premiere Lin Jing-Jie\u2019s doc is a detailed, deeply poignant tribute to one of history\u2019s great filmmakers. King Hu (1932-1997) was a consummate film artist\u2014a sure hand not only at directing, but also drawing, calligraphy, acting, and other arts. Lin assembles actors, choreographers, critics, scholars, producers, fellow directors, and others who knew and loved Hu; their tributes and analyses form a mosaic-like depiction. Part I is centred on Hu as an artist, with wide-ranging discussion of masterpieces like Dragon Inn (1967) and A Touch of Zen (1971). Cast and crew members reveal the master\u2019s grasp of film production in its many facets, while directors such as John Woo, Tsui Hark, and Ann Hui discuss the fully realized films. Part II is more biographical, taking us through a life which took Hu from China to Hong Kong, and Taiwan to California, where his unrealized final film was to be set. Lin\u2019s film is a beautiful tribute to a wonderful man, and a must-see for lovers of East Asian cinema. Presented by Media Partner Community Partner",
@@ -35784,7 +35860,9 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true,
+          "fetch_failed_definitive": true
         },
         {
           "slug": "viff26-james-mcneill-whistler",
@@ -37722,7 +37800,7 @@
       ],
       "first_seen_wayback": "20230626015618",
       "last_seen_wayback": "20241003223342",
-      "last_seen_live": "20261202",
+      "last_seen_live": "20261205",
       "description": "Relaxed Screenings are open to anyone who could benefit from a more casual, supportive and laid-back experience.\n\nThis includes parents with small children, people with sensory and/or processing disabilities, people who identify as Neurodivergent, people with disabilities, and more. Reduced sound levels and less patrons make this a good introductory experience for first-time cinemagoers.\n\nWe don\u2019t want the cost of tickets to hinder your ability to attend. Pay what you can, from $0 to $20. We look forward to welcoming you to the VIFF Centre.\n\nPresented by",
       "meta_resolved": true,
       "hero_image": "https://images.viff.org/uploads/2024/10/Wallace-Gromit.jpg?resize=960%2C600&gravity",
@@ -37919,7 +37997,7 @@
       ],
       "description": "The Consulate General of Romania in Vancouver proudly present the second edition of the Romanian Film Festival in Vancouver, taking place December 1-3, 2026, with special Romanian National Day screenings on December 1.\n\nThis year, along with notable new Romanian films, the festival will also include two outstanding movies by Romanian-Canadian filmmakers: Mihnea (Dec 2) and Virgins by Choice (Dec 3). The opening film on Dec 1 is a biopic of one of Romania\u2019s most acclaimed musicians, directed by his son, and featuring an international cast including John Malkovich and Miranda Richardson, The Yellow Tie .\n\nAll films in this series are free to the general public. Reserve your seat through viff.org for guaranteed entry.",
       "meta_resolved": true,
-      "last_seen_live": "20261202",
+      "last_seen_live": "20261205",
       "showtimes_resolved": true
     },
     {
@@ -39384,7 +39462,7 @@
         {
           "slug": "viff26-queen-at-sea",
           "date_range": null,
-          "wayback_ts": "20261009100029",
+          "wayback_ts": "20261008200511",
           "screenings": [
             {
               "start": "2026-10-08T17:45:00",
@@ -39439,7 +39517,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-yugo-goes-to-america",
@@ -39459,7 +39538,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-the-dreamed-adventure",
@@ -39484,7 +39564,7 @@
         {
           "slug": "viff26-tangles",
           "date_range": null,
-          "wayback_ts": "20260928063600",
+          "wayback_ts": "20260930205647",
           "screenings": [
             {
               "start": "2026-10-09T17:45:00",
@@ -39519,8 +39599,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-the-guest",
@@ -41087,7 +41166,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-whatcha-want",
@@ -41253,8 +41333,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-all-of-a-sudden",
@@ -41320,8 +41399,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-rose",
@@ -41345,7 +41423,9 @@
               "venue": "The Rio Theatre"
             }
           ],
-          "correction_swept": true
+          "correction_swept": true,
+          "fetch_failed": true,
+          "fetch_failed_definitive": true
         },
         {
           "slug": "viff26-possible-love",
@@ -45373,7 +45453,7 @@
       ],
       "description": "Movie theatres usually discourage talking but our latest series is designed to encourage it \u2014 before and after (not during) the show. Created for cinema-loving Seniors, Talking Pictures offers audience-friendly festival films, refreshments, and an open invitation to chat about our shared experience of the movie.\n\nJoin us once a month at 11:00 am, at the most comfortable theatre in the city, the VIFF Centre.\n\nTickets are just $12. Bring a buddy and get two for $20!",
       "meta_resolved": true,
-      "last_seen_live": "20261202",
+      "last_seen_live": "20261205",
       "hero_image": null,
       "date_range": null,
       "showtimes_resolved": true,
@@ -47452,7 +47532,7 @@
           "country": "Germany",
           "language": "In Italian with English subtitles",
           "synopsis": "North American Premiere Fausto and Ivan finally meet before getting settled at Fausto\u2019s vacant family house, where they will have the necessary privacy to execute their plan. Everything has been thoroughly discussed, arranged, and agreed upon, and the day is looming. But they keep finding excuses to push the event back. In the process, they inadvertently get to know more about each other, boundaries start to blur, and suddenly, moving forward with the plan is no longer as straightforward as it once seemed. Brilliantly scripted and meticulously structured, Other Cannibals leans cheekily into cultural stereotyping and fetishization to craft an existentialist subversion that draws from the Italian culture of food and family. The black and white film adopts a languid, measured approach, taking time to reveal its hand, each bizarre development and interaction increasingly more insightful. Newcomer Francesco Sossai delivers a deliciously dark comedic curve ball grounded in wonderfully calibrated lead performances, ultimately finding deep humanity amidst the cannibalistic fantasies. Q&A Oct 3 & Oct 5 Presented by Supported by",
-          "wayback_ts": "20230417113003",
+          "wayback_ts": "20221005015137",
           "runtime_min": 95,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -51341,7 +51421,7 @@
           "country": "Canada",
           "language": "English",
           "synopsis": "Canadian Premiere Leaving home for university, Abbie (Willow Shields) thrives as she experiences independence and self-actualization. However, she\u2019s tormented by the knowledge that her brother Kayden (Jonathan Simao), who has autism and is non-verbal, is reeling in her absence and pushing her parents (Lochlyn Munro and Elizabeth Mitchell) to their limits. While home for the holidays, Abbie faces the impossible decision between returning to Karly (Ava Capri), the woman she\u2019s fallen for, or providing Kayden the support he seemingly desperately needs. Drawing from her own experiences growing up with a sibling with ASD, Connie Cocchia creates a clear-eyed depiction of autism\u2019s impacts on an individual and their family. Rather than crafting a scrappy underdog story about an overachieving member of the autism community with savant qualities, When Time Got Louder offers a deeply moving story about good people simply trying to do their best\u2014and just how hard that can be. Q&A Oct 8 & Oct 9 Presented by Media Partner",
-          "wayback_ts": "20220928202513",
+          "wayback_ts": "20220928085859",
           "screenings": [
             {
               "start": "2022-10-08T14:30:00",
@@ -51466,7 +51546,7 @@
         {
           "slug": "i-like-movies",
           "date_range": null,
-          "wayback_ts": "20220920200528",
+          "wayback_ts": "20220920185457",
           "title": "I Like Movies",
           "poster": "https://images.viff.org/uploads/2022/09/ILikeMovies.jpg?resize=960%2C600&gravity",
           "synopsis": "Lawrence (Isaiah Lehtinen), a teenage cinephile, is convinced that he\u2019s destined for bigger things than Burlington, Ontario can offer. Obsessed with Paul Thomas Anderson and Todd Solondz, he\u2019s intent on attending film school at NYU before unleashing his directorial vision on an unsuspecting world. This despite the fact his artistic output is, well, underwhelming. Faced with the prospect of daunting tuition fees, he lands a job at a local video store where he promptly sets about condescending to customers, fixating on what his free rentals will be, and confounding his manager, Alana (Romina D\u2019Ugo), and mother, Terri (Krista Bridges). Well-appointed with both film references and endearing Canadiana, Chandler Levack\u2019s humane comedy traces this pretentious curmudgeon\u2019s path from practically sociopathic self-involvement to his first fraught encounters with self-awareness. Demonstrating tremendous understanding and affection for obsessives, Levack thoughtfully details the circumstances behind Lawrence\u2019s fanaticism and anxiety. Through her impeccable scripting, we witness this film bro come of age thanks to the women in his life. Presented by Media Partner",
@@ -53039,7 +53119,7 @@
         {
           "slug": "viff23-i-am-sirat",
           "date_range": null,
-          "wayback_ts": "20230930085941",
+          "wayback_ts": "20230928223136",
           "title": "I Am Sirat",
           "poster": "https://images.viff.org/uploads/2023/08/IamSirat.jpg?resize=960%2C600&gravity",
           "synopsis": "I Am Sirat is a personal, vulnerable autobiographic documentary by Sirat Taneja about her experience as a transwoman in India, where she lives a dual life. Collaborating with acclaimed filmmaker Deepa Mehta, Sirat shot the film with her smartphone (taking advantage of her own experience building a platform on Instagram), capturing the real portrait of herself literally and metaphorically. While supported by a queer network of friends in Delhi and on Instagram, Sirat reverts to the closet at home. Living with and caring for her widowed mother, Sirat is forced to maintain the familial and cultural duties and responsibilities a son would traditionally provide, since her mother doesn\u2019t understand or accept Sirat\u2019s true self. As Sirat seeks to reshape her life and be true to herself while fulfilling her mother\u2019s obligations, the film explores the larger social implications of queer identity and acceptance in India. An empowering portrait of a transwoman wrestling with cultural limitations while sharing her story with the world. September 29: Q&A with co-director Deepa Mehta",
@@ -54397,7 +54477,7 @@
         {
           "slug": "viff23-short-fuse",
           "date_range": null,
-          "wayback_ts": "20230908042626",
+          "wayback_ts": "20231211190916",
           "title": "Short Fuse",
           "poster": "https://images.viff.org/uploads/2023/08/ReturnToHairyHill_still-9_XFuseheader.jpg?resize=960%2C600&gravity",
           "synopsis": "We are excited for VIFF audiences to experience this special program of innovative and eye-opening animated and experimental shorts from across Canada. These works were each selected for the ways they inspire new approaches to the moving image on screen, for their visually evocative storytelling, and in many cases for how they re-imagine compelling perspectives, histories, memories and formative life experiences. Together they offer a mesmerizing collection for the next generation of filmmakers. October 7: Q&A with the film teams This short film program includes the following films: Two One Two Shira Avni, QC (5 min) Created by award winning filmmaker Shira Avni this deeply intimate, handcrafted experimental animated documentary explores neurodiversity, the loving bond between mother and child, and the process of (un)becoming a two-headed monster. Sub Terra Jeffrey Zablotny, ON (9 min) A routine tree inspection unexpectedly gives way to a journey into the deep. Set in a hidden subterranean world, a mysterious perspective is created with constantly shifting, blending animation, photogrammetry, motion capture, and live-action material. Swallow Flying to the South Mochi Lin, BC (18 min) During the Cultural Revolution in 1976, 5-year-old Swallow is abandoned at a public boarding preschool in central Beijing. When the persimmons are ripe, Swallow masters how to cry, but doesn\u2019t forget how to fly. Inspired by the filmmaker\u2019s mother\u2019s story. You Feel Soft Cameron Kletke, BC (3 min) An exploration of love and touch by Cameron Kletke, employing different forms of graphite that bring the screen to textural life. Return to Hairy Hill Daniel Gies, QC (18 min) Over ten years in the making, Return to Hairy Hill is an atmospheric, fictional tale of family folklore, inspired by a collection of memories about a story passed down through filmmaker Daniel Gies\u2019 family. Where Rabbits Come From Colin Ludvic Racicot, QC (15 min) In a dystopian world, a widowed father rabbit challenges absolute authority by trying to infuse an ounce of wonder into his daughter\u2019s life after the mysterious disappearance of her mother. A story of resilience, love and hope in the face of darkness. Two Apples Bahram Javahery, BC/Yukon (10 min) When a young woman leaves her homeland in search of a different future, she brings with her a single memento from her past: a ripe apple studded with fragrant cloves. A true labour of love, a tender film delivered in a richly innovative animation style. In the Wake of the Cedar Tree Towustasin, BC (24 min) Eclectically stylized, Haida poet & videographer Towustasin creates an experimental documentary short that incorporates animation, spoken word, intimate interviews and poetic narratives to explore trauma, hope, healing and connection to land.",
@@ -55068,7 +55148,7 @@
       "meta_resolved": true,
       "desc_rewalked": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261202"
+      "last_seen_live": "20261205"
     },
     {
       "slug": "viff-2024",
@@ -58409,7 +58489,7 @@
       "backfill_walked": "20261116",
       "showtimes_resolved": true,
       "description": "Enjoy great movies at the luxurious VIFF Centre, one of the best cinemas in Vancouver and home to the Vancouver International Film Festival.",
-      "last_seen_live": "20261202",
+      "last_seen_live": "20261205",
       "hero_image": null,
       "date_range": null,
       "meta_resolved": true,
@@ -58595,7 +58675,7 @@
         {
           "slug": "hopper-an-american-love-story-viff-connect",
           "date_range": null,
-          "wayback_ts": "20220928085301",
+          "wayback_ts": "20220928123147",
           "title": "Hopper - An American Love Story (VIFF Connect)",
           "poster": "https://images.viff.org/uploads/2022/08/Hopper.jpg?resize=150%2C150",
           "synopsis": "World Premiere Short of hanging the painting on your living room wall, Phil Grabsky\u2019s popular Exhibition on Screen series may be the best way to spend quality time with a favourite artist. At least, that\u2019s what it feels like as we\u2019re immersed in the infinitely evocative oils of Edward Hopper, a poet with a paintbrush. Although Hopper\u2019s work seems straightforward\u2014he\u2019s an American realist after all\u2014it\u2019s also rich in paradox. If he seems to distill a certain sense of the American Century, particularly the urban environment, he also ignores great swathes of it; his cities are lonely places, scarcely populated. He\u2019s a suggestive storyteller (we might think of Raymond Carver or Hemingway) but also a cryptic one, inviting us to fill in the blanks (no wonder he\u2019s always been such a popular artist with filmmakers). As for his own life, he was impatient with attempts to psychoanalyze his work, but as Grabsky discovers, this consummate craftsman owed a great deal to the artist Josephine Nivison, who would become his wife and who sacrificed her own career to manage his. The film draws on leading experts and curators, Hopper\u2019s diaries and letters, but of course, the best reason to watch it is to bathe in close-ups of superb art. This film is also available in-cinema Presented by Media Partner",
@@ -58754,7 +58834,7 @@
           "country": "Canada",
           "language": "English and Tagalog with English subtitles",
           "synopsis": "Roaming wild in Toronto\u2019s streets, three queer adolescents hone their survival skills and scheme to run amok in a gay club. Julien (Matteus Lunot), a brash runaway, serves as pack leader, with timid Otis (Harlow Joy) and buoyant Tony (Zion Matheson) following in his wake. When some impetuous petty crime admits them into the promised land (and ushers in exhilarating depictions of beat-driven youthful abandon), it also imperils Dawn (Miyoko Anderson), Julien\u2019s de facto guardian. Once Dawn fails to return home, the guilt-ridden kids form a search party that ultimately uncovers darker realities. Joseph Amenta\u2019s first feature is an open-hearted love letter to childhood friendships and a powerful testament to the queer community\u2019s perseverance and adaptability. Through rhythmic cutting and sublime compositions, they capture moments of revelry and repose, and coax increasingly complex performances from their young cast. Serving up a cocktail of irreverence and melancholy, Amenta lends intoxicating atmosphere and intimate understanding to these precious kids\u2019 quest for belonging. This film is also available in-cinema Presented by Media Partner Community Partner",
-          "wayback_ts": "20220928060048",
+          "wayback_ts": "20220928082107",
           "runtime_min": 84,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -59674,7 +59754,7 @@
           "title": "Way of Water, Titanic and more",
           "poster": "https://images.viff.org/uploads/2022/09/Talk-Avatar.jpg?resize=960%2C600&gravity",
           "synopsis": "Best known for her work in James Cameron\u2019s record-breaking blockbuster Titanic, which won her the Academy Award for Best Costume Design, Deborah Lynn Scott has over 50 credits for her work. Recently, she reunited with Cameron to work on Avatar: The Way of Water, and her distinguished film career also includes the iconic films Back to the Future, Minority Report, E.T. the Extra-Terrestrial, and Transformers, to name just a few. Join us for a fascinating conversation about Scott\u2019s process: designing costumes for action movies versus period pieces, the importance of research, and creative collaboration required to pull off a director\u2019s vision. Presented by Supported by Community Broadcast Partner",
-          "wayback_ts": "20230718212329",
+          "wayback_ts": "20220915230120",
           "runtime_min": 60,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -59693,7 +59773,7 @@
           "title": "In Conversation with Katie Byron, Production Designer, Don't Worry Darling",
           "poster": "https://images.viff.org/uploads/2022/09/Katie-Byron-Talk.png?resize=960%2C600&gravity",
           "synopsis": "Production designer Katie Byron worked with some of the most up-and-coming directors of the past years and created looks for films like Booksmart, Like Crazy, Zola, Color Out of Space, and C\u2019mon C\u2019mon. Recently, she reunited with director Olivia Wilde on one of the most anticipated films of 2022, Don\u2019t Worry Darling, where she created a glamorous look for a 1950s experimental, utopian suburban community. Come hear about Byron\u2019s collaborations, working with directors, and designing the perfect look, feel, and shape of a utopian realm. Supported by Community Broadcast Partner",
-          "wayback_ts": "20220921210707",
+          "wayback_ts": "20230604101931",
           "runtime_min": 60,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -59712,7 +59792,7 @@
           "title": "An Evening with Michael Abels",
           "poster": "https://images.viff.org/uploads/2022/09/MichaelAbels.jpg?resize=960%2C600&gravity",
           "synopsis": "Two-time Emmy-nominated composer Michael Abels is known for his genre-defying scores for the Jordan Peele films Get Out, Nope, and Us, for which Abels won a World Soundtrack Award, the Jerry Goldsmith Award, a Critics Choice nomination, and multiple critics awards. Join us for an intimate evening of insight, creativity, and performances of Abels\u2019 music, featuring the Vancouver Symphony Orchestra, John Littlejohn and Tiffany Townsend. Presented by Supported by",
-          "wayback_ts": "20220928083607",
+          "wayback_ts": "20220912210017",
           "runtime_min": 90,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -59731,7 +59811,7 @@
           "title": "Marcel the Shell With Shoes On",
           "poster": "https://images.viff.org/uploads/2022/09/Talk-MarcelTheShell.jpg?resize=960%2C600&gravity",
           "synopsis": "In 2010, Dean Fleischer Camp, an award-winning filmmaker and New York Times bestselling author, along with Jenny Slate, created a short film about Marcel, an endearingly cheerful talking shell with one eye and little shoes. The little character became a viral hit, leading to a feature adaptation produced by A24. We\u2019re excited to hear Fleischer Camp share his singular process about creating a feature film that combines elements of narrative, documentary feature, improvisation, and two forms of animation. Join us for stories about his one-of-a-kind characters, voice actors Jenny Slate as Marcel, and Isabella Rossellini as grandma Connie, and what adventures Marcel is up to next. Supported by Community Broadcast Partner",
-          "wayback_ts": "20221003121807",
+          "wayback_ts": "20230718202410",
           "runtime_min": 60,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -59781,7 +59861,7 @@
         {
           "slug": "talks-canadaland-backbench-live",
           "date_range": null,
-          "wayback_ts": "20230909083301",
+          "wayback_ts": "20230908005839",
           "title": "The Backbench Live!",
           "poster": "https://images.viff.org/uploads/2023/09/Talks-The-Backbench-Feature-No-Text.jpg?resize=960%2C600&gravity",
           "synopsis": "When you think about film, art, and creativity, government policy probably isn\u2019t the first thing that comes to mind. Make no mistake about it, our policy makers and politicians can crucially impact the art we make, who gets to make it, and the culture we consume. Good policy can create a thriving, diverse culture \u2014 and bad policy can destroy it. Join Backbench host Mattea Roach and special guests for an unforgettable LIVE podcast taping! Be part of our urgent, thoughtful, and entertaining conversation exploring the contentious Bill C-11 with its potential to disrupt the status quo, the challenges of filmmaking in Canada, and the David-and-Goliath-like struggle of independent art venues against the dominance of the industry giant. Media Partner",
@@ -59803,7 +59883,7 @@
           "title": "From Dune to Mad Max Fury Road",
           "poster": "https://images.viff.org/uploads/2023/08/Talks-Mark-Mangini-Featured.jpg?resize=960%2C600&gravity",
           "synopsis": "Mark Mangini has made it his life\u2019s work to create the unimagined worlds and fabricated sonic realities of the most epic films you can imagine. Known for films including Blade Runner 2049, Star Trek I, IV and V, The Fifth Element, and Gremlins, Mark is a six-time Oscar nominated sound designer, winning twice for Dune and Mad Max Fury Road. Join us to go behind-the-scenes as Mark shares the secrets behind creating the most memorable sound art of these monumental films. Supported by Media Partner",
-          "wayback_ts": "20230907163700",
+          "wayback_ts": "20230909083251",
           "runtime_min": 90,
           "screenings_resolved": true,
           "screenings": [
@@ -59823,7 +59903,7 @@
           "title": "Welcome to Barbie Land",
           "poster": "https://images.viff.org/uploads/2023/08/Talks-Barbie-Featured-5.jpg?resize=960%2C600&gravity",
           "synopsis": "Sarah Greenwood, production designer & Katie Spence, set decorator have been close collaborators for 25 years. Together they imagined the worlds of critically acclaimed films like Anna Karenina, Atonement and Pride & Prejudice. The duo were recently tapped by Greta Gerwig to bring Barbie Land to life in the record-beating, hottest film of the year, Barbie. The results of their work are truly dazzling. Join us for a dynamic conversation as the creative duo discuss the collaboration required to pull off a director\u2019s vision and the difference between set design for modern utopias and period pieces, offering us a glimpse of the behind-the-scenes magic. This talk will be moderated by director and journalist, Chandler Levack (I Like Movies, 2022). Presented by Media Partner",
-          "wayback_ts": "20230923041650",
+          "wayback_ts": "20230907163625",
           "runtime_min": 90,
           "screenings_resolved": true,
           "screenings": [
@@ -59936,13 +60016,12 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         }
       ],
       "first_seen_wayback": "20220928083612",
       "last_seen_wayback": "20230930222331",
-      "last_seen_live": "20261202",
+      "last_seen_live": "20261205",
       "description": "From creators and showrunners to directors, writers, producers, and craftspeople, VIFF Talks draw from a finely curated group of key creatives. Whether they\u2019re responsible for critically acclaimed films or groundbreaking TV series, they provide a treasure trove of information and inspiration for fellow creators, filmmakers, industry professionals, and, of course, fans of their work.",
       "meta_resolved": true,
       "hero_image": "https://images.viff.org/uploads/2023/01/DeborahScottVIFF2022.png?resize=960%2C600&gravity",
@@ -60276,7 +60355,7 @@
           "country": "India",
           "language": "In Tamil, English and Telugu with English subtitles",
           "synopsis": "A deeply personal and widely resonant coming-of-age comedy, Bad Girl follows Ramya from her teens thorugh her thirties as she seeks answers to the questions that hang over her: \u201cWhat is wrong with me?\u201d, \u201cHow can I make him love me?\u201d, \u201cWho am I if I don\u2019t love him anymore?\u201d, \u201cWhat is home?\u201d Exploring the unpredictable chaos of Ramya\u2019s inner world while chronicling her romantic misadventures, the film shows tremendous empathy for its young protagonist as she grapples with conservative parenting and societal expectations. The debut feature film from director Varsha Bharath, Bad Girl is a joyful, unflinching look at a contemporary Indian woman determined to live life on her own terms. Divided between rebelliousness and a deep human need for belonging, Ramya\u2019s inner tension defines the emotional core of the film, and Anjali Sivaraman delivers a magnetic performance, embodying Ramya with warmth, wit, and vulnerability. It\u2019s a film that celebrates the chaos, complexity, and courage of growing up\u2014and growing into oneself. Presented by Media Partner Community Partner",
-          "wayback_ts": "20250829082019",
+          "wayback_ts": "20251002004102",
           "runtime_min": 111,
           "screenings_resolved": true,
           "screenings": [
@@ -60304,7 +60383,7 @@
           "year": 2024,
           "country": "India",
           "language": "In Hindi, Marathi and Odia with English subtitles",
-          "wayback_ts": "20250919080402",
+          "wayback_ts": "20250828141432",
           "screenings": [
             {
               "start": "2025-10-08T20:45:00",
@@ -60342,7 +60421,7 @@
           ],
           "runtime_min": 81,
           "screenings_resolved": true,
-          "wayback_ts": "20250919223136",
+          "wayback_ts": "20250901204627",
           "runtime_resolved": true,
           "director": "Sreekanth Pangapattu",
           "director_resolved": true,
@@ -61102,7 +61181,7 @@
       "meta_resolved": true,
       "desc_rewalked": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261202"
+      "last_seen_live": "20261205"
     },
     {
       "slug": "viff25-panorama",
@@ -61952,7 +62031,7 @@
           "country": "USA",
           "language": "English",
           "synopsis": "In 2022, interdisciplinary artist Rashaad Newsome created his most groundbreaking and visionary exhibition yet with Assembly, a multimedia extravaganza of sculpture, dance, collage, spoken word, artificial intelligence, and participatory workshops exploring Black and Queer cultures. Co-directed by Newsome and Johnny Symons, this vibrant documentary explores the inner workings of Newsome\u2019s imagination as he took Assembly from a simple idea to a profound collaboration with dozens of other artists, creating an immersive space of empowerment. Drawing on his lived experience as a queer Black man, Newsome\u2019s work transcends assumptions of race, sexuality, technology, and abstract art as he guides audiences to think about the future: But one innovative avenue of exploration is building Being: The Digital Griot, a non-binary AI trained on bell hooks and revolutionary thinkers. Through its transformation of New York\u2019s Park Avenue Armory, Assembly showcases a one-of-a-kind event built around decolonization, storytelling, and resistance. Presented by Media Partner Community Partner",
-          "wayback_ts": "20250828040948",
+          "wayback_ts": "20251010201836",
           "runtime_min": 99,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -62037,7 +62116,7 @@
           "country": "Netherlands",
           "language": "In English and Arabic with English subtitles",
           "synopsis": "North American Premiere The act of artistic creation can feel inadequate when trying to convey the tragedy of war, but for clarinettist and composer Kinan Azmeh, music is a way to bear that grief and break down the boundaries of emotional and cultural expression. A witness to lives lost and displaced in his home country of Syria, Azmeh questions what role he can play as an artist and musician in a face of global conflicts and violence. Frank Scheffer\u2019s introspective documentary follows Azmeh on his travels to New York, Amsterdam, and Palestine, where the artist\u2019s soulful music and collaborative performances enrapture audiences through outpourings of emotional urgency. Half Moon: Kinan Azmeh is a profound and celebratory meditation on art\u2019s ability to inspire different cultures and reshape solidarity, community, and hope in the world, even in dark times. Presented by Media Partner Community Partner",
-          "wayback_ts": "20251003211619",
+          "wayback_ts": "20251013115712",
           "runtime_min": 92,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -62091,7 +62170,7 @@
           "country": "USA",
           "language": "English",
           "synopsis": "A Canadian icon who defined a generation of comedy, John Candy\u2019s presence still looms large in the hearts of fans decades after his tragically early death. Following in his footsteps, director Colin Hanks balances laughs with genuine emotional depth and warmth while revisiting Candy\u2019s life and career. Letting Candy\u2019s star presence speak for itself, this documentary highlights his roles on SCTV and in movies like Uncle Buck and Planes, Trains, and Automobiles, with clips awash in nostalgia and brimming with comedic genius. But even as the world fell in love with John Candy, he struggled to accept himself, suffering from debilitating anxiety attacks and insecurities. Alongside intimate recollections and reflections from his friends and family, an endless roster of actors and comedians share their stories about Candy, from Bill Murray to Catherine O\u2019Hara to Macaulay Culkin, shaping a portrait of the actor as not only a family man, but a man who treated the world like his family. A hilarious, heartwarming celebration of Candy\u2019s generous spirit and singular talent. Presented by Media Partner Community Partner",
-          "wayback_ts": "20251009161012",
+          "wayback_ts": "20250908181703",
           "screenings": [
             {
               "start": "2025-10-04T12:00:00",
@@ -62145,7 +62224,7 @@
           "country": "Canada",
           "language": "English",
           "synopsis": "World Premiere Since his death in 2007, the renown of Canadian painter E.J. Hughes has only continued to grow. For decades, his extraordinary works highlighting the landscapes of British Columbia have captivated the public, but his personal life is less well known. A solitary man dedicated to his art, Hughes led a fascinating life, struggling to make ends meet until a discovery of his work led to its acclaim. Having attempted to work as a fisherman during the Depression, he became a war artist during the Second World War and never gave up his passion for painting, even when devotedly caring for his ailing wife. Drawing from recorded tape interviews and painstaking work from biographer Robert Amos, director Jenn Strom focuses her documentary on Hughes\u2019s personal story while integrating critical receptions to his artwork. Through absorbing explorations into Canadian history and a look at Hughes\u2019s legacy not only as an artist but as a person, a beautiful portrait emerges of a gentle soul who helped to reshape the artistic landscape of British Columbia. The October 11 screening is a Relaxed Screening. Relaxed Screenings are open to anyone who could benefit from a more casual, supportive and laid-back experience. Learn More Oct 5, 7 & 8: Q&A Presented by Supported by Media Partner Community Partner",
-          "wayback_ts": "20250928054119",
+          "wayback_ts": "20251009161208",
           "screenings": [
             {
               "start": "2025-10-05T18:00:00",
@@ -62174,7 +62253,7 @@
           "language": "In Chinese, English, French, German and Japanese with English subtitles",
           "runtime_min": 145,
           "screenings_resolved": true,
-          "wayback_ts": "20250904054631",
+          "wayback_ts": "20250902061725",
           "runtime_resolved": true,
           "director": "Hiromoto Oka \u5ca1\u535a\u5927",
           "director_resolved": true,
@@ -62199,7 +62278,7 @@
           "country": "USA",
           "language": "English",
           "synopsis": "Canadian Premiere Whether he was just a man or, as he claims, an angel sent from Saturn to spread peace and love through his music, Sun Ra was one of the unique visionaries of the 20th century \u2014 a creator who turned his life into a work of art. Endlessly reinventing himself, Sun Ra\u2019s innovations as a musician and artist extended beyond his groundbreaking works with electronic instruments and free improvisation to radical ideas about culture and performance. Beginning with his childhood as Herman Poole Blount born 1914 in Alabama, director Christine Turner follows the artist\u2019s trajectory as he transforms from a talented musician into Sun Ra: a pioneer embracing new forms of jazz and Afrofuturism while building a home in the avant-garde. Seamlessly blending archival footage, in-depth interviews with scholars and musicians, live performances, and kaleidoscopic imagery, this documentary explores the legacy of one of the most iconoclastic artists of the modern age. Presented by Media Partner Community Partner",
-          "wayback_ts": "20250918060722",
+          "wayback_ts": "20251013112006",
           "runtime_min": 84,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -62464,7 +62543,7 @@
       "showtimes_resolved": true,
       "description": "As the chaos and heaviness of the world crisscross our circuits, filmmakers process our collective urgency by way of metaphor and poetics, using the short form to provide much needed grace. Difficult subjects are padded by recurring themes of kinship, faith, and the body, as we grasp for solidarity and resistance. The cozy compositions found in this year\u2019s Short Forum offer a humble embrace through which to recharge our spirit.",
       "meta_resolved": true,
-      "last_seen_live": "20261202",
+      "last_seen_live": "20261205",
       "hero_image": null,
       "date_range": null,
       "desc_rewalked": true
@@ -63674,7 +63753,7 @@
       "meta_resolved": true,
       "desc_rewalked": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261202"
+      "last_seen_live": "20261205"
     },
     {
       "slug": "viff25-spectrum",
@@ -63723,7 +63802,7 @@
           "year": 2025,
           "country": "USA/France/Taiwan/China",
           "language": "In Hunanese with English subtitles",
-          "wayback_ts": "20250915210457",
+          "wayback_ts": "20250925230538",
           "runtime_min": 84,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -63966,7 +64045,7 @@
           "country": "Sri Lanka/USA",
           "language": "In Tamil, Sinhala, English and Russian with English subtitles",
           "synopsis": "Canadian Premiere Sri Lanka has one of the highest numbers of unresolved enforced disappearances in the world \u2014 losses stemming from its decades-long civil war and endured largely by Tamil civilians. In Your Touch Makes Others Invisible, Sinhalese filmmaker Rajee Samarasinghe works closely with Tamil mothers and villagers in the militarized north to craft a hybrid narrative blending factual accounts with magical realism. At its center is a Tamil woman whose son has vanished, possibly taken by a supernatural force haunting her war-torn community. Her story is interwoven with firsthand testimonies from women who continue to search for their disappeared loved ones. Filmed clandestinely in regions still under military occupation, Samarasinghe\u2019s debut resists linear storytelling. Drone shots sweep across quiet towns; ritual fires crackle beside scenes of everyday life. Memory and grief share space with silence and resilience. A documentary shaped by collaboration and restraint, Your Touch Makes Others Invisible is a haunting, formally daring meditation on absence, history, and survival, where loss becomes part of the landscape and remembrance its own form of resistance. Oct 9: Q&A Presented by Community Partner",
-          "wayback_ts": "20250829233519",
+          "wayback_ts": "20250909232153",
           "runtime_min": 70,
           "screenings_resolved": true,
           "runtime_resolved": true,

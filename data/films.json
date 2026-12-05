@@ -18542,7 +18542,7 @@
         }
       ],
       "firstSeen": "2026-06-12",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -31029,12 +31029,12 @@
     {
       "id": "viff-its-a-wonderful-life",
       "cinemaId": "viff",
-      "title": "It’s a Wonderful Life",
+      "title": "It's a Wonderful Life",
       "director": "Frank Capra",
       "year": 1946,
       "country": "USA",
       "runtimeMinutes": 130,
-      "synopsis": "Every time a bell rings, an angel gets its wings. You know you need to see this genuine Christmas classic as it was intended to be seen, on the big screen. Although the picture has become synonymous with homespun, small town values—values James Stewart personified and director Frank Capra obviously cherished—it achieves its profound emotional resonance precisely by stressing their limitation; its riven with anxiety and doubt.",
+      "synopsis": "This seasonal classic is a more troubled film than first appears; that’s why it still holds up 80 years on. Although the picture has become synonymous with homespun, small town values — values Stewart personified and Capra obviously cherished — it achieves its profound emotional resonance precisely by stressing their limitations, even to the point of suicide. This is the tragedy of a man who dreams of traveling the world, building cities, and making love to Gloria Grahame, who never leaves his hometown, works in his dad’s office, and marries Donna Reed. The “unborn” sequence where Clarence shows George how things might look if he hadn’t been around is chilling not because it’s morbid fantasy, but because “Pottersville” was and is so much closer to contemporary society than the nostalgic gentility of Bedford Falls. \n For both Capra and Stewart this was their first movie after service in WWII, and it’s riven with their anxieties about coming home. Whether you believe in angels or not, it’s a wonderful film.",
       "posterURL": "https://images.viff.org/uploads/2022/11/ItSAWonderfulLife.jpg?resize=960%2C600&gravity",
       "detailURL": "https://viff.org/whats-on/its-a-wonderful-life/",
       "callouts": [],
@@ -31075,10 +31075,20 @@
         {
           "start": "2025-12-24T13:30:00",
           "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-24T11:30:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2026-12-26T17:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-06-15"
+      "lastSeen": "2026-12-04",
+      "formatChecked": true,
+      "runtimeFromPage": true
     },
     {
       "id": "viff-the-shop-around-the-corner",
@@ -32820,7 +32830,7 @@
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -46848,7 +46858,7 @@
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -60372,7 +60382,7 @@
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -102565,7 +102575,7 @@
         }
       ],
       "firstSeen": "2026-08-07",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -104713,7 +104723,7 @@
         }
       ],
       "firstSeen": "2026-08-28",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-julio-avila-cuban-band-mambo-kings-live",
@@ -111252,7 +111262,7 @@
         }
       ],
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -111520,7 +111530,7 @@
         }
       ],
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -112000,7 +112010,7 @@
         }
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -113206,7 +113216,7 @@
         }
       ],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-moving-histories-davra",
@@ -113230,7 +113240,7 @@
         }
       ],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-host",
@@ -113262,7 +113272,7 @@
         }
       ],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-dawn-new-day",
@@ -113288,7 +113298,7 @@
         }
       ],
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-gunvor-nelson-program-one",
@@ -113312,7 +113322,7 @@
         }
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-land",
@@ -113338,7 +113348,7 @@
         }
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-double-life-veronique",
@@ -113368,7 +113378,7 @@
         }
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-akashi",
@@ -113423,7 +113433,7 @@
         }
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "runtimeFromPage": true
     },
     {
@@ -113446,7 +113456,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-ashes-and-diamonds",
@@ -113703,7 +113713,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "runtimeFromPage": true
     },
     {
@@ -113731,7 +113741,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "runtimeFromPage": true
     },
     {
@@ -113759,7 +113769,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "runtimeFromPage": true
     },
     {
@@ -113787,7 +113797,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "runtimeFromPage": true
     },
     {
@@ -113815,7 +113825,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "runtimeFromPage": true
     },
     {
@@ -113839,7 +113849,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "runtimeFromPage": true
     },
     {
@@ -113867,7 +113877,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "runtimeFromPage": true
     },
     {
@@ -113895,7 +113905,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "runtimeFromPage": true
     },
     {
@@ -113919,7 +113929,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-04",
       "runtimeFromPage": true
     },
     {
@@ -114114,7 +114124,7 @@
         }
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-the-musical",
@@ -114242,7 +114252,7 @@
         }
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-together",
@@ -114266,7 +114276,7 @@
         }
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-kubo-and-the-two-strings",
@@ -114312,7 +114322,7 @@
         }
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-gangsterism",
@@ -114336,7 +114346,7 @@
         }
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-another-round",
@@ -114360,7 +114370,7 @@
         }
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-christmas-moose-factory-remaining-native",
@@ -114382,7 +114392,7 @@
         }
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-hen",
@@ -114438,7 +114448,7 @@
         }
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-put-your-soul-hand-walk",
@@ -114460,7 +114470,7 @@
         }
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-orfeo",
@@ -114554,7 +114564,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-kieslowski-documentaries",
@@ -114576,7 +114586,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-camera-buff",
@@ -114602,7 +114612,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-gunvor-nelson-program-two",
@@ -114626,7 +114636,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-i-swear",
@@ -114648,7 +114658,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-day-beach",
@@ -114680,7 +114690,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-misfits",
@@ -114712,7 +114722,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-blind-chance",
@@ -114738,7 +114748,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-three-colours-blue",
@@ -114764,7 +114774,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-tales-hoffmann",
@@ -114796,7 +114806,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-rex-dinosaurs-story",
@@ -114820,7 +114830,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-no-end",
@@ -114842,7 +114852,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-three-colours-white",
@@ -114868,7 +114878,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-piano",
@@ -114900,7 +114910,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-short-film-about-love",
@@ -114926,7 +114936,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-the-yellow-tie",
@@ -115130,7 +115140,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-nuisance-bear",
@@ -115178,7 +115188,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-the-cycle-of-love",
@@ -115226,7 +115236,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-racetime",
@@ -115250,7 +115260,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-harvey",
@@ -115274,7 +115284,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-all-of-a-sudden",
@@ -115374,7 +115384,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-the-friends-house-is-here",
@@ -115414,7 +115424,7 @@
         }
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-high-ground",
@@ -115458,7 +115468,7 @@
         }
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-short-film-about-killing",
@@ -115484,7 +115494,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-three-colours-red",
@@ -115510,7 +115520,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-morvern-callar",
@@ -115538,7 +115548,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-marketa-lazarova",
@@ -115570,7 +115580,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "cinematheque-2026-dekalog",
@@ -115608,7 +115618,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-blue-heron",
@@ -115636,7 +115646,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-you-can-see-everything",
@@ -115664,7 +115674,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-fatherland",
@@ -115692,7 +115702,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-the-invite",
@@ -115703,7 +115713,7 @@
       "country": null,
       "runtimeMinutes": 108,
       "runtimeFromPage": true,
-      "synopsis": "Joe (Seth Rogen) and Angela (Olivia Wilde) are in that marital place where mutual contempt has overwhelmed irritation and is edging towards full-blown loathing. So when Angela tells him she’s has invited their noisily amorous neighbours for dinner, Joe is not best pleased. As it turns out Pina (Penelope Cruz) and Hawk (Edward Norton) might be just what they need: sexy swingers with an invite of their own in mind. \n The sharpest sex comedy in a long time (and an unexpected box office sleeper), this isn’t just a reminder of Judd Apatow’s peak years but a film worthy of association with all-time greats like Billy Wilder and Ernst Lubitsch. Incidentally, it’s a remake of a Spanish comedy from 2020 by Cesc Gay,  The People Upstairs , screening in the Vancouver Spanish Film Festival in January. \n  A treat, a truly adult comedy with plenty to say and even more laughs to share. \n  Katie Erbland,  IndieWire    \n  It’s a romp, rhythmically enjoyable and cleverly directed, with subtle flourishes that build out the characters’ quirks and anxieties. \n  Alissa Wilkinson,  New York Times    \n  A hysterical, insightful, and ultimately moving portrait of the difficulties of keeping long-term relationships alive. \n  Nick Schager,  Daily Beast",
+      "synopsis": "Joe (Seth Rogen) and Angela (Olivia Wilde) are in that marital place where mutual contempt has overwhelmed irritation and is edging towards full-blown loathing. So when Angela tells him she’s has invited their noisily amorous neighbours for dinner, Joe is not best pleased. As it turns out Pina (Penelope Cruz) and Hawk (Edward Norton) might be just what they need: sexy swingers with an invite of their own in mind. \n The sharpest sex comedy in a long time (and an unexpected box office sleeper), this isn’t just a reminder of Judd Apatow’s peak years but a film worthy of association with all-time greats like Billy Wilder and Ernst Lubitsch. \n  A treat, a truly adult comedy with plenty to say and even more laughs to share. \n  Katie Erbland,  IndieWire    \n  It’s a romp, rhythmically enjoyable and cleverly directed, with subtle flourishes that build out the characters’ quirks and anxieties. \n  Alissa Wilkinson,  New York Times    \n  A hysterical, insightful, and ultimately moving portrait of the difficulties of keeping long-term relationships alive. \n  Nick Schager,  Daily Beast",
       "posterURL": null,
       "detailURL": "https://viff.org/whats-on/the-invite/",
       "callouts": [],
@@ -115720,7 +115730,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-the-rivals-of-amziah-king",
@@ -115748,7 +115758,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-teenage-sex-death-camp-miasma",
@@ -115776,7 +115786,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-obsession",
@@ -115804,7 +115814,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-5-centimeters-per-second-live",
@@ -115864,7 +115874,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-5-centimeters-per-second-anime",
@@ -115908,7 +115918,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-away",
@@ -115968,7 +115978,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-your-name",
@@ -116012,7 +116022,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-to-hold-a-mountain",
@@ -116060,7 +116070,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-rope",
@@ -116088,7 +116098,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-the-birds",
@@ -116116,7 +116126,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "viff-family-plot",
@@ -116144,8 +116154,116 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-04"
+    },
+    {
+      "id": "cinematheque-2026-fifi-howls-happiness",
+      "cinemaId": "cinematheque",
+      "title": "Fifi Howls from Happiness",
+      "director": "Mitra Farahani",
+      "year": 2013,
+      "country": "Iran",
+      "runtimeMinutes": 96,
+      "synopsis": "Mitra Farahani’s lyrical documentary explores the enigma of provocative artist Bahman Mohassess (1931–2010), the so-called “Persian Picasso,” whose acclaimed paintings and sculptures dominated pre-revolutionary Iran.",
+      "posterURL": "https://thecinematheque.ca/assets/images/films/_small169/FifiHowlsFromHappiness-1.jpg",
+      "detailURL": "https://thecinematheque.ca/films/2026/fifi-howls-happiness",
+      "callouts": [],
+      "format": "DCP",
+      "screenings": [
+        {
+          "start": "2027-01-23T18:30:00",
+          "venue": "The Cinematheque"
+        }
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
+    {
+      "id": "cinematheque-2026-behjat-sadr-time-suspended",
+      "cinemaId": "cinematheque",
+      "title": "Behjat Sadr: Time Suspended",
+      "director": "Mitra Farahani",
+      "year": 2006,
+      "country": "Iran",
+      "runtimeMinutes": 46,
+      "synopsis": "Time Suspended introduces viewers to Behjat Sadr (1924–2009), one of the most distinctive voices in Iranian modern painting.",
+      "posterURL": "https://thecinematheque.ca/assets/images/films/_small169/126948/TimeSuspended-1.jpg",
+      "detailURL": "https://thecinematheque.ca/films/2026/behjat-sadr-time-suspended",
+      "callouts": [],
+      "format": "DCP",
+      "screenings": [
+        {
+          "start": "2026-02-27T18:30:00",
+          "venue": "The Cinematheque"
+        }
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
+    {
+      "id": "viff-swan-lake-from-the-paris-ballet",
+      "cinemaId": "viff",
+      "title": "Swan Lake from the Paris Ballet",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 140,
+      "runtimeFromPage": true,
+      "synopsis": "A magical ballet set to Tchaikovsky’s sparkling music,  Swan Lake  was first created in 1877 for the Bolshoi Theatre in Moscow, later restaged by Marius Petipa and Lev Ivanov. Nearly a century later, Rudolf Nureyev brought his own interpretation to the Paris Opera in 1984. \n Prince Siegfried is urged by his parents to choose a bride, but by the shores of a lake he meets a mysterious swan maiden, Odette, enchanted by the sorcerer Rothbart. Only a sincere vow can save her. Captivated, he swears eternal love until he meets Odile, the black swan… \n Duration: 2h20 without intermission \n Choreography: Rudolf Nureyev, after Marius Petipa and Lev Ivanov \nMusic: Pyotr Ilyich Tchaikovsky \nConductor: Vello Pähn \nCinema Director: Isabelle Julien \n Cast: Sae Eun Park (Odette/Odile), Paul Marque (Prince Siegfried), Pablo Legasa (Rothbart), Paris Opera Premières Danseuses and Premiers Danseurs, the Paris Opera Corps de Ballet and the Paris Opera Orchestra \n Ballet in two acts",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/swan-lake-from-the-paris-ballet/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2026-12-16T13:45:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
+    },
+    {
+      "id": "viff-james-mcneill-whistler",
+      "cinemaId": "viff",
+      "title": "James McNeill Whistler",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 90,
+      "runtimeFromPage": true,
+      "synopsis": "One of the 19th century’s greatest American artists, James McNeill Whistler was not only innovative in his painting but in his approach to life, which he fashioned as its own work of art. Tracing the steps of this trailblazing original — from shaking off his Puritan bourgeois upbringing in the Bohemian streets of Paris, to perfecting his modern realist stye in London — this documentary from  Exhibition on Screen  ( Caravaggio ) brings another marvelous Tate Britain blockbuster retrospective to life. Looking beyond his famous portraits and self-styled “nocturnes,”  James McNeill Whistler  dives into the true depths of the person behind the art. \n Using the acerbic wit of Whistler’s own pronouncements and press releases to anchor the film, director David Bickerstaff balances the theatrical with expert analyses and critical commentary from curators and historians that showcase Whistler’s astonishing style in a brand-new light. An immersive account of Tate Britain’s exhibition,  James McNeill Whistler  is an opportunity to experience the sheer scale of this iconic artist’s legacy.",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/james-mcneill-whistler/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2026-12-26T15:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-27T12:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-30T13:15:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-02T15:45:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-03T15:15:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        }
+      ],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04"
     }
   ],
-  "updatedAt": "2026-12-02T16:08:31+00:00"
+  "updatedAt": "2026-12-05T02:30:19+00:00"
 }
