@@ -18542,7 +18542,7 @@
         }
       ],
       "firstSeen": "2026-06-12",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -27956,7 +27956,7 @@
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -31092,7 +31092,7 @@
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -32836,7 +32836,7 @@
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -46864,7 +46864,7 @@
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -60388,7 +60388,7 @@
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -96995,7 +96995,7 @@
       "year": 1980,
       "country": "USA",
       "runtimeMinutes": 142,
-      "synopsis": "When novelist Jack Torrance (Jack Nicholson) accepts a job as the winter caretaker of the Overlook Hotel – which is closed through the off-season – he takes his wife (Shelley Duvall), their son (Danny Lloyd), and his manuscript. But the building harbours secrets, and Jack starts to go stir crazy… Underrated at the time, Kubrick’s brooding and bravura haunted house movie is among his densest and most enigmatic films. There are multiple entry points to the Overlook Hotel, and not a few mental trapdoors too. Is it a metaphor for the Holocaust, the genocide of the American Indian, or a coded confession for the faked Moon landings? Repeat viewings may afford more questions than answers, but The Shining remains a terrifying and fascinating film — in fact in 2004 mathematicians at King’s Collect London declared that this was “the perfect scary movie”. Screening here in a DCP restoration. June 30: Introduced by Mike Archibald July 4: Introduced by VIFF Catalyst Programmer, Laura Arboleda",
+      "synopsis": "When novelist Jack Torrance (Jack Nicholson) accepts a job as the winter caretaker of the Overlook Hotel — which is closed through the off-season — he takes his wife (Shelley Duvall), their son (Danny Lloyd), and his manuscript. But the building harbours secrets, and Jack starts to go stir crazy… \n Underrated at the time, Kubrick’s brooding and bravura haunted house movie is among his densest and most enigmatic films. There are multiple entry points to the Overlook Hotel, and not a few mental trapdoors too. Is it a metaphor for the Holocaust, the genocide of the American Indian, or a coded confession for the faked Moon landings? Repeat viewings may afford more questions than answers, but  The Shining  remains a terrifying and fascinating film — in fact in 2004 mathematicians at King’s Collect London declared that this was “the perfect scary movie”. In the most recent  Sight & Sound  poll of the greatest films ever made, it came in at #88. \n  This event will go on sale in May.  \n  Sunday’s Pantheon screening will feature a 20-minute introduction and talkback  \n  Bafflement is baked into the pie — it’s what makes the film so primally terrifying and unsettling to experience, and what teases the brain into trying to solve it. Every rewatch of  The Shining  seems to trigger a new obsession. \n  Scott Tobias,  The Guardian    \n   The Shining  doesn’t look like a genre film. It looks like a Kubrick film. Deeply scary and strange. \n  Peter Bradshaw,  The Guardian",
       "posterURL": "https://images.viff.org/uploads/2023/06/Shinning.jpg?resize=960%2C600&gravity",
       "detailURL": "https://viff.org/whats-on/the-shining/",
       "callouts": [],
@@ -97008,10 +97008,19 @@
         {
           "start": "2023-07-04T20:45:00",
           "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-12-19T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-12-21T20:30:00",
+          "venue": "VIFF Centre - VIFF Cinema"
         }
       ],
       "firstSeen": "2026-06-13",
-      "lastSeen": "2026-06-13"
+      "lastSeen": "2026-12-14",
+      "formatChecked": true
     },
     {
       "id": "viff-the-silence",
@@ -102581,7 +102590,7 @@
         }
       ],
       "firstSeen": "2026-08-07",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -104729,7 +104738,7 @@
         }
       ],
       "firstSeen": "2026-08-28",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-julio-avila-cuban-band-mambo-kings-live",
@@ -111268,7 +111277,7 @@
         }
       ],
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -111412,7 +111421,7 @@
         }
       ],
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -111540,7 +111549,7 @@
         }
       ],
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -112084,7 +112093,7 @@
         }
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -113400,7 +113409,7 @@
         }
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-akashi",
@@ -113455,7 +113464,7 @@
         }
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "runtimeFromPage": true
     },
     {
@@ -113819,7 +113828,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "runtimeFromPage": true
     },
     {
@@ -113847,7 +113856,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "runtimeFromPage": true
     },
     {
@@ -113871,7 +113880,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "runtimeFromPage": true
     },
     {
@@ -113899,7 +113908,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "runtimeFromPage": true
     },
     {
@@ -113927,7 +113936,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "runtimeFromPage": true
     },
     {
@@ -113951,7 +113960,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "runtimeFromPage": true
     },
     {
@@ -114146,7 +114155,7 @@
         }
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-the-musical",
@@ -114274,7 +114283,7 @@
         }
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-together",
@@ -114298,7 +114307,7 @@
         }
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-kubo-and-the-two-strings",
@@ -114368,7 +114377,7 @@
         }
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-another-round",
@@ -114392,7 +114401,7 @@
         }
       ],
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-christmas-moose-factory-remaining-native",
@@ -114414,7 +114423,7 @@
         }
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-hen",
@@ -114492,7 +114501,7 @@
         }
       ],
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-orfeo",
@@ -114586,7 +114595,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-kieslowski-documentaries",
@@ -114608,7 +114617,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-camera-buff",
@@ -114634,7 +114643,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-gunvor-nelson-program-two",
@@ -114658,7 +114667,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-i-swear",
@@ -114680,7 +114689,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-day-beach",
@@ -114712,7 +114721,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-misfits",
@@ -114744,7 +114753,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-blind-chance",
@@ -114770,7 +114779,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-three-colours-blue",
@@ -114796,7 +114805,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-tales-hoffmann",
@@ -114828,7 +114837,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-rex-dinosaurs-story",
@@ -114852,7 +114861,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-no-end",
@@ -114874,7 +114883,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-three-colours-white",
@@ -114900,7 +114909,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-piano",
@@ -114932,7 +114941,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-short-film-about-love",
@@ -114958,7 +114967,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-the-yellow-tie",
@@ -115222,7 +115231,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-the-cycle-of-love",
@@ -115270,7 +115279,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-racetime",
@@ -115422,7 +115431,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-the-friends-house-is-here",
@@ -115462,7 +115471,7 @@
         }
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-high-ground",
@@ -115506,7 +115515,7 @@
         }
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-short-film-about-killing",
@@ -115532,7 +115541,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-three-colours-red",
@@ -115558,7 +115567,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-morvern-callar",
@@ -115586,7 +115595,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-marketa-lazarova",
@@ -115618,7 +115627,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-dekalog",
@@ -115656,7 +115665,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-blue-heron",
@@ -115684,7 +115693,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-you-can-see-everything",
@@ -115712,7 +115721,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-fatherland",
@@ -115740,7 +115749,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-the-invite",
@@ -115768,7 +115777,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-the-rivals-of-amziah-king",
@@ -115796,7 +115805,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-teenage-sex-death-camp-miasma",
@@ -115824,7 +115833,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-obsession",
@@ -115852,7 +115861,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-5-centimeters-per-second-live",
@@ -115912,7 +115921,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-5-centimeters-per-second-anime",
@@ -115956,7 +115965,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-away",
@@ -116016,7 +116025,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-your-name",
@@ -116060,7 +116069,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-to-hold-a-mountain",
@@ -116108,7 +116117,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-rope",
@@ -116136,7 +116145,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-the-birds",
@@ -116164,7 +116173,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-family-plot",
@@ -116192,7 +116201,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-fifi-howls-happiness",
@@ -116214,7 +116223,7 @@
         }
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-behjat-sadr-time-suspended",
@@ -116260,7 +116269,7 @@
         }
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-james-mcneill-whistler",
@@ -116300,7 +116309,7 @@
         }
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-arvind-ramdas-connections-quartet-live",
@@ -116349,7 +116358,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-innocente",
@@ -116381,7 +116390,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-new-york-new-york",
@@ -116413,7 +116422,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-f-for-fake",
@@ -116445,7 +116454,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-goodbye-south-goodbye",
@@ -116481,7 +116490,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-day-she-returns",
@@ -116513,7 +116522,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-cache",
@@ -116545,7 +116554,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-seventh-continent",
@@ -116571,7 +116580,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-king-mockingbird",
@@ -116593,7 +116602,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-bennys-video",
@@ -116619,7 +116628,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-three-paths-lake",
@@ -116643,7 +116652,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-recovery-channel",
@@ -116667,7 +116676,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-lemmings",
@@ -116703,7 +116712,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-rebellion",
@@ -116727,7 +116736,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-71-fragments",
@@ -116753,7 +116762,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-haruspex",
@@ -116777,7 +116786,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-autochtonies-ameriques",
@@ -116799,7 +116808,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-story-yanagawa-waterways",
@@ -116829,7 +116838,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-castle",
@@ -116855,7 +116864,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-gauche-cellist",
@@ -116877,7 +116886,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-funny-games",
@@ -116903,7 +116912,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-grave-fireflies",
@@ -116920,6 +116929,10 @@
       "format": "DCP",
       "screenings": [
         {
+          "start": "2026-02-27T20:45:00",
+          "venue": "The Cinematheque"
+        },
+        {
           "start": "2027-02-01T18:30:00",
           "venue": "The Cinematheque"
         },
@@ -116930,14 +116943,10 @@
         {
           "start": "2027-02-07T18:00:00",
           "venue": "The Cinematheque"
-        },
-        {
-          "start": "2026-02-27T20:45:00",
-          "venue": "The Cinematheque"
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-cutting-rocks",
@@ -116959,7 +116968,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-blissfully-yours",
@@ -116978,20 +116987,20 @@
       "format": "DCP",
       "screenings": [
         {
+          "start": "2026-02-23T18:00:00",
+          "venue": "The Cinematheque"
+        },
+        {
           "start": "2027-02-05T18:30:00",
           "venue": "The Cinematheque"
         },
         {
           "start": "2027-02-13T20:30:00",
           "venue": "The Cinematheque"
-        },
-        {
-          "start": "2026-02-23T18:00:00",
-          "venue": "The Cinematheque"
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-funny-games-us",
@@ -117013,7 +117022,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-white-ribbon",
@@ -117030,16 +117039,16 @@
       "format": "DCP",
       "screenings": [
         {
-          "start": "2027-02-07T20:00:00",
+          "start": "2026-02-18T19:00:00",
           "venue": "The Cinematheque"
         },
         {
-          "start": "2026-02-18T19:00:00",
+          "start": "2027-02-07T20:00:00",
           "venue": "The Cinematheque"
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "cinematheque-2026-time-wolf",
@@ -117056,16 +117065,16 @@
       "format": "DCP",
       "screenings": [
         {
-          "start": "2027-02-08T18:30:00",
+          "start": "2026-02-21T20:30:00",
           "venue": "The Cinematheque"
         },
         {
-          "start": "2026-02-21T20:30:00",
+          "start": "2027-02-08T18:30:00",
           "venue": "The Cinematheque"
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-renoir-love",
@@ -117089,7 +117098,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-bitter-christmas",
@@ -117125,7 +117134,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-paper-tiger",
@@ -117157,7 +117166,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-wicker",
@@ -117193,7 +117202,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-my-friend-eva",
@@ -117221,7 +117230,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-flowers-for-antonio",
@@ -117249,7 +117258,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-the-dinner",
@@ -117277,7 +117286,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-the-portuguese-house",
@@ -117305,7 +117314,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-i-play-rocky",
@@ -117341,7 +117350,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-the-beloved",
@@ -117365,7 +117374,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-club-kid",
@@ -117401,7 +117410,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-los-tigres",
@@ -117429,7 +117438,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-strange-river",
@@ -117457,7 +117466,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-sundays",
@@ -117481,7 +117490,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-dance-of-the-living",
@@ -117509,7 +117518,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-decorado",
@@ -117533,7 +117542,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-everybody-knows",
@@ -117561,7 +117570,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-fjord",
@@ -117593,7 +117602,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "viff-before-night-falls",
@@ -117621,8 +117630,522 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "cinematheque-2026-only-yesterday",
+      "cinemaId": "cinematheque",
+      "title": "Only Yesterday",
+      "director": "Takahata Isao",
+      "year": 1991,
+      "country": "Japan",
+      "runtimeMinutes": 118,
+      "synopsis": "Takahata Isao merged his two defining traits in what might be his most perfectly realized film, Only Yesterday.",
+      "posterURL": "https://thecinematheque.ca/assets/images/films/_small169/OnlyYesterday-1.jpg",
+      "detailURL": "https://thecinematheque.ca/films/2026/only-yesterday",
+      "callouts": [],
+      "format": "DCP",
+      "screenings": [
+        {
+          "start": "2027-02-08T20:50:00",
+          "venue": "The Cinematheque"
+        },
+        {
+          "start": "2027-02-13T18:00:00",
+          "venue": "The Cinematheque"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "cinematheque-2026-missing-light-gaza",
+      "cinemaId": "cinematheque",
+      "title": "The Missing Light: Experimental Short Films from Gaza",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 68,
+      "synopsis": "“The Missing Light” takes its title from Mohamed Harb’s Light from Gaza, as these films provide viewers with an insight into a Gaza that otherwise threatens to disappear from visibility, and more specifically to Gaza as it existed before 2023.",
+      "posterURL": "https://thecinematheque.ca/assets/images/films/_small169/LightFromGaza.jpg",
+      "detailURL": "https://thecinematheque.ca/films/2026/missing-light-gaza",
+      "callouts": [
+        "Free Admission"
+      ],
+      "format": null,
+      "screenings": [
+        {
+          "start": "2027-02-09T19:00:00",
+          "venue": "The Cinematheque"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-coyote-vs-acme",
+      "cinemaId": "viff",
+      "title": "Coyote vs. Acme",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 103,
+      "runtimeFromPage": true,
+      "synopsis": "After enduring years of malfunctioning products, Wile E. Coyote teams up with a local personal injury attorney to take on ACME, the manufacturer of anything and everything used by the Looney Tunes characters… Artfully blending live action and animation, this affectionate Looney Tune feature has a smart self-reflexive instinct which Warner Bros played to the hilt when they tried (ultimately unsuccessfully) to dump the movie. Think  Who Framed Roger Rabbit  but with more beeps. \n  One of the smartest critiques of US politics in years… It’s a warm and witty and weirdly moving film, with a profoundly important seam of political satire running through it. \n  Catherine Wheatley,  Sight & Sound    \n  A superb piece of filmmaking, a loving tribute to the most hapless of all Looney Tunes characters and the many fans who love him. \n  Odie Henderson,  Boston Globe",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/coyote-vs-acme/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2026-12-27T14:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-28T16:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-31T17:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-03T13:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-shaun-sheep-beast-mossy-bottom",
+      "cinemaId": "viff",
+      "title": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 80,
+      "runtimeFromPage": true,
+      "synopsis": "As the nights close in, Mossy Bottom Farm’s most curious quadruped dabbles in science to create Frankenstein pumpkins, a fast-growth formula that also proves effective on other substances — but which doesn’t know when to stop. As always with Aardman Animation, the gags come at us from all angles, and all ages will be delightfully entertained. \n  Daft and delightful, as all Shaun The Sheep escapades are. This is what properly good kids’ entertainment looks like. \n  John Nugent,  Empire    \n  I honestly can’t remember the last time I laughed more in a cinema, or wished more that I could stay for a second screening to enjoy it all again. \n  Hadley Freeman,  The Sunday Times",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/shaun-sheep-beast-mossy-bottom/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2026-12-29T16:40:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2026-12-31T13:15:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-01T15:15:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-my-night-at-mauds",
+      "cinemaId": "viff",
+      "title": "My Night at Maud's",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 111,
+      "runtimeFromPage": true,
+      "synopsis": "A devout Catholic who lives by a strict moral code, Jean-Louis spends a snowy winter’s night in the bedroom of the bohemian divorcée Maud (Françoise Fabian). They talk and flirt and talk some more. He hangs back, then she does, their conversation pulling one way then the other. In the end, neither one changes, but we’re left wondering whether they’re wondering about what might have been, whether Jean-Louis has missed his chance, or if he’s fulfilled his destiny. For all Rohmer’s famous talkiness, it’s what isn’t said that stays with you. \n One of Rohmer’s Mortal Tales series, this 1969 film was the filmmaker’s international breakthrough, one of the most influential and talked-about films of the decade. \n   \n    Jan 7: Intro by film scholar and Rohmer devotee Devan Scott  \n   \n  The film’s modernity, romance and sexiness make themselves subtly felt. That eponymous night with Maud is the kind of extended conversation that everyone has had, or will have. It is the almost invariable prelude to sex which almost never gets shown on film: Rohmer’s genius was to show it almost in real time. A date movie with a touch of class. \n  Peter Bradshaw,  The Guardian  (2010)",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/my-night-at-mauds/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-01-01T12:30:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-01-03T17:30:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-07T20:15:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-de-gaulle-resistance-part-1",
+      "cinemaId": "viff",
+      "title": "De Gaulle: Résistance (Part 1)",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 160,
+      "runtimeFromPage": true,
+      "synopsis": "A huge hit in France this year, Antonin Baudry’s fascinating two-part historical drama is not so much a biopic as a chronicle of WWII from De Gaulle’s perspective. This first installment charts his self-imposed exile in Britain, his refusal to countenance appeasement and improbable insistence on assuming leadership of the resistance despite operating in a vacuum… in this telling, only Churchill (played with shrewd wit by Simon Russell Beale) believes in him, recognizing a kindred spirit. For those of us not schooled in France, the two movies offer a fresh take on familiar events. The storytelling is crisp and sharp, and Simon Abkarian is marvelous as the rogue general. One imagines David Lean would have been impressed. \n   Part 2 screens January 6 and 7 . Buy a ticket to Part 1 and get $6 off Part 2!*  \n *Offer only applies to adult tickets \n  Very enjoyable and gallopingly eventful. \n  4/5, Peter Bradshaw,  The Guardian",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/de-gaulle-resistance-part-1/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-01-04T14:15:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-01-05T14:15:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-de-gaulle-liberte-part-2",
+      "cinemaId": "viff",
+      "title": "De Gaulle: Liberté (Part 2)",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 160,
+      "runtimeFromPage": true,
+      "synopsis": "The second part of Baudry’s brilliant epic about the French wartime leader General De Gaulle chronicles the French fight-back, primarily in North Africa, where De Gaulle’s emissaries found support in the colonies. Meanwhile an unlikely villain emerges in the form of President Franklin D Roosevelt (Campbell Scott), who harbours plans to annex France after the Germans have been rebuffed. It’s not hard to think of De Gaulle as a Zelensky figure, and Roosevelt as Trump-like. \n   Part 1 screens January 4 and 5 . Buy a ticket to Part 2 and get $6 off Part 1!*  \n *Offer only applies to adult tickets",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/de-gaulle-liberte-part-2/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-01-06T14:15:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-01-07T13:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-chimes-at-midnight",
+      "cinemaId": "viff",
+      "title": "Chimes at Midnight",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 116,
+      "runtimeFromPage": true,
+      "synopsis": "For decades,  Citizen Kane  was esteemed as “ the  greatest film ever made.” But for many cinephiles, the relatively neglected  Chimes at Midnight  is Orson Welles’ most sublime achievement. Welles was a lifelong devotee of William Shakespeare, and indeed, he took his first stab at combining  Henry IV  parts one and two with  Henry V  and  The Merry Wives of Windsor  in a school production at the age of 15. It was a project he returned to on stage in New York in 1939, and again in Dublin in 1960, a dry run for what became  Chimes at Midnight . \n Shot in Spain in 1964, the film stands as Welles’ most complete and coherent movie after  Citizen Kane , as well as his most moving. Central to this is his own lovely performance as Falstaff, whom he described as “perhaps the only purely good character Shakespeare ever wrote,” (an interesting take on a cowardly rogue and inveterate carouser!). It’s an autumnal masterpiece, a film about youthful hedonism and political expediency; Welles laments the loss that comes with responsibility even as he shows it is inevitable. \n  Sunday’s Pantheon screening comes with a 20-minute introduction and talkback with special guest Paul Budra (SFU)  \n Paul Budra teaches Shakespeare and early modern literature at SFU. He is the author of   A Mirror for Magistrates and the de casibus Tradition    and    Shakespeare Early and Late: a textbook   .  \n  May be the greatest Shakespearean film ever made, bar none. \n  Vincent Canby,  New York Times    \n  This is a magnificent film, clearly among Welles’ greatest work… It is also magnificent Shakespeare. \n  Roger Ebert   \n  Welles’ most human film, his most poignant, funny and empathetic… Strange and entrancing, at times dreamlike and distant, at others brutally realistic… Gorgeously, heartbreakingly sad, shot through with romantic surrender and the ache of loss. \n  Tom Huddleston,  Time Out",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/chimes-at-midnight/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-01-17T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-01-19T17:50:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-some-like-it-hot",
+      "cinemaId": "viff",
+      "title": "Some Like It Hot",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 122,
+      "runtimeFromPage": true,
+      "synopsis": "Who said nobody’s perfect? Marilyn Monroe, Jack Lemmon and Tony Curtis come pretty close in Wilder’s witheringly funny jazz age sex comedy. After witnessing the St Valentine’s Day Massacre (appropriate for a film which travesties sex roles) Joe and Jerry save their skins by dressing for success, high-tailing it to Palm Beach in the company of an all-girl orchestra — with Miss Sugar Kane on the ukulele. \n “You’re going to do a comedy with murder?” producer David O Selznick remonstrated with Wilder. “They’re going to crucify you. They’re going to walk out in droves.” In fact the film was a hit and earned six Oscar nominations, although many contemporary critics found it vulgar (“an off-colour commercial traveller’s story,” sniffed one.) \n For better or worse that vulgarity feels distinctly modern — sex and money don’t date. Wilder’s cynicism is polymorphous: because he holds nothing sacred, he ends up approximating a kind of heady libertarianism. And the movie is studded with 24-carat zingers. \n  Sunday’s Pantheon screening features a 20-minute introduction by Christine Evans, Assistant Professor of Cinema Studies, UBC  \n  I suspect that no oone knew the film was a gay breakthrough… But here is another film from the late 50s that blows up every convention it can see and discloses miracles in the explosion. Everybody’s perfect. \n  David Thomson,  Have You Seen?",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/some-like-it-hot/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-02-21T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-02-23T17:50:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-z",
+      "cinemaId": "viff",
+      "title": "Z",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 127,
+      "runtimeFromPage": true,
+      "synopsis": "“Any resemblance to real events or to people living or dead is not coincidental. It is intentional.” Costa-Gavras’s seminal political thriller seethes with anger. In 1963, progressive Greek politician Grigoris Lambrakis was killed in a traffic accident, or so it was claimed. In fact he had been assassinated by rightwing extremists, a crime that also implicated the police. By 1967 the country was under “the Regime of the Colonels”, the military junta that was supported by the USA, and Greek-born Konstantinos “Kostas” Gavras had to shoot his (lightly fictionalized) film in Algeria, with Jean-Louis Trintignant as the magistrate investigating the death of the MP. \n Along with  Battle of Algiers , it set a template that influenced many filmmakers, including Oliver Stone, William Friedkin and Steven Soderbergh, while Costa-Gavras has continued to make provocative, politically engaged films like  Missing ,  State of Siege ,  Betrayed , and  The Axe  (recently remade as  No Other Choice ). \n  This event will go on sale in May.  \n  Sunday’s Pantheon screening features a 20-minute introduction and talkback.  \n   \n    Mar 21: Intro by Spyros A. Sofos, Dept of Global Humanities, SFU  \n   \n   Z  is almost intolerably exciting — a political thriller that builds up so much tension that you’ll probably feel all knotted up by the time it’s over. \n  Pauline Kael,  New Yorker    \n  It is a film of our time. It is about how even moral victories are corrupted. It will make you weep and will make you angry. It will tear your guts out.  Z  is at the same time a political cry of rage and a brilliant suspense thriller. \n  Roger Ebert,  Chicago Sun-Times",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/z/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-03-21T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-03-23T17:50:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-spring-in-a-small-town",
+      "cinemaId": "viff",
+      "title": "Spring in a Small Town",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 98,
+      "runtimeFromPage": true,
+      "synopsis": "Rediscovered and restored in 1981 (and this year, upgraded to 4K by the China Film Archive), Fei Mu’s film is now widely recognised as the crowning achievement of classical Chinese cinema, a film that against all odds has withstood the test of time — indeed, it was faithfully remade in 2002 by Tian Zhuangzhuang and was cited by Wong Kar-Wai as an inspiration for  In the Mood for Love . Like the latter, this is a film about infidelity and repressed desire. \n Set in the aftermath of the Sino-Japanese war, not so much in a small town as an isolated, run-down country house, the home of an unhappily married couple (ailing husband; unfulfilled wife), his sister, and one servant. A fifth character arrives in the form of an old friend of the husband, who is also a former lover of his wife (played with startling modernity by Wei Wei). Directed with sublime refinement and a visual syntax that’s at once innovative and keenly effective, this resonant chamber piece works its way under your skin. It turned out to be the last of Mei’s ten films. He died in exile in Hong Kong in 1951, at the age of 44. \n  Sunday’s Pantheon screening will feature a 20-minute introduction and talkback led by Helena Wu, Dept Asian Studies, UBC  \n  I wouldn’t presume to call myself a ’poet of cinema’; there is only one such poet in Chinese cinema — Fei Mu. \n  Wong Kar-Wai   \n  A sophisticated work of sharp and subtle insights that are as relevant today as when the film was made. \n  Geoff Andrew,  Sight & Sound    \n  Troubled and troubling, this torrential yet quiet film is full of both poise and chaos, control and abandon… Chinese cinephiles commonly consider it the greatest of all Chinese films. \n  Jonathan Rosenbaum",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/spring-in-a-small-town/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-04-18T11:30:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-04-20T17:50:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-werckmeister-harmonies",
+      "cinemaId": "viff",
+      "title": "Werckmeister Harmonies",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 145,
+      "runtimeFromPage": true,
+      "synopsis": "One of the major achievements of twenty-first-century cinema thus far, Béla Tarr’s mesmeric parable of societal collapse is an enigma of transcendent visual, philosophical, and mystical resonance. \n Adapted from a novel by the celebrated writer and frequent Tarr collaborator László Krasznahorkai,  Werckmeister Harmonies  unfolds in an unknown era in an unnamed village, where, one day, a mysterious circus — complete with an enormous stuffed whale and a shadowy, demagogue-like figure known as the Prince — arrives and appears to awaken a kind of madness in the citizens, which builds inexorably toward violence and destruction. In thirty-nine of his signature long takes, engraved in ghostly black and white, Tarr conjures an apocalyptic vision of dreamlike dread and fathomless beauty. \n  This event will go on sale in May.  \n  Sunday’s Pantheon screening will feature a 20-minute introduction and a talkback after the screening  \n  Haunting, beautious, mysterious, poetic and allusive.. Bela Tarr meditates on mankind’s place in the cosmos, the wonders of God and the timeless immanence of evil and irrationality that loose anarchy and invite tyranny. \n  Lawrence van Gelder,  New York Times    \n   Werckmeister Harmonies  is surely a film that remembers the pain of the Hungarian Uprising in 1956 and the collaborationist Nazi rule of Ferenc Szálasi from 1944 until the end of the second world war, and feels it all circling around again. \n  Peter Bradshaw,  The Guardian",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/werckmeister-harmonies/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-05-16T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-05-18T20:10:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-a-man-escaped",
+      "cinemaId": "viff",
+      "title": "A Man Escaped",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 101,
+      "runtimeFromPage": true,
+      "synopsis": "Robert Bresson (1907-99) is among the the most influential of all filmmakers, but also stands apart from almost everyone else. He refined a technique of simplicity, refused melodramatic effects and forbade his actors (he preferred the term “models” and cast non professionals) from acting. Some call this aesthetic “austere”. Another word might be “pure.” He aspired not to social realism (though authenticity was a given) but to spiritual transcendence. He was a Catholic and a Jensenist; he believed in original sin and redemption through the grace of God… These are the essential themes to be discovered in  A Man Escaped  (1956). \n The film is based on a true story, a memoir by a French Resistance fighter (here called Fontaine) who was imprisoned by the Gestapo in the Montluc fortress in Lyon, where no less than 7000 of the inmates would be killed. Bresson largely keeps us in Fontaine’s presence, in his cell. Through this forced confinement, he teaches us how to see. \n In  Sight & Sound  magazine’s 2022 poll of the Greatest Films Ever Made,  A Man Escaped  was ranked = 95 by critics and academics, and came in at 41 in the directors’ list. \n  This event will go on sale in May.  \n  Sunday’s Pantheon screening will feature a 20 minute-introduction by Mike Archibald, and a talkback.  \n  Watching a film like  A Man Escaped  is like a lesson in the cinema. It teaches by demonstration all the sorts of things that are not necessary in a movie… Few films have seemed more absorbing to me. \n  Roger Ebert   \n   A Man Escaped  offers a remarkably potent allegoy of human suffering and the drive to liberation. At the same time, it delivers an attenuated, taut form of suspense to rival the best of Alfred Hitchcock. For many years [it was] appreciated for its existential and spiritual dimensions… More recently, its political dimension has been foregrounded, as a reflection of Bresson’s experience in the Resistance. \n  Adrian Martin,  1001 Movies You Must See Before You Die    \n  It’s probably the best movie ever made. Every time I watch it I cry. \n  Benny Safdie",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/a-man-escaped/",
+      "callouts": [],
+      "format": "Un condamne a mort s’est echappe ou le vent souffle ou il veut 35mm",
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-06-20T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-06-22T17:50:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-daughters-of-the-dust",
+      "cinemaId": "viff",
+      "title": "Daughters of the Dust",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 112,
+      "runtimeFromPage": true,
+      "synopsis": "Julie Dash’s magical 1991 debut feature,  Daughters of the Dus t captures a sad, thrilling moment of transformation for a community of Gullahs, who are the descendants of African slaves who lived on the Sea Islands off the coast of South Carolina and Georgia. On an August day in 1902, several generations of the Peazant family are preparing to move to the U.S. mainland, bidding farewell to their island home and the vibrant, uniquely African-influenced culture they’ve succeeded in keeping alive. Beyonce’s Lemonade album and videos took inspiration from Dash’s film. \n  This event will go on sale in May.  \n  Sunday’s Pantheon screening will feature a 20-minute introduction and talkback  \n  Its examination of a bygone way of life is so patient and evocative, so beholden to its own storytelling conventions and rhythms, that watching it is a bit like submitting to a form of time travel. You emerge from the experience feeling slightly dazed and disoriented, but also deeply and thoroughly ravished. This is partly due to the hypnotic pull of Arthur Jafa’s cinematography (which won a prize at the Sundance Film Festival) and the atmospheric drumbeats of John Barnes’ score, which conspire to establish an enveloping, dreamlike mood at the outset. But it is also because of the strong, vividly detailed personalities of the women at the film’s center, each one representing a different voice in a timeless tug of war between tradition and modernity, assimilation and isolation. As an example of how to realize that vision without compromise,  Daughters of the Dust  remains a pioneering work of art — a vibrant dispatch from our historical and cinematic past that continues to look ahead to a more hopeful future. \n  Justin Chang,  LA Times    \n  A gorgeous, overwhelming sense of place… It is almost startlingly beautiful, blessed with deep fiery hues and a poetic sensibility… Gloriously textured, its rewards are many. \n  Patricia Smith,  Boston Globe    \n  Every image, every moment, is a full creation. \n  Richard Brody,  New Yorker    \n  Spellbinding visual beauty… an extended, wildly lyrical meditation on the power of African cultural iconography and the spiritual resilience of the generations of women who have been its custodians. \n  Stephen Holden,  New York Times",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/daughters-of-the-dust/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-07-18T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-07-20T17:50:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-wild-strawberries",
+      "cinemaId": "viff",
+      "title": "Wild Strawberries",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 91,
+      "runtimeFromPage": true,
+      "synopsis": "By his mid 30s, Ingmar Bergman was an established film and theatre director in his native Sweden, but only beginning to find recognition overseas. That would change in 1957, when in the space of ten months he would release two films,  The Seventh Seal  and  Wild Strawberries , that proved foundational for European intellectual, “art house”, cinema, exerting an enormous influence on everyone from Tarkovsky to Kubrick. \n Bergman had the idea for  Wild Strawberries  on an early morning drive which took him past his grandmother’s house. “What if you could make a film about this: that you just walk up in a realistic way and open a door, and walk into your childhood?” \n  Wild Strawberries  follows Professor Isak Borg (played by the veteran Swedish filmmaker Victor Sjostrom) as he journeys by car in the company of his daughter-in-law Marianne (Ingrid Thulin) to collect an award from his former university. The trip occasions a series of reminiscences and reveries, as the ageing Borg revisits the scenes of his youth and reflects on his unhappy marriage. It’s been described as the prototype for the road movie, and has been much imitated, not least by Woody Allen in films like  Deconstructing Harry  and  Stardust Memories,  and parodied too. In the last  Sight & Sound  Greatest Films poll, filmmakers as diferrent as Michael Moore, Asghar Farhadi and Walter Hill put this one in their top tens. \n  This event will go on sale in May.  \n  Sunday’s Pantheon screening will feature a 20-minute introduction and talkback  \n  Even now, after ten viewings, I want to see Wild Strawberries again, not for the story only, but for specific snatches of dialogue, specific images and the specific atmosphere which makes this film enter the soul with the evocative force of a play by Ibsen or Strindberg. \n  Roger Scruton",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/wild-strawberries/",
+      "callouts": [],
+      "format": "35mm",
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-08-15T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-08-17T17:50:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-vagabond",
+      "cinemaId": "viff",
+      "title": "Vagabond",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 105,
+      "runtimeFromPage": true,
+      "synopsis": "Sandrine Bonnaire was just 18 when Agnès Varda cast her as Mona, a runaway roughing it in rural France (Languedoc), living hand to mouth, taking oddjobs where she can, sleeping in a tent, hitching from town to town. We follow her slow descent over a harsh winter, and her interactions with several characters along the way (farmer labourers, delinquents, a caretaker), whom Varda also interviews as if this were a documentary. Although the story is grim, and Mona gives little away, the film’s dogged moral inquiry and compassion is deeply compelling. \n Born in Belgium, Agnès Varda started as a photographer in the 1950s and anticipated the nouvelle vague when she directed her first feature,  La Pointe Courte , in 1955. Subsequent films, including  Cleo de 5 a 7  (1962 — which was previously featured in the Pantheon series),  The Gleaners and I  (2000) and  Faces Places  (2017) established her as one of the pillars of European cinema, and often explored the hybridity between documentary and dramatic devices. \n  This event will go on sale in May.  \n  Sunday’s Pantheon screening will feature a 20-minute introduction by Mike Archibald, and a talkback  \n  What a film this is. Like so many of the greatest films, it tells us a very specific story, strong and unadorned, about a very particular person […] it is only many days later that we reflect that the story of the vagabond could also be the story of our lives: Although many have shared our time, how many have truly known us? \n  Roger Ebert   \n  It is the chronicle of a death foretold. An unmissable film from this great director. \n  Peter Bradshaw,  The Guardian    \n  This tough, memorable film reaches for our humanity with a force very few movies can muster. \n  Julie Salamon,  Wall Street Journal",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/vagabond/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-09-19T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-09-21T17:50:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-nostalgia-for-the-light",
+      "cinemaId": "viff",
+      "title": "Nostalgia for the Light",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 90,
+      "runtimeFromPage": true,
+      "synopsis": "A profoundly beautiful and poetic film that draws parallels between the nature of time, perception, memory — the very stuff of the cosmos itself. Chilean filmmaker Patricio Guzman spent most of his career in exile after the CIA-backed coup that overthrew Salvador Allende in 1973. In 2009 he returned to his country and to10,000 feet above sea level, the driest place on earth, the Atacama Desert, where astronomers from all over the world gather to observe the stars. The sky is so translucent that it allows them to see right to the boundaries of the universe. \n The Atacama is also a place where the harsh heat of the sun keeps human remains intact: those of Pre-Columbian mummies; 19th century explorers and miners; and the remains of political prisoners, “disappeared” by the Chilean army in the coup. So while astronomers examine the most distant and oldest galaxies, at the foot of the mountains, women, surviving relatives of the disappeared whose bodies were dumped here, search, even after a quarter century, for the remains of their loved ones, to reclaim their families’ histories. \n Melding the celestial quest of the astronomers and the earthly one of the women,  Nostalgia for the Light  is a gorgeous, moving, and deeply personal odyssey. \n  This event will go on sale in May.  \n  Sunday’s Pantheon screening will feature a 20-minute introduction and talkback  \n  The filmmaker’s masterpiece, an exquisitely filmed, poetically written meditation on how past and present fuse in humanity’s most unresolved questions. \n  Ann Hornaday,  Washington Post    \n  The film’s passionate insistence on remembrance lends it a moral as well as a metaphysical weight. Mr. Guzmn’s belief in eternal memory is an astounding leap of faith. \n  Stephen Holden,  New York Times    \n  Stunningly beautiful. I don’t know how you can put more into a film, or make one that’s more deeply moving. \n  Stuart Klawans,  The Nation",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/nostalgia-for-the-light/",
+      "callouts": [],
+      "format": null,
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-10-17T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-10-19T17:50:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "viff-city-lights",
+      "cinemaId": "viff",
+      "title": "City Lights",
+      "director": null,
+      "year": null,
+      "country": null,
+      "runtimeMinutes": 86,
+      "runtimeFromPage": true,
+      "synopsis": "City Lights , the most cherished film by Charlie Chaplin, is also his ultimate Little Tramp chronicle. The writer-director-star achieved new levels of grace, in both physical comedy and dramatic poignancy, with this silent tale of a lovable vagrant falling for a young blind woman who sells flowers on the street (a magical Virginia Cherrill) and mistakes him for a millionaire. Though this Depression-era smash was made after the advent of sound, Chaplin remained steadfast in his love for the expressive beauty of the pre-talkie form. The result was the epitome of his art and the crowning achievement of silent comedy.  Time  Magazine called it “the greatest film of any year,” while James Agee described its final shot as “the highest moment in movies.” \n In the first  Sight & Sound  poll, in 1952,  City Lights  came in #2 (behind  Bicycle Thieves ). In 2022, it placed at #36. \n  This event will go on sale in May.  \n  Sunday’s Pantheon screening will feature a 20-minute introduction and talkback  \n  If only one of Charles Chaplin’s films could be preserved,  City Lights  (1931) would come the closest to representing all the different notes of his genius. It contains the slapstick, the pathos, the pantomime, the effortless physical coordination, the melodrama, the bawdiness, the grace, and, of course, the Little Tramp—the character said, at one time, to be the most famous image on earth. \n  Roger Ebert",
+      "posterURL": null,
+      "detailURL": "https://viff.org/whats-on/city-lights/",
+      "callouts": [],
+      "format": "35mm",
+      "formatChecked": true,
+      "screenings": [
+        {
+          "start": "2027-11-21T11:00:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        },
+        {
+          "start": "2027-11-23T17:50:00",
+          "venue": "VIFF Centre - VIFF Cinema"
+        }
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14"
     }
   ],
-  "updatedAt": "2026-12-11T10:38:36+00:00"
+  "updatedAt": "2026-12-14T09:34:59+00:00"
 }
