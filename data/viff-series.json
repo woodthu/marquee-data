@@ -2218,9 +2218,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "david-lynch-film-studies",
@@ -3723,10 +3721,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "the-last-seduction",
@@ -4045,9 +4040,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "ghost-in-the-shell",
@@ -4371,7 +4364,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "la-confidential",
@@ -5793,7 +5787,7 @@
       "date_range": null,
       "meta_resolved": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261214",
+      "last_seen_live": "20261217",
       "backfill_walked": "20261116"
     },
     {
@@ -6838,8 +6832,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "innocent-sorcerors",
@@ -6858,8 +6851,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "the-ashes",
@@ -6916,8 +6908,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "the-birch-wood",
@@ -6936,8 +6927,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "the-wedding",
@@ -6956,8 +6946,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "the-promised-land",
@@ -6977,8 +6966,7 @@
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true,
-          "correction_swept": true,
-          "fetch_failed": true
+          "correction_swept": true
         },
         {
           "slug": "man-of-marble",
@@ -6998,8 +6986,7 @@
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true,
-          "correction_swept": true,
-          "fetch_failed": true
+          "correction_swept": true
         },
         {
           "slug": "rough-treatment",
@@ -7039,8 +7026,7 @@
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true,
-          "correction_swept": true,
-          "fetch_failed": true
+          "correction_swept": true
         },
         {
           "slug": "the-maids-of-wilko",
@@ -7096,8 +7082,7 @@
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true,
-          "correction_swept": true,
-          "fetch_failed": true
+          "correction_swept": true
         },
         {
           "slug": "katyn",
@@ -7113,13 +7098,12 @@
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true,
-          "correction_swept": true,
-          "fetch_failed": true
+          "correction_swept": true
         }
       ],
       "description": "Born in Poland in 1926, Andrzej Wajda was 13 when his country was overrun by Germany at the outbreak of the Second World War. Stalin\u2019s Red Army massacred thousands of Polish prisoners of war at Katyn in 1940 \u2014 including Andrzej\u2019s father. He joined the resistance at 16 in 1942 and witnessed the transportation of Jews to the death camps built on Polish soil. After the war he saw his country fall under totalitarian communist control, a Soviet satellite for the next four decades, and he was on the frontlines when dissidents stood up to demand democracy in the 1980s. Wajda reflected all these events in his work: more than 40 films between 1955 and 2016, many of them wrestling with the dominant narratives of the 20th Century: the push and pull between fascism and communism; freedom and totalitarianism; war and peace.",
       "meta_resolved": true,
-      "last_seen_live": "20261214",
+      "last_seen_live": "20261217",
       "showtimes_resolved": true
     },
     {
@@ -9273,9 +9257,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         }
       ],
       "hero_image": null,
@@ -10404,7 +10386,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "correction_swept": true
         },
         {
           "slug": "filipinana",
@@ -10521,12 +10504,13 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "correction_swept": true
         }
       ],
       "description": "As even the most avid moviegoer is forced to admit, you can\u2019t see everything. And who would want to, really? But our annual Best of\u2026 series is the perfect opportunity to catch up with the cream of the crop, those movies that stood out in 2026 \u2014 including, of course, a certain documentary that has had people talking since the trailer popped out in September, and which has broken all box office records since.",
       "meta_resolved": true,
-      "last_seen_live": "20261214",
+      "last_seen_live": "20261217",
       "showtimes_resolved": true
     },
     {
@@ -11924,9 +11908,7 @@
               "start": "2026-04-12T13:30:00",
               "venue": "VIFF Centre - VIFF Cinema"
             }
-          ],
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          ]
         }
       ],
       "backfill_walked": "20261116",
@@ -17556,10 +17538,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "yellow-letters",
@@ -17607,8 +17586,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "minotaur",
@@ -17680,9 +17658,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "all-of-a-sudden",
@@ -18083,7 +18059,7 @@
       ],
       "description": "Whether you missed a movie at VIFF, or want to give a title a second look, here\u2019s your chance. Catch these audience favourites as they return to the big screen.",
       "meta_resolved": true,
-      "last_seen_live": "20261214",
+      "last_seen_live": "20261217",
       "hero_image": null,
       "date_range": null,
       "showtimes_resolved": true,
@@ -19537,7 +19513,7 @@
       ],
       "description": "Michael van den Bos returns with a second four-week series of FRAMEWORK at 11:00 am on Monday mornings from January 18!\n\nIn a follow-up to the popular inaugural series, Michael revisits the cinema of Alfred Hitchcock, this time in glorious Technicolor, with masterworks from the late 1940s, 50s, 60s and culminating in the maestro\u2019s final (53rd!) film, Family Plot (1976). The series begins with Hitch\u2019s first colour film, the one-shot wonder Rope (1948), proceeds to the all-timer, Vertigo (1957), and then soars with his proto-disaster movie, The Birds (1963).\n\nMichael\u2019s illlustrated introductions will last approximately 30 minutes and there will be a talkback after the screening. The films will also get a repeat show in the Lochmaddy Studio without the talk.",
       "meta_resolved": true,
-      "last_seen_live": "20261214",
+      "last_seen_live": "20261217",
       "showtimes_resolved": true,
       "first_seen_wayback": "20261011173521",
       "last_seen_wayback": "20261101165439",
@@ -21688,8 +21664,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         }
       ],
       "hero_image": null,
@@ -22579,7 +22554,7 @@
           "title": "Challenges and Opportunities",
           "poster": "https://images.viff.org/uploads/2022/09/InternationalCoproduction.jpg?resize=150%2C150",
           "synopsis": "Producers\u2019 work is constantly evolving, and that requires being increasingly adaptable. Canada has the largest number of bilateral treaties in the world, which gives producers and filmmakers more opportunities to co-create and co-fund their projects. Join VIFF\u2019s recent and previous producers and directors as they explore their most recent international collaborations and share their experiences and advice. Presented by",
-          "wayback_ts": "20221003114825",
+          "wayback_ts": "20220928084107",
           "runtime_min": 60,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -23929,7 +23904,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-a-place-of-absence",
@@ -24091,7 +24067,7 @@
         {
           "slug": "viff26-kikuyu-land",
           "date_range": null,
-          "wayback_ts": "20260922055030",
+          "wayback_ts": "20261004020844",
           "screenings": [
             {
               "start": "2026-10-10T10:30:00",
@@ -25665,7 +25641,7 @@
       "meta_resolved": true,
       "desc_rewalked": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261214"
+      "last_seen_live": "20261217"
     },
     {
       "slug": "killer-dolls",
@@ -29614,8 +29590,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-pocket-mirror",
@@ -29781,7 +29756,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-strong-son",
@@ -29801,8 +29777,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-the-bryce-lee-story",
@@ -29847,8 +29822,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-still-night-burning-house",
@@ -32177,8 +32151,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-shame-and-money",
@@ -32254,8 +32227,7 @@
               "venue": "Fifth Avenue Cinema 19 Only"
             }
           ],
-          "correction_swept": true,
-          "fetch_failed": true
+          "correction_swept": true
         },
         {
           "slug": "viff26-linka-linka",
@@ -32279,9 +32251,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-la-gradiva",
@@ -32393,10 +32363,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-iron-boy",
@@ -32518,9 +32485,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-take-me-home",
@@ -32572,8 +32537,7 @@
               "venue": "VIFF Centre - VIFF Cinema"
             }
           ],
-          "correction_swept": true,
-          "fetch_failed": true
+          "correction_swept": true
         },
         {
           "slug": "viff26-nina-roza",
@@ -32634,7 +32598,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-nobodys-violence",
@@ -32749,8 +32714,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-afterpiece",
@@ -32953,7 +32917,7 @@
         {
           "slug": "viff26-no-good-men",
           "date_range": null,
-          "wayback_ts": "20260827104946",
+          "wayback_ts": "20260923094635",
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
@@ -35384,6 +35348,7 @@
           ],
           "date_range": null,
           "wayback_ts": "20260825220218",
+          "correction_swept": true,
           "fetch_failed": true
         },
         {
@@ -35400,6 +35365,7 @@
           ],
           "date_range": null,
           "wayback_ts": "20260825220218",
+          "correction_swept": true,
           "fetch_failed": true
         },
         {
@@ -35416,6 +35382,7 @@
           ],
           "date_range": null,
           "wayback_ts": "20260825220218",
+          "correction_swept": true,
           "fetch_failed": true
         },
         {
@@ -35432,6 +35399,7 @@
           ],
           "date_range": null,
           "wayback_ts": "20260825220218",
+          "correction_swept": true,
           "fetch_failed": true
         },
         {
@@ -35448,6 +35416,7 @@
           ],
           "date_range": null,
           "wayback_ts": "20260825220218",
+          "correction_swept": true,
           "fetch_failed": true
         },
         {
@@ -35464,6 +35433,7 @@
           ],
           "date_range": null,
           "wayback_ts": "20260825220218",
+          "correction_swept": true,
           "fetch_failed": true
         },
         {
@@ -35480,6 +35450,7 @@
           ],
           "date_range": null,
           "wayback_ts": "20260825220218",
+          "correction_swept": true,
           "fetch_failed": true
         },
         {
@@ -35496,6 +35467,7 @@
           ],
           "date_range": null,
           "wayback_ts": "20260825220218",
+          "correction_swept": true,
           "fetch_failed": true
         },
         {
@@ -35512,6 +35484,7 @@
           ],
           "date_range": null,
           "wayback_ts": "20260825220218",
+          "correction_swept": true,
           "fetch_failed": true
         },
         {
@@ -35528,6 +35501,7 @@
           ],
           "date_range": null,
           "wayback_ts": "20260825220218",
+          "correction_swept": true,
           "fetch_failed": true
         },
         {
@@ -35544,6 +35518,7 @@
           ],
           "date_range": null,
           "wayback_ts": "20260825220218",
+          "correction_swept": true,
           "fetch_failed": true
         },
         {
@@ -35571,12 +35546,13 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "correction_swept": true
         }
       ],
       "description": "On the third Sunday of each month, our Pantheon series spotlights the all-timers\u2026 Cinema that has withstood the test of time. The inspiration for this series is the poll compiled by Sight & Sound magazine every ten years since 1952, based on the top ten lists from thousands of film critics, academics and filmmakers across the world. The films in our series placed in the top 100 of that poll.\n\nEach film is presented with a 15-minute introduction by a film scholar, placing the film in its historical context and offering insights and observations for our audience to look out for.\n\nEach film gets a follow up repeat screening on Tuesday evening without the talk.\n\nIndividual Tickets $23",
       "meta_resolved": true,
-      "last_seen_live": "20261214",
+      "last_seen_live": "20261217",
       "hero_image": "https://images.viff.org/uploads/2025/12/MeetMeInStLouis.jpg?fit=1024%2C1024",
       "date_range": null,
       "showtimes_resolved": true,
@@ -36200,7 +36176,7 @@
         {
           "slug": "the-king-of-wuxia",
           "date_range": null,
-          "wayback_ts": "20221209095048",
+          "wayback_ts": "20220912002322",
           "title": "The King of Wuxia",
           "poster": "https://images.viff.org/uploads/2022/08/KingOfWuxia.jpg?resize=960%2C600&gravity",
           "synopsis": "International Premiere Lin Jing-Jie\u2019s doc is a detailed, deeply poignant tribute to one of history\u2019s great filmmakers. King Hu (1932-1997) was a consummate film artist\u2014a sure hand not only at directing, but also drawing, calligraphy, acting, and other arts. Lin assembles actors, choreographers, critics, scholars, producers, fellow directors, and others who knew and loved Hu; their tributes and analyses form a mosaic-like depiction. Part I is centred on Hu as an artist, with wide-ranging discussion of masterpieces like Dragon Inn (1967) and A Touch of Zen (1971). Cast and crew members reveal the master\u2019s grasp of film production in its many facets, while directors such as John Woo, Tsui Hark, and Ann Hui discuss the fully realized films. Part II is more biographical, taking us through a life which took Hu from China to Hong Kong, and Taiwan to California, where his unrealized final film was to be set. Lin\u2019s film is a beautiful tribute to a wonderful man, and a must-see for lovers of East Asian cinema. Presented by Media Partner Community Partner",
@@ -36503,9 +36479,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-james-mcneill-whistler",
@@ -38254,7 +38228,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "et-the-extra-terrestrial",
@@ -38454,7 +38429,7 @@
       ],
       "first_seen_wayback": "20230626015618",
       "last_seen_wayback": "20241003223342",
-      "last_seen_live": "20261214",
+      "last_seen_live": "20261217",
       "description": "Relaxed Screenings are open to anyone who could benefit from a more casual, supportive and laid-back experience.\n\nThis includes parents with small children, people with sensory and/or processing disabilities, people who identify as Neurodivergent, people with disabilities, and more. Reduced sound levels and less patrons make this a good introductory experience for first-time cinemagoers.\n\nWe don\u2019t want the cost of tickets to hinder your ability to attend. Pay what you can, from $0 to $20. We look forward to welcoming you to the VIFF Centre.\n\nPresented by",
       "meta_resolved": true,
       "hero_image": "https://images.viff.org/uploads/2024/10/Wallace-Gromit.jpg?resize=960%2C600&gravity",
@@ -38651,7 +38626,7 @@
       ],
       "description": "The Consulate General of Romania in Vancouver proudly present the second edition of the Romanian Film Festival in Vancouver, taking place December 1-3, 2026, with special Romanian National Day screenings on December 1.\n\nThis year, along with notable new Romanian films, the festival will also include two outstanding movies by Romanian-Canadian filmmakers: Mihnea (Dec 2) and Virgins by Choice (Dec 3). The opening film on Dec 1 is a biopic of one of Romania\u2019s most acclaimed musicians, directed by his son, and featuring an international cast including John Malkovich and Miranda Richardson, The Yellow Tie .\n\nAll films in this series are free to the general public. Reserve your seat through viff.org for guaranteed entry.",
       "meta_resolved": true,
-      "last_seen_live": "20261214",
+      "last_seen_live": "20261217",
       "showtimes_resolved": true
     },
     {
@@ -39952,7 +39927,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-school-for-defectors",
@@ -40034,7 +40010,9 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true,
+          "fetch_failed_definitive": true
         },
         {
           "slug": "viff26-man-motion-rick-hansen-story",
@@ -40091,7 +40069,7 @@
         {
           "slug": "viff26-nowhere-to-lay-my-eyes",
           "date_range": null,
-          "wayback_ts": "20260917142606",
+          "wayback_ts": "20260930205647",
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
@@ -40170,8 +40148,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-yugo-goes-to-america",
@@ -41716,7 +41693,8 @@
               "venue": "Vancouver Playhouse"
             }
           ],
-          "correction_swept": true
+          "correction_swept": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-the-beloved",
@@ -41818,8 +41796,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-whatcha-want",
@@ -41901,7 +41878,7 @@
               "venue": "Vancouver Playhouse"
             }
           ],
-          "wayback_ts": "20261015100029",
+          "wayback_ts": "20261004020321",
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
@@ -41928,7 +41905,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-your-mother-your-mother-your-mother",
@@ -41985,7 +41963,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-all-of-a-sudden",
@@ -42028,7 +42007,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-coward",
@@ -42090,7 +42070,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-look-back",
@@ -46114,7 +46095,7 @@
       ],
       "description": "Movie theatres usually discourage talking but our latest series is designed to encourage it \u2014 before and after (not during) the show. Created for cinema-loving Seniors, Talking Pictures offers audience-friendly festival films, refreshments, and an open invitation to chat about our shared experience of the movie.\n\nJoin us once a month at 11:00 am, at the most comfortable theatre in the city, the VIFF Centre.\n\nTickets are just $12. Bring a buddy and get two for $20!",
       "meta_resolved": true,
-      "last_seen_live": "20261214",
+      "last_seen_live": "20261217",
       "hero_image": null,
       "date_range": null,
       "showtimes_resolved": true,
@@ -48280,7 +48261,7 @@
       ],
       "description": "Welcome back to the new Vancouver Spanish Film Festival: seven days, 15 films, several of them North American and/or Canadian premieres, and more Goya Award-winners than we can count.\n\nHighlights this year include a delightful divorce comedy from Cesc Gay (whose last film was remade as The Invite ), My Friend Eva ; multiple award-winner Sundays (Domingos), and the thrilling flamenco documentary, Flamenco Sketches , paired with a live flamenco exhibition from our friends at Flamenco Rosario. Our Opening Night Gala attraction is a civil war farce, The Dinner , which comes with a serving of paella and a wine tasting after the screening. And we\u2019re delighted to present a sidebar honouring the great actor Javier Bardem, with three of his old movies ( The Good Boss , Everybody Knows , and Before Night Falls ) screening along with his new film, The Beloved .\n\nDive in \u2014 the water\u2019s lovely!",
       "meta_resolved": true,
-      "last_seen_live": "20261214",
+      "last_seen_live": "20261217",
       "showtimes_resolved": true
     },
     {
@@ -56038,7 +56019,7 @@
       "meta_resolved": true,
       "desc_rewalked": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261214"
+      "last_seen_live": "20261217"
     },
     {
       "slug": "viff-2024",
@@ -59379,7 +59360,7 @@
       "backfill_walked": "20261116",
       "showtimes_resolved": true,
       "description": "Enjoy great movies at the luxurious VIFF Centre, one of the best cinemas in Vancouver and home to the Vancouver International Film Festival.",
-      "last_seen_live": "20261214",
+      "last_seen_live": "20261217",
       "hero_image": null,
       "date_range": null,
       "meta_resolved": true,
@@ -60833,8 +60814,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-camp-miasma-talk",
@@ -60850,8 +60830,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-mark-mothersbaugh-talk",
@@ -60921,13 +60900,12 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         }
       ],
       "first_seen_wayback": "20220928083612",
       "last_seen_wayback": "20230930222331",
-      "last_seen_live": "20261214",
+      "last_seen_live": "20261217",
       "description": "From creators and showrunners to directors, writers, producers, and craftspeople, VIFF Talks draw from a finely curated group of key creatives. Whether they\u2019re responsible for critically acclaimed films or groundbreaking TV series, they provide a treasure trove of information and inspiration for fellow creators, filmmakers, industry professionals, and, of course, fans of their work.",
       "meta_resolved": true,
       "hero_image": "https://images.viff.org/uploads/2023/01/DeborahScottVIFF2022.png?resize=960%2C600&gravity",
@@ -62087,7 +62065,7 @@
       "meta_resolved": true,
       "desc_rewalked": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261214"
+      "last_seen_live": "20261217"
     },
     {
       "slug": "viff25-panorama",
@@ -63449,7 +63427,7 @@
       "showtimes_resolved": true,
       "description": "As the chaos and heaviness of the world crisscross our circuits, filmmakers process our collective urgency by way of metaphor and poetics, using the short form to provide much needed grace. Difficult subjects are padded by recurring themes of kinship, faith, and the body, as we grasp for solidarity and resistance. The cozy compositions found in this year\u2019s Short Forum offer a humble embrace through which to recharge our spirit.",
       "meta_resolved": true,
-      "last_seen_live": "20261214",
+      "last_seen_live": "20261217",
       "hero_image": null,
       "date_range": null,
       "desc_rewalked": true
@@ -64659,7 +64637,7 @@
       "meta_resolved": true,
       "desc_rewalked": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261214"
+      "last_seen_live": "20261217"
     },
     {
       "slug": "viff25-spectrum",
