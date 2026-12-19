@@ -18542,7 +18542,7 @@
         }
       ],
       "firstSeen": "2026-06-12",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -27956,7 +27956,7 @@
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -31092,7 +31092,7 @@
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -32836,7 +32836,7 @@
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -46844,7 +46844,8 @@
         },
         {
           "start": "2026-12-19T15:30:00",
-          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+          "missingSince": "2026-12-19T14:57:46"
         },
         {
           "start": "2026-12-20T13:50:00",
@@ -46864,7 +46865,7 @@
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -60388,7 +60389,7 @@
         }
       ],
       "firstSeen": "2026-06-15",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -97019,7 +97020,7 @@
         }
       ],
       "firstSeen": "2026-06-13",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "formatChecked": true
     },
     {
@@ -102590,7 +102591,7 @@
         }
       ],
       "firstSeen": "2026-08-07",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -104738,7 +104739,7 @@
         }
       ],
       "firstSeen": "2026-08-28",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-julio-avila-cuban-band-mambo-kings-live",
@@ -111277,7 +111278,7 @@
         }
       ],
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -111421,7 +111422,7 @@
         }
       ],
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -111549,7 +111550,7 @@
         }
       ],
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -112093,7 +112094,7 @@
         }
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "formatChecked": true,
       "runtimeFromPage": true
     },
@@ -113409,7 +113410,7 @@
         }
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-akashi",
@@ -113464,7 +113465,7 @@
         }
       ],
       "firstSeen": "2026-10-27",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "runtimeFromPage": true
     },
     {
@@ -113908,7 +113909,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "runtimeFromPage": true
     },
     {
@@ -113936,7 +113937,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "runtimeFromPage": true
     },
     {
@@ -113960,7 +113961,7 @@
         }
       ],
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "runtimeFromPage": true
     },
     {
@@ -114595,7 +114596,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-kieslowski-documentaries",
@@ -114617,7 +114618,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-camera-buff",
@@ -114643,7 +114644,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-gunvor-nelson-program-two",
@@ -114667,7 +114668,7 @@
         }
       ],
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-i-swear",
@@ -114689,7 +114690,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-day-beach",
@@ -114721,7 +114722,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-misfits",
@@ -114753,7 +114754,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-blind-chance",
@@ -114779,7 +114780,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-three-colours-blue",
@@ -114805,7 +114806,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-tales-hoffmann",
@@ -114837,7 +114838,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-rex-dinosaurs-story",
@@ -114861,7 +114862,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-no-end",
@@ -114883,7 +114884,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-three-colours-white",
@@ -114909,7 +114910,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-piano",
@@ -114941,7 +114942,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-short-film-about-love",
@@ -114967,7 +114968,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-the-yellow-tie",
@@ -115228,10 +115229,22 @@
         {
           "start": "2027-01-04T17:45:00",
           "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-15T14:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-16T17:30:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-19T16:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-the-cycle-of-love",
@@ -115383,7 +115396,8 @@
         },
         {
           "start": "2026-12-23T18:00:00",
-          "venue": "holding-venue-festival-build"
+          "venue": "holding-venue-festival-build",
+          "missingSince": "2026-12-19T14:57:46"
         },
         {
           "start": "2026-12-24T14:20:00",
@@ -115431,7 +115445,7 @@
         }
       ],
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-the-friends-house-is-here",
@@ -115468,10 +115482,22 @@
         {
           "start": "2026-12-20T15:45:00",
           "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-15T16:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-16T13:20:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
+        },
+        {
+          "start": "2027-01-19T20:00:00",
+          "venue": "VIFF Centre - Lochmaddy Studio Theatre"
         }
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-high-ground",
@@ -115506,11 +115532,6 @@
           "venue": "VIFF Centre - Lochmaddy Studio Theatre"
         },
         {
-          "start": "2026-12-16T17:50:00",
-          "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-          "missingSince": "2026-12-16T17:15:47"
-        },
-        {
           "start": "2026-12-16T20:00:00",
           "venue": "VIFF Centre - Lochmaddy Studio Theatre"
         }
@@ -115542,7 +115563,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-three-colours-red",
@@ -115568,7 +115589,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-morvern-callar",
@@ -115596,7 +115617,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-marketa-lazarova",
@@ -115628,7 +115649,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-dekalog",
@@ -115666,7 +115687,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-blue-heron",
@@ -115694,7 +115715,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-you-can-see-everything",
@@ -115722,7 +115743,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-fatherland",
@@ -115750,7 +115771,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-the-invite",
@@ -115778,7 +115799,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-the-rivals-of-amziah-king",
@@ -115806,7 +115827,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-teenage-sex-death-camp-miasma",
@@ -115834,7 +115855,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-obsession",
@@ -115862,7 +115883,7 @@
         }
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-5-centimeters-per-second-live",
@@ -115922,7 +115943,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-5-centimeters-per-second-anime",
@@ -115966,7 +115987,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-away",
@@ -116026,7 +116047,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-your-name",
@@ -116070,7 +116091,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-to-hold-a-mountain",
@@ -116118,7 +116139,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-rope",
@@ -116146,7 +116167,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-the-birds",
@@ -116174,7 +116195,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-family-plot",
@@ -116202,7 +116223,7 @@
         }
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-fifi-howls-happiness",
@@ -116224,7 +116245,7 @@
         }
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-behjat-sadr-time-suspended",
@@ -116310,7 +116331,7 @@
         }
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-arvind-ramdas-connections-quartet-live",
@@ -116359,7 +116380,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-innocente",
@@ -116391,7 +116412,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-new-york-new-york",
@@ -116423,7 +116444,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-f-for-fake",
@@ -116455,7 +116476,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-goodbye-south-goodbye",
@@ -116491,7 +116512,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-day-she-returns",
@@ -116523,7 +116544,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-cache",
@@ -116555,7 +116576,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-seventh-continent",
@@ -116581,7 +116602,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-king-mockingbird",
@@ -116603,7 +116624,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-bennys-video",
@@ -116629,7 +116650,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-three-paths-lake",
@@ -116653,7 +116674,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-recovery-channel",
@@ -116677,7 +116698,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-lemmings",
@@ -116713,7 +116734,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-rebellion",
@@ -116737,7 +116758,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-71-fragments",
@@ -116763,7 +116784,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-haruspex",
@@ -116787,7 +116808,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-autochtonies-ameriques",
@@ -116809,7 +116830,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-story-yanagawa-waterways",
@@ -116839,7 +116860,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-castle",
@@ -116865,7 +116886,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-gauche-cellist",
@@ -116887,7 +116908,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-funny-games",
@@ -116913,7 +116934,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-grave-fireflies",
@@ -116947,7 +116968,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-cutting-rocks",
@@ -116969,7 +116990,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-blissfully-yours",
@@ -117001,7 +117022,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-funny-games-us",
@@ -117023,7 +117044,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-white-ribbon",
@@ -117053,7 +117074,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-time-wolf",
@@ -117076,10 +117097,14 @@
         {
           "start": "2027-02-08T18:30:00",
           "venue": "The Cinematheque"
+        },
+        {
+          "start": "2027-02-21T20:30:00",
+          "venue": "The Cinematheque"
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-renoir-love",
@@ -117103,7 +117128,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-bitter-christmas",
@@ -117139,7 +117164,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-paper-tiger",
@@ -117171,7 +117196,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-wicker",
@@ -117207,7 +117232,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-my-friend-eva",
@@ -117235,7 +117260,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-flowers-for-antonio",
@@ -117263,7 +117288,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-the-dinner",
@@ -117291,7 +117316,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-the-portuguese-house",
@@ -117319,7 +117344,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-i-play-rocky",
@@ -117355,7 +117380,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-the-beloved",
@@ -117379,7 +117404,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-club-kid",
@@ -117415,7 +117440,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-los-tigres",
@@ -117443,7 +117468,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-strange-river",
@@ -117471,7 +117496,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-sundays",
@@ -117495,7 +117520,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-dance-of-the-living",
@@ -117523,7 +117548,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-decorado",
@@ -117547,7 +117572,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-everybody-knows",
@@ -117575,7 +117600,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-fjord",
@@ -117607,7 +117632,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-before-night-falls",
@@ -117635,7 +117660,7 @@
         }
       ],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-only-yesterday",
@@ -117661,7 +117686,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-missing-light-gaza",
@@ -117685,7 +117710,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-coyote-vs-acme",
@@ -117721,7 +117746,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-shaun-sheep-beast-mossy-bottom",
@@ -117753,7 +117778,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-my-night-at-mauds",
@@ -117785,7 +117810,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-de-gaulle-resistance-part-1",
@@ -117813,7 +117838,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-de-gaulle-liberte-part-2",
@@ -117841,7 +117866,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-chimes-at-midnight",
@@ -117869,7 +117894,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-some-like-it-hot",
@@ -117897,7 +117922,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-z",
@@ -117925,7 +117950,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-spring-in-a-small-town",
@@ -117953,7 +117978,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-werckmeister-harmonies",
@@ -117981,7 +118006,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-a-man-escaped",
@@ -118009,7 +118034,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-daughters-of-the-dust",
@@ -118037,7 +118062,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-wild-strawberries",
@@ -118065,7 +118090,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-vagabond",
@@ -118093,7 +118118,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-nostalgia-for-the-light",
@@ -118121,7 +118146,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "viff-city-lights",
@@ -118149,7 +118174,7 @@
         }
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "cinematheque-2026-my-neighbours-yamadas",
@@ -118166,17 +118191,83 @@
       "format": "DCP",
       "screenings": [
         {
+          "start": "2026-02-20T20:40:00",
+          "venue": "The Cinematheque"
+        },
+        {
           "start": "2027-02-10T18:30:00",
           "venue": "The Cinematheque"
         },
         {
-          "start": "2026-02-20T20:40:00",
+          "start": "2027-02-20T20:40:00",
           "venue": "The Cinematheque"
         }
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "cinematheque-2026-pom-poko",
+      "cinemaId": "cinematheque",
+      "title": "Pom Poko",
+      "director": "Takahata Isao",
+      "year": 1994,
+      "country": "Japan",
+      "runtimeMinutes": 119,
+      "synopsis": "Spectacular, at times silly, and strikingly clear about how little humans know about the intelligence of forest-dwellers, Pom Poko is a key transitional work for Takahata Isao, and a boundlessly inventive work of animation.",
+      "posterURL": "https://thecinematheque.ca/assets/images/films/_small169/PomPoko-1.jpg",
+      "detailURL": "https://thecinematheque.ca/films/2026/pom-poko",
+      "callouts": [],
+      "format": "DCP",
+      "screenings": [
+        {
+          "start": "2027-02-10T20:45:00",
+          "venue": "The Cinematheque"
+        },
+        {
+          "start": "2027-02-13T15:30:00",
+          "venue": "The Cinematheque"
+        },
+        {
+          "start": "2026-02-28T20:45:00",
+          "venue": "The Cinematheque"
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "cinematheque-2026-my-brothers-wedding",
+      "cinemaId": "cinematheque",
+      "title": "My Brother’s Wedding",
+      "director": "Charles Burnett",
+      "year": 1983,
+      "country": null,
+      "runtimeMinutes": 81,
+      "synopsis": "Shot on 35mm ends and cast with nonprofessionals, My Brother’s Wedding is spiked with unsentimental lyricism as it draws a network of connections around Pierce (Everett Silas), an unemployed man, no longer “young,” with a chip on his shoulder.",
+      "posterURL": "https://thecinematheque.ca/assets/images/films/_small169/MyBrothersWedding-6.jpg",
+      "detailURL": "https://thecinematheque.ca/films/2026/my-brothers-wedding",
+      "callouts": [
+        "New Restoration"
+      ],
+      "format": "DCP",
+      "screenings": [
+        {
+          "start": "2027-02-11T18:30:00",
+          "venue": "The Cinematheque"
+        },
+        {
+          "start": "2027-02-19T18:30:00",
+          "venue": "The Cinematheque"
+        },
+        {
+          "start": "2026-02-23T20:30:00",
+          "venue": "The Cinematheque"
+        }
+      ],
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19"
     }
   ],
-  "updatedAt": "2026-12-17T01:15:47+00:00"
+  "updatedAt": "2026-12-19T22:57:46+00:00"
 }
