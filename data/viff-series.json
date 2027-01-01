@@ -2180,9 +2180,7 @@
               "venue": "VIFF Centre - Studio Theatre"
             }
           ],
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "fluorescent-desert-film-studies",
@@ -2259,9 +2257,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "american-animation-film-studies",
@@ -3282,9 +3278,7 @@
           "poster": "https://images.viff.org/uploads/2026/05/MamboKings.jpg?resize=960%2C600&gravity",
           "synopsis": "Feel the heat! Tonight is a night to shake your booty in the best seats in town as we combine a live set of exhilarating Cuban music with a rediscovered 90s barnstormer of a movie starring Latin heartthrobs Armand Assante and Antonio Banderas alongside the likes of Tito Puente and Celia Cruz. The Julio Avila Cuban Band is a powerhouse ensemble bringing the infectious rhythms and rich traditions of Cuban music to the West Coast. Led by bassist, vocalist, and composer Julio Avila, the group combines musical excellence with deep cultural authenticity. Each member, most of whom hail from Cuba, contributes world-class talent on vocals, horns, percussion, and keys, creating a vibrant, rich sound. Together, they perform a dynamic mix of salsa, son, merengue, cumbia, and bachata, captivating audiences with irresistible energy and rhythm. Formed in Vancouver in 2015, the band quickly became a local favourite, celebrated for electrifying live performances and a strong commitment to preserving and sharing Cuban musical heritage. Whether performing at festivals, concerts, or community events, the Julio Avila Cuban Band delivers an unforgettable experience that gets people dancing and fills hearts with joy. This is Cuban music at its finest \u2013 alive, passionate, and deeply soulful. About the film: The Mambo Kings (Arne Glimcher, 1992, 104 min) Armand Assante and Antonio Banderas (in his American movie debut) play brothers, Cuban musicians exiled in the 1950s New York City, trying to get their lives back on track. Based on the Pulitzer prize winning novel, The Mambo Kings Play Songs of Love, by Oscar Hijuelos. Band Members Julio Avila \u2013 bass, vocals Ernesto Benitez \u2013 keyboards Hector Ramos \u2013 congas Julio Orlando Avila \u2013 saxophone, clarinet, flute Isidora Basanovic \u2013 vocals, minor percussion Hamilton Feraud \u2013 vocals, minor percussion Reinaldo Burgues \u2013 vocals, minor percussion",
           "runtime_min": 234,
-          "featured_film": "The Mambo Kings",
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film": "The Mambo Kings"
         },
         {
           "slug": "the-silence-of-the-lambs",
@@ -4046,10 +4040,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "ghost-in-the-shell",
@@ -4373,8 +4364,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "la-confidential",
@@ -5796,7 +5786,7 @@
       "date_range": null,
       "meta_resolved": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261229",
+      "last_seen_live": "20261231",
       "backfill_walked": "20261116"
     },
     {
@@ -6899,8 +6889,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "landscape-after-the-battle",
@@ -6957,8 +6946,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "the-promised-land",
@@ -6999,8 +6987,7 @@
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true,
-          "correction_swept": true,
-          "fetch_failed": true
+          "correction_swept": true
         },
         {
           "slug": "rough-treatment",
@@ -7041,7 +7028,8 @@
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true,
-          "correction_swept": true
+          "correction_swept": true,
+          "fetch_failed": true
         },
         {
           "slug": "the-maids-of-wilko",
@@ -7057,8 +7045,7 @@
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true,
-          "correction_swept": true,
-          "fetch_failed": true
+          "correction_swept": true
         },
         {
           "slug": "danton",
@@ -7098,8 +7085,7 @@
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true,
-          "correction_swept": true,
-          "fetch_failed": true
+          "correction_swept": true
         },
         {
           "slug": "katyn",
@@ -7120,7 +7106,7 @@
       ],
       "description": "Born in Poland in 1926, Andrzej Wajda was 13 when his country was overrun by Germany at the outbreak of the Second World War. Stalin\u2019s Red Army massacred thousands of Polish prisoners of war at Katyn in 1940 \u2014 including Andrzej\u2019s father. He joined the resistance at 16 in 1942 and witnessed the transportation of Jews to the death camps built on Polish soil. After the war he saw his country fall under totalitarian communist control, a Soviet satellite for the next four decades, and he was on the frontlines when dissidents stood up to demand democracy in the 1980s. Wajda reflected all these events in his work: more than 40 films between 1955 and 2016, many of them wrestling with the dominant narratives of the 20th Century: the push and pull between fascism and communism; freedom and totalitarianism; war and peace.",
       "meta_resolved": true,
-      "last_seen_live": "20261229",
+      "last_seen_live": "20261231",
       "showtimes_resolved": true
     },
     {
@@ -7422,10 +7408,7 @@
               "start": "2023-07-01T14:00:00",
               "venue": "VIFF Centre - Vancity Theatre"
             }
-          ],
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          ]
         },
         {
           "slug": "9-to-5",
@@ -7829,7 +7812,7 @@
           "title": "CUT LOOSE! Fame, Flashdance, Footloose and the Musicals of the 1980s",
           "poster": "https://images.viff.org/uploads/2023/05/CutLoose_1920px.jpg?resize=960%2C600&gravity",
           "language": "English",
-          "wayback_ts": "20230701190957",
+          "wayback_ts": "20230619052724",
           "synopsis": "Like an awesome \u201980s mixtape, the movie musicals of that era exploded with an eccentric blast of eclectic styles. From provocative new spins on the traditional musical form, adaptations of Broadway shows and comic strips, to the kinetically punchy images and infectious pop sounds of MTV\u2019s music video influence, classic film scholar MICHAEL VAN DEN BOS goes back to the eighties for a retro revue clip show of that decade\u2019s big screen song and dance. Get ready to cut loose for foot loose fun! What a feeling . . . you\u2019ll have the time of your life! Media Partner",
           "runtime_min": 120,
           "screenings_resolved": true,
@@ -7848,7 +7831,7 @@
           "date_range": "Sep 28 \u2013 Oct 8 2023",
           "title": "How & Why 80s Blockbusters Look Like They Do",
           "poster": "https://images.viff.org/uploads/2023/06/Talks_LightingTheWay.jpg?resize=960%2C600&gravity",
-          "wayback_ts": "20230626015610",
+          "wayback_ts": "20230705215908",
           "synopsis": "When we think of the cinema of the 1980s, we think of the spotlights from the floating billboards in Blade Runner; the warm, cozy lamps of Elliott\u2019s bedroom in E.T.; the blazing summer sunlight of Do the Right Thing. Indelible visual moments like these didn\u2019t emerge from nothing: they arose from decades of development (and heated debate!) by Hollywood\u2019s cinematographers. In this presentation, cinematographer and professor Devan Scott will delve into the way in which the blockbusters of the 1980s became a battleground of visual ideas waged over one question: \u201cHow should we light our movies?\u201d Media Partner",
           "screenings": [
             {
@@ -8209,7 +8192,7 @@
             }
           ],
           "screenings_resolved": true,
-          "wayback_ts": "20230714112900",
+          "wayback_ts": "20230705215951",
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true
@@ -8725,7 +8708,7 @@
         {
           "slug": "ferris-buellers-day-off",
           "date_range": "Sep 28 \u2013 Oct 8 2023",
-          "wayback_ts": "20230728074836",
+          "wayback_ts": "20230626015602",
           "title": "Ferris Bueller's Day Off",
           "poster": "https://images.viff.org/uploads/2023/06/FerrisBuellersDayOff.jpg?resize=960%2C600&gravity",
           "director": "John Hughes",
@@ -9258,9 +9241,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "mash-potato-time-film-studies",
@@ -10540,7 +10521,7 @@
       ],
       "description": "As even the most avid moviegoer is forced to admit, you can\u2019t see everything. And who would want to, really? But our annual Best of\u2026 series is the perfect opportunity to catch up with the cream of the crop, those movies that stood out in 2026 \u2014 including, of course, a certain documentary that has had people talking since the trailer popped out in September, and which has broken all box office records since.",
       "meta_resolved": true,
-      "last_seen_live": "20261229",
+      "last_seen_live": "20261231",
       "showtimes_resolved": true
     },
     {
@@ -11884,7 +11865,9 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true,
+          "fetch_failed_definitive": true
         },
         {
           "slug": "boxcutter",
@@ -12936,7 +12919,7 @@
           "poster": "https://images.viff.org/uploads/2024/07/CreatingColour1.jpg?resize=960%2C600&gravity",
           "director": "Various",
           "country": "Various",
-          "wayback_ts": "20240731215828",
+          "wayback_ts": "20240731092533",
           "synopsis": "Across five Monday afternoons, cinematographer, film colourist and educator Devan Scott will illuminate the distinctive ways in which filmmakers have created mood and meaning through the manipulation of colour. Each 40-minute talk will examine a different colour process \u2013 including lighting, tinting, production design \u2013 within its historical context, and exploring its aesthetic, artistic and storytelling attributes. This introductory talk will incorporate a curated program of colour-tinted silent and experimental short films. Color in cinema did not begin with color film stock but with techniques such as dye-bath tinting and toning and the hand-painting of individual film frames: tools which allowed filmmakers to impart color palettes onto monochromatic images. We\u2019ll investigate how filmmakers such as Georges M\u00e9li\u00e8s and F.W. Murnau used these techniques to develop codes of representation, and how later filmmakers like Stan Brakhage leveraged them for experimental purposes. Devan Scott is a graduate of Simon Fraser University\u2019s film program and has worked as a cinematographer, colourist, and director for ten years. As a cinematographer, his work has screened around the world at the Toronto International Film Festival, Locarno Film Festival, Clermont Short Film Festival, and Busan International Film Festival among many others. As a colourist, his clients have included Google, Film Boldly, the Vancouver Canucks, the NFB, Wondershare, and Global Media. Devan is also an experienced educator, at UBC and other institutions, and has lectured regularly at the VIFF Centre. His podcast, How Would Lubitsch Do It? has found international acclaim.",
           "runtime_min": 100,
           "screenings_resolved": true,
@@ -13075,7 +13058,7 @@
           "title": "Mystery Movie",
           "poster": "https://images.viff.org/uploads/2022/06/VIFFDefault.jpg?resize=150%2C150",
           "country": "USA",
-          "wayback_ts": "20220810233307",
+          "wayback_ts": "20220720194547",
           "synopsis": "Thursdays through July and August, as a sidebar to our Ragged Glory: Summer in the 70s series, we\u2019re casting a (private) eye on crime thrillers, detectives, mystery and suspense. And we\u2019re setting the scene with a mystery of our own: a secret screening of a 1970s film of this type. We\u2019re not going to tell you what it is, but if you like playing detective, then you will certainly enjoy this fiendishly clever murder yarn, featuring several big 70s stars, and which deserves to be much better known than it is. Other films lined up for Thursday night Crime Scenes: Thurs July 28: Elliott Gould as Philip Marlowe in Robert Altman\u2019s The Long Goodbye and Jack Nicholson as JJ Gittes in Chinatown Thurs Aug 4: Gene Hackman in Arthur Penn\u2019s Night Moves and Robert Mitchum in The Yakuza, directed by Sidney Pollack Thurs Aug 11: Warren Beatty in The Parallax View; John Cassavetes and Peter Falk in Mikey and Nicky; Robert De Niro in Taxi Driver Thurs Aug 18: Art Carney and Lily Tomlin in The Late Show, directed by Robert Benton Thurs Aug 25: Ben Gazzara in John Cassavetes\u2019 The Killing of a Chinese Bookie and in Peter Bogdanovich\u2019s Saint Jack",
           "runtime_min": 120,
           "screenings_resolved": true,
@@ -13290,7 +13273,7 @@
         {
           "slug": "james-baldwin-abroad",
           "date_range": "Sep 28 \u2013 Oct 8 2023",
-          "wayback_ts": "20230216000858",
+          "wayback_ts": "20230216070858",
           "title": "Istanbul - Paris - London",
           "poster": "https://images.viff.org/uploads/2023/01/JamesBaldwinAbroad.jpg?resize=150%2C150",
           "language": "English",
@@ -13553,9 +13536,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "boxcutter",
@@ -17854,8 +17835,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "nuisance-bear-reframe",
@@ -18382,7 +18362,7 @@
       ],
       "description": "Whether you missed a movie at VIFF, or want to give a title a second look, here\u2019s your chance. Catch these audience favourites as they return to the big screen.",
       "meta_resolved": true,
-      "last_seen_live": "20261229",
+      "last_seen_live": "20261231",
       "hero_image": null,
       "date_range": null,
       "showtimes_resolved": true,
@@ -19836,7 +19816,7 @@
       ],
       "description": "Michael van den Bos returns with a second four-week series of FRAMEWORK at 11:00 am on Monday mornings from January 18!\n\nIn a follow-up to the popular inaugural series, Michael revisits the cinema of Alfred Hitchcock, this time in glorious Technicolor, with masterworks from the late 1940s, 50s, 60s and culminating in the maestro\u2019s final (53rd!) film, Family Plot (1976). The series begins with Hitch\u2019s first colour film, the one-shot wonder Rope (1948), proceeds to the all-timer, Vertigo (1957), and then soars with his proto-disaster movie, The Birds (1963).\n\nMichael\u2019s illlustrated introductions will last approximately 30 minutes and there will be a talkback after the screening. The films will also get a repeat show in the Lochmaddy Studio without the talk.",
       "meta_resolved": true,
-      "last_seen_live": "20261229",
+      "last_seen_live": "20261231",
       "showtimes_resolved": true,
       "first_seen_wayback": "20261011173521",
       "last_seen_wayback": "20261101165439",
@@ -22838,7 +22818,7 @@
           "date_range": "29 Sep \u2013 9 Oct 2022",
           "title": "The Filmmaker's Influence in the Time of Climate Change",
           "poster": "https://images.viff.org/uploads/2022/09/ReelGreenClimatStorytelling.jpg?resize=150%2C150",
-          "wayback_ts": "20221003124327",
+          "wayback_ts": "20220928083849",
           "synopsis": "Canada\u2019s motion picture industry is taking the lead on green initiatives through production practices and reducing carbon emissions. Meet filmmakers who are using their roles to cultivate and tell stories on screen with underlying themes of environmental sustainability. This panel takes you through implementing intersectional climate themes from the early stages of development and the influence subject matter has over audiences. Presented by",
           "screenings": [
             {
@@ -23480,7 +23460,7 @@
         {
           "slug": "viff24-ar-rahman",
           "date_range": null,
-          "wayback_ts": "20240828205440",
+          "wayback_ts": "20240909011511",
           "title": "Stories and Music from His Career",
           "poster": "https://images.viff.org/uploads/2024/08/Live_ARRahman_Promo-14.jpg?resize=960%2C600&gravity",
           "synopsis": "For one night only on October 5, two-time Oscar-winning composer and songwriter A.R. Rahman will join the Vancouver Symphony Orchestra and the Vancouver International Film Festival for An Evening with A.R. Rahman: Stories and Music from His Career. The international superstar will provide a keynote and performance with the VSO at the Orpheum, with music spanning his legendary career composing for some of Hollywood and Bollywood\u2019s biggest hits. This special concert presented by the VSO and VIFF is part of an exciting new collaboration between the two organizations that celebrates the connection between music and film. Reaching international acclaim in 2008 with his score for Slumdog Millionaire, A.R. Rahman\u2019s live performance will be a celebration of sound and emotion. His works are notable for their seamless cultural integration of Eastern classical music with electronic music sounds, world music genres, and traditional orchestral arrangements. A marquee event of VIFF and a highlight of the VSO season, An Evening with A.R. Rahman will share his life\u2019s journey with fans through a new and custom-made presentation that blends storytelling and song. The legendary artist will invite audiences behind the scenes of his greatest works, sharing insights into his process and stories from his remarkable career. He will also perform segments of his scores live with the VSO, with clips from the fan-favourite films projected on the Orpheum\u2019s big screen. Concert repertoire to be announced soon.",
@@ -24095,10 +24075,7 @@
               "venue": "Sfu Woodwards"
             }
           ],
-          "correction_swept": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "correction_swept": true
         },
         {
           "slug": "viff26-a-distant-call",
@@ -24131,7 +24108,7 @@
         {
           "slug": "viff26-heat",
           "date_range": null,
-          "wayback_ts": "20261004020843",
+          "wayback_ts": "20260927115930",
           "screenings": [
             {
               "start": "2026-10-02T15:30:00",
@@ -24210,10 +24187,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-a-fire-there",
@@ -24412,9 +24386,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff25-seeds",
@@ -25973,7 +25945,7 @@
       "meta_resolved": true,
       "desc_rewalked": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261229"
+      "last_seen_live": "20261231"
     },
     {
       "slug": "killer-dolls",
@@ -27177,7 +27149,7 @@
           "poster": "https://images.viff.org/uploads/2025/05/SumoDoSumoDont_Live.jpg?resize=960%2C600&gravity",
           "title": "Chen Baker Play J-Pop",
           "date_range": "Oct 2 \u2013 12 2025",
-          "wayback_ts": "20250815050212",
+          "wayback_ts": "20250517114554",
           "synopsis": "Early bird tickets are available now! There are a limited number of early bird tickets available, so don\u2019t wait! After selling out multiple venues across Vancouver, Jeffery\u2019s Chen Baker band is back (and bigger than ever) to present a set of city pop and jazzy J-pop before the screening of the hilarious underdog comedy Sumo Do, Sumo Don\u2019t (1992). Featuring an ensemble seasoned gigging musicians and rising stars, the septet will be celebrating the music of Miki Matsubara, Taeko Ohnuki, Lamp, and more! Kitty Jia \u2014 vocals Brittany Or \u2014 keyboard Jack Lee \u2014 trumpet Neal Wang \u2014 saxophones Piyotr Kao \u2014 bass Dario Acosta \u2014 drums Jeffery Chen \u2014 guitar + Sumo Do, Sumo Don\u2019t (Masayuki Su\u00f4, Japan, 1992, 103 min) This hilarious sports underdog story from the director of Shall We Dance won 5 Japan Academy Awards including Best Film, and was the inspiration for the recent Disney+ spin off series. Deftly sidestepping the problem that few actors make convincing sumo wrestlers, Suo sets his scenario at the bottom of the ladder, at a college sumo club so low in the standings it only has one member, who has yet to graduate after eight years of trying. Shuhei (Masahiro Motoki) is talked into joining by his wily professor, but decides to stick around when he gets sight of the pretty manager, Natsuko (Misa Shimizu). Humiliated in his first tournament, Shuhei swears to turn things around\u2026",
           "runtime_min": 103,
           "screenings": [
@@ -27536,9 +27508,7 @@
           ],
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "mena-rewind-bundle",
@@ -27666,7 +27636,7 @@
               "venue": "VIFF Centre - Studio Theatre"
             }
           ],
-          "wayback_ts": "20240127051848",
+          "wayback_ts": "20240205203843",
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true
@@ -28065,7 +28035,7 @@
               "venue": "VIFF Centre - VIFF Cinema"
             }
           ],
-          "wayback_ts": "20260221050653",
+          "wayback_ts": "20260313022957",
           "runtime_min": 30,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -29976,8 +29946,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-first-comes-love",
@@ -30091,8 +30060,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-strong-son",
@@ -30157,8 +30125,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-still-night-burning-house",
@@ -32563,8 +32530,7 @@
               "venue": "Fifth Avenue Cinema 19 Only"
             }
           ],
-          "correction_swept": true,
-          "fetch_failed": true
+          "correction_swept": true
         },
         {
           "slug": "viff26-linka-linka",
@@ -32588,9 +32554,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-la-gradiva",
@@ -32652,10 +32616,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-elephants-in-the-fog",
@@ -32729,8 +32690,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-where-the-river-begins",
@@ -32750,9 +32710,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-lali",
@@ -32830,9 +32788,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-take-me-home",
@@ -32856,10 +32812,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-a-girl-unknown",
@@ -32892,7 +32845,7 @@
         {
           "slug": "viff26-nina-roza",
           "date_range": null,
-          "wayback_ts": "20261011155832",
+          "wayback_ts": "20260909024230",
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
@@ -32968,10 +32921,7 @@
               "venue": "The Cinematheque"
             }
           ],
-          "correction_swept": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "correction_swept": true
         },
         {
           "slug": "viff26-light-pillar",
@@ -33066,8 +33016,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-afterpiece",
@@ -33161,7 +33110,7 @@
         {
           "slug": "viff26-fruit-gathering",
           "date_range": null,
-          "wayback_ts": "20260827084527",
+          "wayback_ts": "20261001202155",
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
@@ -33176,9 +33125,7 @@
               "venue": "International Village 10"
             }
           ],
-          "correction_swept": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "correction_swept": true
         },
         {
           "slug": "viff26-the-difficult-bride",
@@ -33200,7 +33147,7 @@
         {
           "slug": "viff26-yasha",
           "date_range": null,
-          "wayback_ts": "20260904150148",
+          "wayback_ts": "20260930190107",
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
@@ -33219,10 +33166,7 @@
               "venue": "International Village 10"
             }
           ],
-          "correction_swept": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "correction_swept": true
         },
         {
           "slug": "viff26-idda",
@@ -35910,7 +35854,7 @@
       ],
       "description": "On the third Sunday of each month, our Pantheon series spotlights the all-timers\u2026 Cinema that has withstood the test of time. The inspiration for this series is the poll compiled by Sight & Sound magazine every ten years since 1952, based on the top ten lists from thousands of film critics, academics and filmmakers across the world. The films in our series placed in the top 100 of that poll.\n\nEach film is presented with a 15-minute introduction by a film scholar, placing the film in its historical context and offering insights and observations for our audience to look out for.\n\nEach film gets a follow up repeat screening on Tuesday evening without the talk.\n\nIndividual Tickets $23",
       "meta_resolved": true,
-      "last_seen_live": "20261229",
+      "last_seen_live": "20261231",
       "hero_image": "https://images.viff.org/uploads/2025/12/MeetMeInStLouis.jpg?fit=1024%2C1024",
       "date_range": null,
       "showtimes_resolved": true,
@@ -36272,7 +36216,7 @@
         {
           "slug": "matt-grinke-jazz-quintet-live",
           "date_range": "Oct 1 \u2013 11 2026",
-          "wayback_ts": "20250307040012",
+          "wayback_ts": "20250312012934",
           "title": "Matt Grinke's Happiest Jazz Quintet on Earth Plays Pixar + Monsters Inc",
           "poster": "https://images.viff.org/uploads/2025/02/Pixar-Live.jpg?resize=960%2C600&gravity",
           "director": "Pete Docter",
@@ -36578,7 +36522,7 @@
         {
           "slug": "the-melt-goes-on-forever-the-art-and-times-of-david-hammons",
           "date_range": null,
-          "wayback_ts": "20220928083646",
+          "wayback_ts": "20220908013932",
           "title": "The Art and Times of David Hammons",
           "poster": "https://images.viff.org/uploads/2022/08/MeltGoesOnForever.jpg?resize=150%2C150",
           "synopsis": "North American Premiere An astonishing documentary about the elusive and provocative African-American artist David Hammons, The Melt Goes On Forever chronicles the legendary artist\u2019s incredible body of work, from his body prints in the 1960s, to found object sculptures, to cheeky installations in upper crust galleries, which overtly mock the elite art world and critique the capitalist and arbitrary notions of value in art. Hammons\u2019 work is often blistering, firmly rooted in questioning the dominant culture and exposing racial injustice, and exploring the space that Black people hold in America. Hammons is notoriously private, and this conflict between his personal reticence and worldwide attention is fascinating to watch. The film reveals the tension between insiders and outsiders in art, and explores the fickleness and push-pull antics of the established art world. Using archival footage, interviews with artists, curators, and critics, alongside animation, this film is a remarkable record of the work of an artist who constantly defies the establishment and remains subversive at every turn. Q&A Sept 30 & Oct 2 Presented by Series Media Partner Media Partner",
@@ -36789,8 +36733,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-radioheart",
@@ -38595,8 +38538,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "et-the-extra-terrestrial",
@@ -38796,7 +38738,7 @@
       ],
       "first_seen_wayback": "20230626015618",
       "last_seen_wayback": "20241003223342",
-      "last_seen_live": "20261229",
+      "last_seen_live": "20261231",
       "description": "Relaxed Screenings are open to anyone who could benefit from a more casual, supportive and laid-back experience.\n\nThis includes parents with small children, people with sensory and/or processing disabilities, people who identify as Neurodivergent, people with disabilities, and more. Reduced sound levels and less patrons make this a good introductory experience for first-time cinemagoers.\n\nWe don\u2019t want the cost of tickets to hinder your ability to attend. Pay what you can, from $0 to $20. We look forward to welcoming you to the VIFF Centre.\n\nPresented by",
       "meta_resolved": true,
       "hero_image": "https://images.viff.org/uploads/2024/10/Wallace-Gromit.jpg?resize=960%2C600&gravity",
@@ -38993,7 +38935,7 @@
       ],
       "description": "The Consulate General of Romania in Vancouver proudly present the second edition of the Romanian Film Festival in Vancouver, taking place December 1-3, 2026, with special Romanian National Day screenings on December 1.\n\nThis year, along with notable new Romanian films, the festival will also include two outstanding movies by Romanian-Canadian filmmakers: Mihnea (Dec 2) and Virgins by Choice (Dec 3). The opening film on Dec 1 is a biopic of one of Romania\u2019s most acclaimed musicians, directed by his son, and featuring an international cast including John Malkovich and Miranda Richardson, The Yellow Tie .\n\nAll films in this series are free to the general public. Reserve your seat through viff.org for guaranteed entry.",
       "meta_resolved": true,
-      "last_seen_live": "20261229",
+      "last_seen_live": "20261231",
       "showtimes_resolved": true
     },
     {
@@ -40073,7 +40015,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-the-history-of-concrete",
@@ -40342,8 +40285,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-gentle-monster",
@@ -40477,7 +40419,7 @@
         {
           "slug": "viff26-the-flight",
           "date_range": null,
-          "wayback_ts": "20260921103306",
+          "wayback_ts": "20260930205647",
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
@@ -40512,8 +40454,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-yugo-goes-to-america",
@@ -40538,7 +40479,7 @@
         {
           "slug": "viff26-the-dreamed-adventure",
           "date_range": null,
-          "wayback_ts": "20261012004641",
+          "wayback_ts": "20261004020653",
           "screenings": [
             {
               "start": "2026-10-09T14:30:00",
@@ -40593,7 +40534,8 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-the-guest",
@@ -41943,11 +41885,29 @@
         {
           "slug": "viff25-silent-friend",
           "date_range": null,
-          "wayback_ts": "20261011114516",
+          "wayback_ts": "20250830103625",
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "title": "Silent Friend",
+          "poster": "https://images.viff.org/uploads/2025/08/SilentFriend.jpg?resize=960%2C600&gravity",
+          "synopsis": "On the grounds of a medieval German university town looms an imposing Ginkgo biloba, a tree whose longevity stands in marked contrast to three intimate, human-scaled stories. In 1908, the university\u2019s first female student (Luna Wedler) gains admission into the prestigious botany department, confronting the sexism of both professors and peers. In 1972, amidst counterculture movements, a reserved student (Enzo Brumm) finds his attention captured by a fellow housemate and the geranium plant she studies. In 2020, during the COVID-19 pandemic, a neuroscientist from Hong Kong (Tony Leung Chiu-Wai) secures the help of a renowned botanist (L\u00e9a Seydoux) for an experiment on the old ginkgo tree. In Hungarian writer-director Ildik\u00f3 Enyedi\u2019s unclassifiable film, the rhythms of non-human life supersede any human-centered drama. Formally audacious and texturally varied \u2014 its three sections are rendered in 35mm black-and-white, lush 16mm, and crisp digital film, respectively \u2014 Silent Friend is a singular meditation on how we connect to the natural world, and to each other.",
+          "director": "Ildik\u00f3 Enyedi",
+          "year": 2025,
+          "runtime_min": 147,
+          "country": "Gemany/France/Hungary",
+          "language": "In German and English with English subtitles",
+          "screenings": [
+            {
+              "start": "2025-10-09T15:30:00",
+              "venue": "International Village 9"
+            },
+            {
+              "start": "2025-10-11T21:15:00",
+              "venue": "SFU Woodwards"
+            }
+          ]
         },
         {
           "slug": "viff25-sound-of-falling",
@@ -42058,8 +42018,7 @@
               "venue": "Vancouver Playhouse"
             }
           ],
-          "correction_swept": true,
-          "fetch_failed": true
+          "correction_swept": true
         },
         {
           "slug": "viff26-the-beloved",
@@ -42432,8 +42391,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-look-back",
@@ -42480,8 +42438,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-behemoth",
@@ -42497,10 +42454,7 @@
               "venue": "The Park Theatre"
             }
           ],
-          "correction_swept": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "correction_swept": true
         },
         {
           "slug": "viff26-la-bola-negra",
@@ -46379,10 +46333,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "the-blue-caftan",
@@ -46513,7 +46464,7 @@
       ],
       "description": "Movie theatres usually discourage talking but our latest series is designed to encourage it \u2014 before and after (not during) the show. Created for cinema-loving Seniors, Talking Pictures offers audience-friendly festival films, refreshments, and an open invitation to chat about our shared experience of the movie.\n\nJoin us once a month at 11:00 am, at the most comfortable theatre in the city, the VIFF Centre.\n\nTickets are just $12. Bring a buddy and get two for $20!",
       "meta_resolved": true,
-      "last_seen_live": "20261229",
+      "last_seen_live": "20261231",
       "hero_image": null,
       "date_range": null,
       "showtimes_resolved": true,
@@ -48685,7 +48636,7 @@
       ],
       "description": "Welcome back to the new Vancouver Spanish Film Festival: seven days, 15 films, several of them North American and/or Canadian premieres, and more Goya Award-winners than we can count.\n\nHighlights this year include a delightful divorce comedy from Cesc Gay (whose last film was remade as The Invite ), My Friend Eva ; multiple award-winner Sundays (Domingos), and the thrilling flamenco documentary, Flamenco Sketches , paired with a live flamenco exhibition from our friends at Flamenco Rosario. Our Opening Night Gala attraction is a civil war farce, The Dinner , which comes with a serving of paella and a wine tasting after the screening. And we\u2019re delighted to present a sidebar honouring the great actor Javier Bardem, with three of his old movies ( The Good Boss , Everybody Knows , and Before Night Falls ) screening along with his new film, The Beloved .\n\nDive in \u2014 the water\u2019s lovely!",
       "meta_resolved": true,
-      "last_seen_live": "20261229",
+      "last_seen_live": "20261231",
       "showtimes_resolved": true
     },
     {
@@ -50661,9 +50612,7 @@
               "venue": "International Village 9"
             }
           ],
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "huesera",
@@ -51243,7 +51192,8 @@
               "start": "2022-10-02T16:00:00",
               "venue": "International Village 9"
             }
-          ]
+          ],
+          "fetch_failed": true
         },
         {
           "slug": "modes-1",
@@ -51884,9 +51834,7 @@
               "venue": "International Village 9"
             }
           ],
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "riceboy-sleeps",
@@ -52154,7 +52102,8 @@
           "runtime_resolved": true,
           "director": "Joseph Amenta",
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "something-in-the-dirt",
@@ -52736,7 +52685,8 @@
           "runtime_resolved": true,
           "director": "Connie Cocchia",
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "a-woman-escapes",
@@ -56447,7 +56397,7 @@
       "meta_resolved": true,
       "desc_rewalked": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261229"
+      "last_seen_live": "20261231"
     },
     {
       "slug": "viff-2024",
@@ -59788,7 +59738,7 @@
       "backfill_walked": "20261116",
       "showtimes_resolved": true,
       "description": "Enjoy great movies at the luxurious VIFF Centre, one of the best cinemas in Vancouver and home to the Vancouver International Film Festival.",
-      "last_seen_live": "20261229",
+      "last_seen_live": "20261231",
       "hero_image": null,
       "date_range": null,
       "meta_resolved": true,
@@ -59986,10 +59936,7 @@
           "runtime_resolved": true,
           "director": "Phil Grabsky",
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "if-you-are-a-man-viff-connect",
@@ -60075,9 +60022,8 @@
           "director": "Judd Tully, Harold Crooks",
           "director_resolved": true,
           "featured_film_resolved": true,
-          "fetch_attempts": 2,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "fetch_attempts": 3,
+          "fetch_exhausted": true
         },
         {
           "slug": "moja-vesna-viff-connect",
@@ -60145,9 +60091,7 @@
           "runtime_resolved": true,
           "director": "Joseph Amenta",
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "soviet-bus-stops-viff-connect",
@@ -61054,10 +60998,7 @@
               "start": "2022-10-02T18:00:00",
               "venue": "Annex"
             }
-          ],
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          ]
         },
         {
           "slug": "talks-deborah-lynn-scott",
@@ -61135,7 +61076,7 @@
           "title": "In Conversation with Deepa Mehta",
           "poster": "https://images.viff.org/uploads/2023/09/Talks_DeepaMehta.jpg?resize=960%2C600&gravity",
           "synopsis": "Join us in conversation with the Oscar-nominated director Deepa Mehta as she delves into many aspects of her internationally celebrated career. Deepa is a visionary storyteller who challenges conventions and breaks down barriers. Known for her Elements Trilogy, Fire (1996), Earth (1998), and Water (2005), she will also share insights on her newest film I Am Sirat, which premieres at VIFF this year. The documentary is a uniquely collaborative work made with the film\u2019s co-director and star Sirat Taneja, who shares her experience as a transgender woman in India. This talk will be moderated by award-winning actor, writer and director Agam Darshi. Media Partner",
-          "wayback_ts": "20230923192252",
+          "wayback_ts": "20230930085945",
           "runtime_min": 90,
           "screenings_resolved": true,
           "screenings": [
@@ -61206,9 +61147,7 @@
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film": "Blade Runner 2049",
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "talks-welcome-to-barbie-land",
@@ -61273,8 +61212,7 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff26-mark-mothersbaugh-talk",
@@ -61307,12 +61245,13 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         },
         {
           "slug": "viff26-derrick-gee-live",
           "date_range": null,
-          "wayback_ts": "20260906075938",
+          "wayback_ts": "20260817052308",
           "title": "Derrick Gee's Radio Hour",
           "poster": "https://images.viff.org/uploads/2026/07/Live_DerrickGee.jpg?resize=960%2C600&gravity",
           "synopsis": "Fresh from sold-out tours across Europe and Australia, Derrick Gee brings his electric Radio Hour show to North America for the first time. Combining Gee\u2019s sharp musical insights with his gift for storytelling, Radio Hour is a one-of-a-kind music-focused variety show that invites audiences into Gee\u2019s on-stage living room for stories, musical discoveries, and conversation. Featuring special guests, Radio Hour delivers humorous opinion pieces while showcasing music from Derrick\u2019s personal collection that he will only share behind closed doors. A cult tastemaker whose wit and wisdom are shaping the way audiences discover and listen to music, Sydney-based DJ Derrick Gee found himself propelled into unlikely online stardom in 2022 when his response to a viral TikTok trend landed him more than 1.3 million followers across multiple social media platforms. Drawing on his experience in music, television, and creative direction (as well as shows on NTS Radio and SiriusXM), Gee launched his YouTube music series, Solid Air, which has welcomed guests including Lorde, Jamie xx, MJ Lenderman, Fred again.., PinkPantheress, and Max Richter. Gee\u2019s new stage show is a nod to the classic radio hours of the past. Fast, funny, and frequently surprising, it reimagines music entertainment for a new generation.",
@@ -61328,9 +61267,7 @@
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true,
-          "correction_swept": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "correction_swept": true
         },
         {
           "slug": "viff26-carrie-coon-talk",
@@ -61346,12 +61283,13 @@
           "screenings_resolved": true,
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true
+          "featured_film_resolved": true,
+          "fetch_failed": true
         }
       ],
       "first_seen_wayback": "20220928083612",
       "last_seen_wayback": "20230930222331",
-      "last_seen_live": "20261229",
+      "last_seen_live": "20261231",
       "description": "From creators and showrunners to directors, writers, producers, and craftspeople, VIFF Talks draw from a finely curated group of key creatives. Whether they\u2019re responsible for critically acclaimed films or groundbreaking TV series, they provide a treasure trove of information and inspiration for fellow creators, filmmakers, industry professionals, and, of course, fans of their work.",
       "meta_resolved": true,
       "hero_image": "https://images.viff.org/uploads/2023/01/DeborahScottVIFF2022.png?resize=960%2C600&gravity",
@@ -61685,7 +61623,7 @@
           "country": "India",
           "language": "In Tamil, English and Telugu with English subtitles",
           "synopsis": "A deeply personal and widely resonant coming-of-age comedy, Bad Girl follows Ramya from her teens thorugh her thirties as she seeks answers to the questions that hang over her: \u201cWhat is wrong with me?\u201d, \u201cHow can I make him love me?\u201d, \u201cWho am I if I don\u2019t love him anymore?\u201d, \u201cWhat is home?\u201d Exploring the unpredictable chaos of Ramya\u2019s inner world while chronicling her romantic misadventures, the film shows tremendous empathy for its young protagonist as she grapples with conservative parenting and societal expectations. The debut feature film from director Varsha Bharath, Bad Girl is a joyful, unflinching look at a contemporary Indian woman determined to live life on her own terms. Divided between rebelliousness and a deep human need for belonging, Ramya\u2019s inner tension defines the emotional core of the film, and Anjali Sivaraman delivers a magnetic performance, embodying Ramya with warmth, wit, and vulnerability. It\u2019s a film that celebrates the chaos, complexity, and courage of growing up\u2014and growing into oneself. Presented by Media Partner Community Partner",
-          "wayback_ts": "20250829082019",
+          "wayback_ts": "20250918183652",
           "runtime_min": 111,
           "screenings_resolved": true,
           "screenings": [
@@ -61701,10 +61639,7 @@
           "runtime_resolved": true,
           "director": "Varsha Bharath",
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff25-cyclemahesh",
@@ -61758,9 +61693,7 @@
           "runtime_resolved": true,
           "director": "Sreekanth Pangapattu",
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff25-i-am-revathi",
@@ -62516,7 +62449,7 @@
       "meta_resolved": true,
       "desc_rewalked": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261229"
+      "last_seen_live": "20261231"
     },
     {
       "slug": "viff25-panorama",
@@ -63467,9 +63400,7 @@
               "venue": "The Cinematheque"
             }
           ],
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff25-i-want-it-all-hildegard-knef",
@@ -63480,7 +63411,7 @@
           "country": "Germany",
           "language": "In German and English with English subtitles",
           "synopsis": "North American Premiere A glamorous icon full of poise and style, Hildegard Knef was one of the 20th century\u2019s true film stars. From her childhood growing up in Nazi Germany and rise to fame amidst the fallout of the war, to her public scandals and career reinventions, Knef pursued success above all else, and Luzia Schmid\u2019s candid documentary offers a compelling look at Knef\u2019s life in her own words. Narrated from her autobiography, Knef divulges her innermost thoughts and secrets, reflecting on her professional and personal lives: her time in Hollywood, her daughter, and her various high-profile romances. Fiercely independent and forthright, Knef was also surprisingly vulnerable and self-conscious about how the public perceived her, often drawn into despondency and periods of isolation. Moving back and forth through her life via archival footage, behind-the-scenes rehearsals, and extensive interviews with her friends and family, I Want It All reveals the multi-faceted layers beneath Knef\u2019s larger-than-life persona, piercing the masks she hid behind. Presented by Media Partner Community Partner",
-          "wayback_ts": "20250909230039",
+          "wayback_ts": "20250828155225",
           "runtime_min": 98,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -63496,10 +63427,7 @@
               "venue": "International Village 9"
             }
           ],
-          "featured_film_resolved": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff25-john-candy-i-like-me",
@@ -63607,9 +63535,7 @@
               "venue": "VIFF Centre - VIFF Cinema"
             }
           ],
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff25-sun-ra-do-the-impossible",
@@ -63636,10 +63562,7 @@
               "venue": "International Village 10"
             }
           ],
-          "featured_film_resolved": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         }
       ],
       "hero_image": null,
@@ -63870,7 +63793,7 @@
         {
           "slug": "viff25-short-fuse",
           "date_range": null,
-          "wayback_ts": "20251009161137",
+          "wayback_ts": "20250828005650",
           "title": "Short Fuse",
           "poster": "https://images.viff.org/uploads/2025/08/Program_SHORTFUSE.jpg?resize=960%2C600&gravity",
           "synopsis": "Where do filmmakers find their stories? This shorts program of Canadian and international shorts was specially selected for our Ignite High School series, where we invite thousands of students to come to VIFF each year to learn from inspiring new films and ideas. We are pleased to also offer a second special screening of Short Fuse for all audiences to experience this special series of eye-opening stories on screen. Each short was selected for their visual style and heartfelt storytelling, often exploring memories, experiences, and relationships between friends, family, and across generations. From garages to arcades, to powwows in North America, to the rivers of Ethiopia and beyond, memorable stories can be found everywhere. Stories of loss, connection, beauty, and resilience, these shorts offer unique approaches to storytelling on screen, showcasing compelling collection for the next generation. Oct 12: Q&A This short film program includes the following films: Wednesdays with Gramps Chris Copeland & Justin Copeland, USA (9 min) When a teenage boy visits his grandfather at a mundane assisted living facility, he comes to find that they have much more in common than he thought. A story about connection, communication, and commonality across generations, without saying a word. Pow! Joseph Clift, USA (9 min) This heartfelt tribute to the director\u2019s Tulalip community follows the comedic antics of young Jake, trying to charge his video game console at a community powwow. Content considerations: brief, subtle reference to residential schools mentioned by the child\u2019s grandmother. Ball Lightning Trina Baker, USA, English (12 min) Gusta was a refugee who fled East Germany and immigrated to the United States in the 1960s. This story is told through the eyes of the surrogate daughter that she raised after she was forced to give away her own infant daughter as the iron curtain rose. Yves et Ses Bonsa\u00efs Ophelia Spinosa (14 min) At 87-years-old, Yves maintains his joie de vivre surrounded by his 70+ bonsai trees. From a tree\u2019s roots to its crown, we reflect on the beauty of life imitating art, death, and age, wrapped in Yves\u2019 wit and humour. Tiger Loren Waters, USA (13 min) In memory of legendary Muscogee Creek artist Jerome Tiger, Dana Tiger\u2019s family started a booming art t-shirt printing business. For nearly 30 years, Dana has worked to revitalize the iconic Tiger t-shirt company to continue her family\u2019s legacy. The River Herrana Addisu, USA (17 min) A poetic and beautiful homage to culture and the experiences of girls and women in Ethiopia. This artfully crafted film draws inspiration from the director\u2019s childhood home, Kebena.",
@@ -63894,7 +63817,7 @@
       "showtimes_resolved": true,
       "description": "As the chaos and heaviness of the world crisscross our circuits, filmmakers process our collective urgency by way of metaphor and poetics, using the short form to provide much needed grace. Difficult subjects are padded by recurring themes of kinship, faith, and the body, as we grasp for solidarity and resistance. The cozy compositions found in this year\u2019s Short Forum offer a humble embrace through which to recharge our spirit.",
       "meta_resolved": true,
-      "last_seen_live": "20261229",
+      "last_seen_live": "20261231",
       "hero_image": null,
       "date_range": null,
       "desc_rewalked": true
@@ -65104,7 +65027,7 @@
       "meta_resolved": true,
       "desc_rewalked": true,
       "showtimes_resolved": true,
-      "last_seen_live": "20261229"
+      "last_seen_live": "20261231"
     },
     {
       "slug": "viff25-spectrum",
@@ -65169,9 +65092,7 @@
             }
           ],
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff25-ancestral-visions-future",
@@ -65348,7 +65269,7 @@
           "country": "Kenya/Switzerland",
           "language": "English",
           "synopsis": "In the year 2093, a filmmaker named Kuve arrives in the fictional African nation of Umata, where generative AI has been used to digitally resurrect the continent\u2019s ancient kingdoms. There, he meets Princess Mumbi, a magnetic young woman torn between royal duty and her dream of becoming an actress. As their encounter unfolds, Kuve is drawn into a layered triangle of memory, mythology, and authorship\u2014one that quietly interrogates the role of technology in shaping historical narratives. What does it mean to revive the past with tools that never knew it? Directed by Swiss-Kenyan filmmaker Damien Hauser, Memory of Princess Mumbi is a daringly self-reflexive debut that blends mockumentary, romantic drama, and political satire into a low-budget speculative fable. Entirely self-produced and built with digital worldbuilding tools, the film is less interested in prediction than in provocation. At its heart is a question that lingers long after the credits: Can storytelling remain sovereign in an age of artificial memory, or has the archive already been rewritten? Presented by Community Partner",
-          "wayback_ts": "20250906003133",
+          "wayback_ts": "20250905044155",
           "screenings": [
             {
               "start": "2025-10-10T18:30:00",
@@ -65360,10 +65281,7 @@
           "director": "Damien Hauser",
           "runtime_resolved": true,
           "director_resolved": true,
-          "featured_film_resolved": true,
-          "fetch_attempts": 1,
-          "fetch_failed": true,
-          "fetch_failed_definitive": true
+          "featured_film_resolved": true
         },
         {
           "slug": "viff25-wto99",
@@ -65374,7 +65292,7 @@
           "country": "USA",
           "language": "English",
           "synopsis": "International Premiere Though often relegated to a footnote in the aftermath of 9/11, the Battle of Seattle \u2014 otherwise known as the 1999 Seattle World Trade Organization protests \u2014 was a watershed moment foreshadowing 21st century American politics. Tens of thousands of peaceful protesters gathered in downtown Seattle in opposition to the antidemocratic effects of the WTO shaping economic globalization; in response, officials vilified the demonstrations, while ordering police forces to respond with escalating militarized force and tactics. Painstakingly arranged from thousands of hours of archival footage \u2014 from protesters\u2019 personal camcorders, police propaganda, news reports, bystanders \u2014 director Ian Bell reconstructs events with a panoramic view of the conflict from every possible perspective, revealing how narratives were constructed and manipulated in real time along ideological lines. An immersive experience exposing the myopic machinations of politicians and corporate interests in the face of democratic, nonviolent protests, it\u2019s also breathtakingly prescient; a preview of present-day American politics, injustice, and the consolidation of power. Oct 7: Q&A Presented by Community Partner",
-          "wayback_ts": "20250904201750",
+          "wayback_ts": "20250831080118",
           "runtime_min": 100,
           "screenings_resolved": true,
           "runtime_resolved": true,
@@ -66068,7 +65986,7 @@
           "synopsis": "XINEMA presents: COSMIC QUEERITIES, a seven-film exploration of the intersections between identity & fantasy. Experience the depths of queer imagination and resiliency in the face of earthly alienation \u2013 done through the lens of a Lesbian Vampire, Pink Fairy, Jesus, Tom Waits and more! Screening: MOTHER (2014), Coral Short and Pippi Zornoza, 3 min Kaleidoscopic transmutations of a queer future. You are a Lesbian Vampire (2008), TJ Cuthand, 3 min An Immortal\u2019s immoral dilemma. Jesus\u2019 Blood Never Failed Me Yet (2020), Aryo Khakpour, 8 min An imaginary meeting between Jesus and Tom Waits. The Big Reveal (2022), Paige Smith, 2 min An exploration of women and gender-queer representation through a playful striptease. Pink Fairy (2006), Juli Saragosa, 7 min She could never wear pink until one night when the moon is out and a fairy comes to visit. Defiance (1993), Mo Bradley, 7 min Resilience of lesbian desire in the face of homophobia Supa Powers (2001), Michael Venus, 3 min Have you ever wondered what it\u2019d be like to have super powers? Filmmakers in attendance, Q&A after the screening Stay tuned for a corresponding collaborative workshop series announcement between XINEMA & Echo Park Film Centre North. XINEMA is an ongoing series that showcases emerging and established filmmakers within and around \u201cVancouver\u201d, BC to strengthen and preserve the local experimental film scene. Curated by Sidney Gordon and Celina de Leon",
           "runtime_min": 3,
           "screenings_resolved": true,
-          "wayback_ts": "20230627225016",
+          "wayback_ts": "20231128183929",
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true
@@ -66083,7 +66001,7 @@
           "synopsis": "Explore the chasms of the human subconscious and confront the creatures of cannibalistic psychedelia. If you haven\u2019t entered into deep slumber by the end of the program, something has gone terribly wrong\u2026 Screening: Anthropophagy (2022), Rafael Zen, 3 min A references to Oswald de Andrade\u2019s influential Anthropophagic Manifesto, challenging the ethical implications of a local market that exploits international students, artists, and thinkers. The Fantastic Adventures of Cloudman (2011), Phoebe Parsons, 14 min Will Cloudman make it through these adventures in psychedelia and mixed media to save the planet, or possibly the universe? B.I.I.R.D. W.A.T.C.H.E.R.S. (2023), Dave Biddle, 17 min Committed to keeping communities focused on the future by enforcing a strict No Meditating policy in public spaces. Piciformes (2023), Pablo Garcia Garcia, 9 min Two maintenance workers of a flower shop remember a horse named princess. Filmmakers in attendance, Q&A after the screening. XINEMA is an ongoing series that showcases emerging and established filmmakers within and around \u201cVancouver\u201d, BC to strengthen and preserve the local experimental film scene.",
           "runtime_min": 3,
           "screenings_resolved": true,
-          "wayback_ts": "20231128201649",
+          "wayback_ts": "20240308132941",
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true
@@ -66128,7 +66046,7 @@
           "synopsis": "Join XINEMA for their One Year Cine-Celebration, an open submission screening showcasing short works by XINEMA alumni and close supporters. Celebrating BC\u2019s rich film community, the program will showcase films from 1997 to the present that explore topics of love, longing, new imaginaries, the Anthropocene, and more. Surprise merch available! Screening: A Digital Intervention (2022), Kaila Bhullar, 4.5 min THE DIVINE SPARK OF SOPHIA (2021), Dave Biddle, 4.5 min Loci: Opa (2023), Dana Bontempo, 5 min Abandon (2023), Nita Bowerman, 2.5 min Autumn in the City (2023), Inanna Cusi, 3.5 min Asphyxia (2022), Celina de Leon, 1 min Utatu (2022), Andy Dongan Liu, 2.5 min Red House (2022), Barry Doupe, 3 min Secret Shopper (2013), Deborah Edmeades, 4 min Ushabti 1 (2021), Mena El Shazly, 0.5 min THE UNBEARABLE LIGHTNESS OF BOOMERANG (2019), Owen Ellis, 3 min 86 SE Marine (2016), lisa g, 3.5 min STARDUST (2022), Jo Gaffney, 5 min Paz Kahle (2023), Chantal Gering, 4.5 min Making Space (2021), Miriam Goi, 3.5 min The Big Bang (2020), Sidney Gordon, 2 min Before it Blows (1997), Patricia Gruben, 8.5 min The Kittens\u2019 Tea Party EXCERPT (2022), MilleFeuille, 1 min decay: the covid compost chronicles (2021), Miss Marr, 4.5 min Madrid Fragments (2015), Richard Martin, 1.5 min Three Pockets di O Getti (2013), Tiziana La Melia and Tamara Henderson, 2 min ROBOTS STOLE THE MORNING (2022), Oliver New, 2.5 min This is us looking from pastness (2020), H\u00e2n Ph\u1ea1m, 5 min Cat Swallows Parakeet and Speaks! Excerpt (1996), Ileana Pietrobruno, 1.5 min The Lie (2012), Jaewoo Kang, 4.5 min Untitled No.1: Fragments (2023), Niloufar Samadi, 3.5 min Amor\u00e8 (2001), Juli Saragosa, 1 min Mona\u2019s Prophacy (2014), Coral Short, 2.5 min I Love My Friend (2013), Michael V Smith, 3 min Black Dots \u2013 Samara Lubelski (2012), Joshua Stevenson, 3.5 min Too Drunk to be Afraid \u2013 Kellarissa (2018), Amanda Thomson, 3.5 min Strawberry Fields Forever (nothing is real) (2023), Kirk Tougas, 7 min Intersextion (2014), Richard Reeves, 4.5 min body, armour (WIP) (2023), Sara Wylie, 4.5 min What The Anxious Heart Desires (2023), Rafael Zen + Khalil Alomar, 4.5 min Filmmakers in attendance. Intermissions to converse with those in attendance. XINEMA is an ongoing series that showcases emerging and established filmmakers within and around \u201cVancouver\u201d, BC to strengthen and preserve the local experimental film scene.",
           "runtime_min": 5,
           "screenings_resolved": true,
-          "wayback_ts": "20240413231634",
+          "wayback_ts": "20231210175809",
           "runtime_resolved": true,
           "director_resolved": true,
           "featured_film_resolved": true
